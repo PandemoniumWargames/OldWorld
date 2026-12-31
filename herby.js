@@ -23,3 +23,7 @@ const H={'renegade-crowns':['cw','#6d5a45','#a28a63','#f1e2bd','korona'],'empire
 export const barwa=id=>H[id]?.[1]=='#e9eaf0'?'#2b57a5':H[id]?.[1]||'#555';
 let nr=0;
 export const herb=(id,kl='')=>{const h=H[id]||H['renegade-crowns'],k='t'+nr++;return`<svg class="herb ${kl}" viewBox="-5 -5 110 130" aria-hidden="true"><defs><clipPath id="${k}"><path d="M0 0h100v62c0 30-24 48-50 58C24 110 0 92 0 62z"/></clipPath></defs><g clip-path="url(#${k})"><path fill="${h[1]}" d="M0 0h100v120H0z"/><g fill="${h[2]}">${D[h[0]]}</g><path fill="#fff" opacity=".1" d="M0 0h50v120H0z"/><g fill="${h[3]}" stroke="#0006" stroke-width="1.4">${G[h[4]]}</g></g><path fill="none" stroke="#6e6251" stroke-width="7" d="M0 0h100v62c0 30-24 48-50 58C24 110 0 92 0 62z"/><path fill="none" stroke="#d9cbae" stroke-width="2.5" d="M-2-2h104v64c0 31-25 50-52 60C23 112-2 93-2 62z"/></svg>`};
+// szeroki obraz armii: grafika z katalogu grafiki/, a gdy jej jeszcze nie ma, godło armii na jej barwach
+import GR from './grafiki/spis.js';
+const znak=(h,k)=>`<svg class="${k}" viewBox="10 8 80 94"><g fill="${h[1]=='#e9eaf0'?h[1]:h[3]}">${G[h[4]]}</g></svg>`;
+export const baner=(id,kl='')=>{const h=H[id]||H['renegade-crowns'];return`<div class="bw ${kl}" aria-hidden="true">${GR.includes(id)?`<img class="ban" src="grafiki/${id}.webp" alt="" width="1080" height="576" decoding="async">`:`<div class="ban bez" style="--b:${barwa(id)}">${znak(h,'bz')}${znak(h,'bz sr')}${znak(h,'bz')}</div>`}</div>`};

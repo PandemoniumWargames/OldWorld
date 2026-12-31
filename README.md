@@ -34,3 +34,7 @@ Nieoficjalna, niekomercyjna aplikacja fanowska. Nie jest powiązana z Games Work
 ## Wersja angielska
 
 Ekrany powstają po polsku. Po przełączeniu na EN moduł `jezyk.js` podmienia napisy ze słownika `zrodla/en/*.txt` (polski ⇒ angielski), a opisy zasad biorą się z `zrodla/opisy-en/*.txt` (te same klucze co w `zrodla/opisy`). Nowy polski napis trzeba dopisać do słownika. Testy sprawdzają komplet opisów i zgodność liczb, a `JEZ=en node testy/zrzuty.cjs <katalog>` wypisuje polskie napisy, które zostały na ekranach.
+
+## Grafiki armii
+
+`python3 zrodla/grafika.py obraz.jpg id-armii` zmniejsza obraz i zapisuje go w `grafiki/`. Budowa sama dopisuje go do spisu i do plików działających bez internetu. Armia bez obrazu ma baner z własnym godłem.

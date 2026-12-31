@@ -54,8 +54,12 @@ for(const f of readdirSync(join(Z,'opisy-en')).sort()){const pre=PRE[f.split(/[-
 for(const k in OP)if(OP[k].o&&!OE[k])console.warn('Brak angielskiego opisu:',k);for(const k in OE)if(!OP[k]?.o)console.warn('Angielski opis bez polskiego:',k);
 for(const f of readdirSync(join(Z,'en')).sort())for(const w of rd(join(Z,'en',f),'utf8').split('\n')){if(!w.trim()||w[0]=='#')continue;const[a,b]=w.split(' ⇒ ');if(!b)console.warn('Zła linia słownika:',w);else if(a[0]=='~')SL.w.push([a.slice(1),b]);else{if(SL.d[a]&&SL.d[a]!=b)console.warn('Dwa tłumaczenia:',a);SL.d[a]=b}}
 wr(join(A,'teksty/opisy-en.json'),JSON.stringify(OE));wr(join(A,'teksty/en.json'),JSON.stringify(SL));
+// 4c. grafiki armii: spis tych, które już są
+mkdirSync(join(A,'grafiki'),{recursive:true});const GR=readdirSync(join(A,'grafiki')).filter(f=>f.endsWith('.webp')).sort();
+for(const f of GR)if(!readdirSync(join(A,'dane')).includes(f.replace('.webp','.json')))console.warn('Grafika nieznanej armii:',f);
+wr(join(A,'grafiki/spis.js'),'// Plik tworzy zrodla/buduj.mjs\nexport default '+JSON.stringify(GR.map(f=>f.slice(0,-5)))+';\n');
 // 5. pliki do pracy bez internetu; skrót treści daje nową wersję pamięci
-const PLIKI=['index.html','styl.css','czcionki.css','app.js','model.js','herby.js','bitwa.js','czary.js','wymiana.js','jezyk.js','qr.js','teksty/szkoly.json','teksty/opisy.json','teksty/scenariusze.json','teksty/sciaga.json','teksty/zmiany.json','teksty/en.json','teksty/opisy-en.json','silnik.js','manifest.webmanifest','ikony/ikona.svg','ikony/ikona-192.png','ikony/ikona-512.png','ikony/apple-180.png',...readdirSync(join(A,'dane')).map(f=>'dane/'+f)];
+const PLIKI=['index.html','styl.css','czcionki.css','app.js','model.js','herby.js','bitwa.js','czary.js','wymiana.js','jezyk.js','qr.js','teksty/szkoly.json','teksty/opisy.json','teksty/scenariusze.json','teksty/sciaga.json','teksty/zmiany.json','teksty/en.json','teksty/opisy-en.json','silnik.js','manifest.webmanifest','ikony/ikona.svg','ikony/ikona-192.png','ikony/ikona-512.png','ikony/apple-180.png','grafiki/spis.js',...GR.map(f=>'grafiki/'+f),...readdirSync(join(A,'dane')).map(f=>'dane/'+f)];
 const h=createHash('sha256');for(const f of PLIKI)h.update(rd(join(A,f)));
 wr(join(A,'sw.js'),`// Plik tworzy zrodla/buduj.mjs
 const W='pow-${h.digest('hex').slice(0,12)}',P=${JSON.stringify(PLIKI)};

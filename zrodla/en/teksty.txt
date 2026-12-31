@@ -418,3 +418,5 @@ Przewodnik przez turę i słowniczek nazw w Ściądze ⇒ A guide through the tu
 Opisy zasad po dotknięciu, generator bitwy i Ściąga ⇒ Rule descriptions on tap, a battle generator and the Reference
 Paleta „Nocna twierdza” ⇒ The "Night Fortress" palette
 Pierwsza wersja: listy armii, punkty i sprawdzanie zasad składu ⇒ The first version: army lists, points and checking the composition rules
+Obrazy armii na liście i w jednostkach, na początek Dwarfen Mountain Holds ⇒ Army artwork on lists and unit pages, starting with Dwarfen Mountain Holds
+Poprawka: paleta „Piaskowiec” zmienia teraz kolory całej aplikacji ⇒ Fix: the "Sandstone" palette now changes the colours of the whole app
