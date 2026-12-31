@@ -66,7 +66,7 @@ export function stworzCzary(M,OP,SPELLS){
  magowie:l=>['characters','core','special','rare','mercenaries','allies'].flatMap(k=>(l[k]||[]).map(u=>({k,u,s:C.stan(l,u)}))).filter(x=>x.s)};
  return C}
 /* ---------- ekran ---------- */
-export function ekranCzarow({at,esc,gora,ik,E,P,krok,M,KI,C,naz,listy,moje,tost,rys,idz,zapisz,zm,dlg}){
+export function ekranCzarow({at,esc,gora,ik,E,P,krok,M,KI,C,naz,listy,moje,tost,rys,idz,zapisz,zm,dlg,H}){
  const nl=l=>M.nazwaId(l),kiedy=t=>{const n=Object.keys(KI()).find(n=>t?.startsWith(n)),c=KI()[n];return c?`<b>${n}</b> (${esc(c.f)}, ${esc(c.s)})`:esc(t||'')};
  const karta=(x,dod='')=>{const o=C.opis(x.s),[t,cv,z]=o.c;return`<div class="cza"><button ${at('regula',/\s/.test(x.s)?x.s:x.s.replace(/-/g,' '),'')}><b class="cn">${esc(C.nazwa(x.s))}</b><span class="ck">${kiedy(t)}</span><small>${[cv&&'rzut na '+cv,z&&'zasięg '+z,x.w].filter(Boolean).map(esc).join(', ')}</small><span class="co">${esc(o.t)}</span></button>${dod}</div>`};
  const panel=(l,k,u)=>{const s=C.stan(l,u);if(!s)return'';const Z=s.Z,recz=P.get('pow.czaryRecz')=='1',a=(n,...x)=>at(n,l.id,u.id,...x),wyb=Z.tryb=='wybor'||Z.tryb=='sygn'||Z.tryb=='los'&&recz;
@@ -84,7 +84,7 @@ export function ekranCzarow({at,esc,gora,ik,E,P,krok,M,KI,C,naz,listy,moje,tost,
  return{panel,karta,kiedy,
  ekran(){const l=listy().find(x=>x.id==E().l),m=l?C.magowie(l):[];return gora('Czary')+`<main><div class="pad"><p class="nt">${esc(l?.name||'')}. Czary losuje się przed każdą bitwą, zanim wystawicie armie.</p>${m.some(x=>x.s.Z.tryb=='los')?`<button class="go" ${at('czWsz',l.id)}>${m.some(x=>x.s.Z.tryb=='los'&&x.s.r.length)?'Losuj wszystkim od nowa':'Losuj wszystkim'}</button>`:''}${m.map(({k,u})=>`<h2>${esc(naz(u))}</h2>${panel(l,k,u)}`).join('')||'<p class="nt">Na tej liście nie ma czarodzieja.</p>'}</div></main>`},
  akcje:{czaryL(id){if(document.querySelector('#dlg').open)document.querySelector('#dlg').close();idz({e:'czary',l:id})},
-  czaryB(){const m=moje().filter(l=>C.magowie(l).length);if(!m.length)tost('Żadna lista nie ma czarodzieja');else if(m.length==1)idz({e:'czary',l:m[0].id});else dlg(`<h2 id="dt">Która lista?</h2>${m.map(l=>`<button class="mi" ${at('czaryL',l.id)}>${esc(l.name)}</button>`).join('')}`)},
+  czaryB(){const m=moje().filter(l=>C.magowie(l).length),g=m.find(l=>l.id==H().wcz()?.w?.[1]?.l);if(g)idz({e:'czary',l:g.id});else if(!m.length)tost('Żadna lista nie ma czarodzieja');else if(m.length==1)idz({e:'czary',l:m[0].id});else dlg(`<h2 id="dt">Która lista?</h2>${m.map(l=>`<button class="mi" ${at('czaryL',l.id)}>${esc(l.name)}</button>`).join('')}`)},
   czLos(id,uid){const[l,u]=znajdz(id,uid),byl=C.stan(l,u).r.length;let r;const f=()=>{r=C.losuj(l,u)};if(byl)cof(l,f,'Wylosowano nowe czary');else{zm(f);tost('Kości: '+r.join(', '))}},
   czWsz(id){const l=listy().find(l=>l.id==id);cof(l,()=>C.magowie(l).forEach(({u})=>C.losuj(l,u)),'Wylosowano czary')},
   czRecz(){P.set('pow.czaryRecz',P.get('pow.czaryRecz')=='1'?'0':'1');rys()},

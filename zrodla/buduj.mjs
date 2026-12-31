@@ -54,12 +54,18 @@ for(const f of readdirSync(join(Z,'opisy-en')).sort()){const pre=PRE[f.split(/[-
 for(const k in OP)if(OP[k].o&&!OE[k])console.warn('Brak angielskiego opisu:',k);for(const k in OE)if(!OP[k]?.o)console.warn('Angielski opis bez polskiego:',k);
 for(const f of readdirSync(join(Z,'en')).sort())for(const w of rd(join(Z,'en',f),'utf8').split('\n')){if(!w.trim()||w[0]=='#')continue;const[a,b]=w.split(' ⇒ ');if(!b)console.warn('Zła linia słownika:',w);else if(a[0]=='~')SL.w.push([a.slice(1),b]);else{if(SL.d[a]&&SL.d[a]!=b)console.warn('Dwa tłumaczenia:',a);SL.d[a]=b}}
 wr(join(A,'teksty/opisy-en.json'),JSON.stringify(OE));wr(join(A,'teksty/en.json'),JSON.stringify(SL));
+// 4d. spis do wyszukiwarki: nazwy opisów (z apostrofami z danych gry) i jednostki każdej armii z pierwszym składem, w którym występują
+{const M=(await import('../model.js')).stworz(async n=>JSON.parse(rd(join(A,'dane',n),'utf8')));await M.start();const slug=n=>n.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f'’*]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''),NZ={},zb=x=>{if(Array.isArray(x))x.forEach(zb);else if(x&&typeof x=='object')Object.values(x).forEach(zb);else if(typeof x=='string'&&x.length<200)for(const n of x.replace(/ *\{[^}]*\}/g,'').split(', '))NZ[slug(n)]??=n.replace(/\*/g,'').trim()};
+ for(const f of readdirSync(join(A,'dane')))zb(JSON.parse(rd(join(A,'dane',f),'utf8')));
+ const z={};for(const k in OP){if(k.startsWith('typ/')||!OP[k].o&&!OP[k].p)continue;const g=k.split('/').pop(),n=NZ[g];z[k]=n&&/[A-Z]/.test(n)?n:WL(g)}
+ const j=[];for(const a of M.gra.armies){const byly=new Set;for(const sk of[a.id,...a.armyComposition.filter(x=>x!=a.id)]){const d=await M.wybor(M.nowa({army:a.id,armyComposition:sk}));for(const k of['characters','core','special','rare'])for(const u of d[k]||[])if(!byly.has(u.name_en)){byly.add(u.name_en);j.push([u.name_en.replace(/ *\{[^}]*\}/g,'').replace(/\*/g,''),a.id,k,u.id,sk])}}}
+ wr(join(A,'teksty/spis.json'),JSON.stringify({z,j}));console.log('Spis:',Object.keys(z).length,'opisów,',j.length,'jednostek')}
 // 4c. grafiki armii: spis tych, które już są
 mkdirSync(join(A,'grafiki'),{recursive:true});const GR=readdirSync(join(A,'grafiki')).filter(f=>f.endsWith('.webp')).sort();
 for(const f of GR)if(!readdirSync(join(A,'dane')).includes(f.replace('.webp','.json')))console.warn('Grafika nieznanej armii:',f);
 wr(join(A,'grafiki/spis.js'),'// Plik tworzy zrodla/buduj.mjs\nexport default '+JSON.stringify(GR.map(f=>f.slice(0,-5)))+';\n');
 // 5. pliki do pracy bez internetu; skrót treści daje nową wersję pamięci
-const PLIKI=['index.html','styl.css','czcionki.css','app.js','model.js','herby.js','bitwa.js','czary.js','wymiana.js','jezyk.js','qr.js','teksty/szkoly.json','teksty/opisy.json','teksty/scenariusze.json','teksty/sciaga.json','teksty/zmiany.json','teksty/en.json','teksty/opisy-en.json','silnik.js','manifest.webmanifest','manifest-duzy.webmanifest','ikony/ikona.svg','ikony/ikona-192.png','ikony/ikona-512.png','ikony/apple-180.png','grafiki/spis.js',...GR.map(f=>'grafiki/'+f),...readdirSync(join(A,'dane')).map(f=>'dane/'+f)];
+const PLIKI=['index.html','styl.css','czcionki.css','app.js','model.js','herby.js','bitwa.js','czary.js','wymiana.js','historia.js','jezyk.js','qr.js','teksty/szkoly.json','teksty/opisy.json','teksty/scenariusze.json','teksty/sciaga.json','teksty/zmiany.json','teksty/spis.json','teksty/en.json','teksty/opisy-en.json','silnik.js','manifest.webmanifest','manifest-duzy.webmanifest','ikony/ikona.svg','ikony/ikona-192.png','ikony/ikona-512.png','ikony/apple-180.png','grafiki/spis.js',...GR.map(f=>'grafiki/'+f),...readdirSync(join(A,'dane')).map(f=>'dane/'+f)];
 const h=createHash('sha256');for(const f of PLIKI)h.update(rd(join(A,f)));
 wr(join(A,'sw.js'),`// Plik tworzy zrodla/buduj.mjs
 const W='pow-${h.digest('hex').slice(0,12)}',P=${JSON.stringify(PLIKI)};

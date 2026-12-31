@@ -98,8 +98,8 @@ Grand Army. Jednostki z innych składów zobaczysz przy tworzeniu listy. ⇒ Gra
 Paleta ⇒ Palette
 Dotknij, a cała aplikacja zmieni kolory. ⇒ Tap one and the whole app changes colour.
 Kopia list ⇒ List backup
-Listy są zapisane tylko w tej przeglądarce. Wczytasz tu też plik z Old World Buildera. ⇒ Lists are saved only in this browser. You can also load a file from Old World Builder here.
-Kopiuj wszystkie listy ⇒ Copy all lists
+Listy i wyniki bitew są zapisane tylko w tej przeglądarce. Wczytasz tu też plik z Old World Buildera. ⇒ Lists and battle results are saved only in this browser. You can also load a file from Old World Builder here.
+Kopiuj listy i bitwy ⇒ Copy lists and battles
 Wczytaj listy ⇒ Load lists
 Na ekranie telefonu ⇒ On your phone's screen
 Zainstalowana aplikacja otwiera się z ikony i działa bez internetu. ⇒ Once installed, the app opens from its icon and works offline.
@@ -131,7 +131,7 @@ Aplikacja jest nieoficjalna. Nie jest powiązana z Games Workshop ani przez tę 
 Warhammer, The Old World oraz nazwy armii, jednostek i postaci należą do Games Workshop Limited. Użyto ich tylko po to, by wskazać, czego dotyczy aplikacja. ⇒ Warhammer, The Old World and the names of armies, units and characters belong to Games Workshop Limited. They are used only to show what the app is about.
 Aplikacja nie zastępuje podręczników. Może zawierać błędy, a rozstrzygają zawsze oficjalne księgi i erraty. ⇒ The app does not replace the rulebooks. It may contain errors, and the official books and errata always have the final say.
 Twoje dane ⇒ Your data
-Listy zapisują się tylko na Twoim urządzeniu. Aplikacja nie ma kont, reklam ani śledzenia. Link i kod QR zawierają listę, którą wysyłasz. ⇒ Lists are saved only on your device. The app has no accounts, ads or tracking. The link and QR code contain the list you are sending.
+Listy i wyniki bitew zapisują się tylko na Twoim urządzeniu. Aplikacja nie ma kont, reklam ani śledzenia. Link i kod QR zawierają listę, którą wysyłasz. ⇒ Lists and battle results are saved only on your device. The app has no accounts, ads or tracking. The link and QR code contain the list you are sending.
 Jak powstała ⇒ How it was made
 Aplikację stworzył Klub Gier Pandemonium przy pomocy Claude, modelu AI firmy Anthropic. Herby są własne, narysowane kodem na potrzeby aplikacji. ⇒ The app was made by Pandemonium Gaming Club with the help of Claude, an AI model by Anthropic. The coats of arms are our own, drawn with code for this app.
 Coś poszło nie tak ⇒ Something went wrong
@@ -234,7 +234,7 @@ Rzut na koniec bitwy ⇒ Roll to end the battle
 Czary mojej armii ⇒ My army's spells
 Koniec bitwy: policz krok po kroku ⇒ End of battle: count step by step
 Zasady scenariusza ⇒ Scenario rules
-Zakończ i usuń punktację ⇒ End and delete the scoring
+Usuń bitwę bez zapisywania ⇒ Delete the battle without saving
 Liczenie punktów ⇒ Counting points
 Nie ma bitwy do policzenia. ⇒ There is no battle to count.
 Jaka to była bitwa ⇒ What kind of battle was it
@@ -244,7 +244,7 @@ Twoje straty ⇒ Your losses
 Premie przeciwnika ⇒ Opponent's bonuses
 Dalej ⇒ Next
 ~^Dalej: (.+)$ ⇒ Next: {1}
-Zakończ bitwę ⇒ End the battle
+Zapisz wynik ⇒ Save the result
 Od tego zależy, za co są dodatkowe punkty. ⇒ This decides what gives extra points.
 Bez scenariusza i celów dodatkowych ⇒ No scenario or secondary objectives
 Mała bitwa, premie są o połowę mniejsze ⇒ A small battle, bonuses are halved
@@ -345,7 +345,7 @@ Wpisz koszt oddziału w punktach ⇒ Enter the unit's cost in points
 Oddział ⇒ Unit
 ~^Kość (\d) \+ runda (\d+) = (\d+)\. Bitwa się kończy\.$ ⇒ Dice $1 + round $2 = $3. The battle ends.
 ~^Kość (\d) \+ runda (\d+) = (\d+)\. Gracie dalej, runda (\d+)\.$ ⇒ Dice $1 + round $2 = $3. Play on, round $4.
-Zakończono bitwę ⇒ Battle ended
+Usunięto bitwę ⇒ Battle deleted
 Wiersz: WS atakującego. Kolumna: WS celu. ⇒ Row: the attacker's WS. Column: the target's WS.
 Wiersz: S ataku. Kolumna: T celu. ⇒ Row: the attack's S. Column: the target's T.
 ~^Podręcznik główny, str\. (.+)$ ⇒ Main rulebook, p. $1
@@ -526,3 +526,59 @@ Angielska wersja całej aplikacji: przełącznik PL/EN obok numeru wersji ⇒ An
 ~^(.+), (\d+) pkt$ ⇒ {1}, $2 pts
 Nie udało się wczytać angielskiej wersji. Sprawdź połączenie. ⇒ Could not load the English version. Check your connection.
 Nie udało się odczytać zapisanych list. ⇒ Could not read your saved lists.
+Wygrana ⇒ Win
+Porażka ⇒ Loss
+wygrane ⇒ wins
+porażki ⇒ losses
+remisy ⇒ draws
+zginął ⇒ destroyed
+uciekał na koniec ⇒ fleeing at the end
+zostało 25% lub mniej ⇒ 25% or less left
+Imię albo nazwa ⇒ Name or nickname
+Poprzedni przeciwnicy ⇒ Previous opponents
+Opcje bitwy ⇒ Battle options
+~^Straty: (.+)$ ⇒ Losses: $1
+Punkty bitwy ⇒ Battle points
+Wróg ⇒ Enemy
+Armie i bitwa ⇒ Armies and battle
+Nowa bitwa ⇒ New battle
+Twoja armia ⇒ Your army
+Bez listy ⇒ No list
+bez listy ⇒ no list
+Tylko armia, bez listy ⇒ Army only, no list
+Nie wiem ⇒ I don't know
+Ta armia ma listę, więc straty zaznaczysz przy oddziałach. ⇒ This army has a list, so you can mark losses next to the units.
+Jaka bitwa ⇒ Type of battle
+Losuj scenariusz ⇒ Random scenario
+Zaczynamy ⇒ Start
+Historia bitew ⇒ Battle history
+Nie masz jeszcze zapisanych bitew. Bitwę zaczniesz przyciskiem „Zagraj tą listą” na swojej liście, a wynik zapiszesz po policzeniu punktów. ⇒ You have no saved battles yet. Start one with “Play this list” on your list and save the result after counting the points.
+Koniec bitwy ⇒ End of the battle
+Tej bitwy już nie ma. ⇒ This battle no longer exists.
+Twoje straty ⇒ Your losses
+Straty przeciwnika ⇒ Opponent's losses
+Popraw punkty ⇒ Correct the points
+Usuń bitwę ⇒ Delete the battle
+Zapisano wynik bitwy ⇒ Battle result saved
+Najpierw zapisz albo usuń trwającą bitwę ⇒ First save or delete the current battle
+Zagraj tą listą ⇒ Play this list
+Zagraj swoją listą ⇒ Play your list
+~^Zapisane bitwy: (\d+)$ ⇒ Saved battles: $1
+Wyniki, straty i przeciwnicy ⇒ Results, losses and opponents
+Po policzeniu punktów możesz zapisać wynik. Zobaczysz tu wygrane, porażki i remisy. ⇒ After counting the points you can save the result. Your wins, losses and draws will show here.
+Twoja armia: straty i zasady ⇒ Your army: losses and rules
+Armia przeciwnika: straty i zasady ⇒ Opponent's army: losses and rules
+Zmień armie albo scenariusz ⇒ Change armies or scenario
+Wybierz armie i przeciwnika ⇒ Choose armies and opponent
+Szukaj ⇒ Search
+Szukaj zasad i jednostek ⇒ Search rules and units
+Zasada, czar, przedmiot, jednostka ⇒ Rule, spell, item, unit
+Wpisz co najmniej dwie litery. Nazwy są po angielsku, a opisy także po polsku, więc działa i „Hatred”, i „szarża”. ⇒ Type at least two letters. The search looks in names and descriptions.
+~^Pokazuję (\d+) z (\d+)\. Wpisz więcej liter, żeby zawęzić\.$ ⇒ Showing $1 of $2. Type more letters to narrow it down.
+Zasady, czary i przedmioty ⇒ Rules, spells and items
+Zasada ⇒ Rule
+Przedmiot magiczny ⇒ Magic item
+Czar ⇒ Spell
+Jest nowa wersja aplikacji ⇒ A new version of the app is available
+Listy, bitwa i miejsce, w którym jesteś, zostaną. ⇒ Your lists, battle and current place will stay.
+Odśwież ⇒ Refresh

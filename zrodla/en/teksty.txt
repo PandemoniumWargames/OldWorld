@@ -426,3 +426,11 @@ Lista przeciwnika otwarta z kodu QR nie znika, gdy aplikacja jest otwarta także
 Rozpoczęcie tego samego scenariusza nie kasuje po cichu punktów trwającej bitwy: można to cofnąć ⇒ Starting the same scenario no longer silently erases the points of the current battle: you can undo it
 Przycisk „Wstecz” przy liczeniu punktów jest widoczny w palecie Kronika ⇒ The “Back” button in point counting is visible in the Chronicle palette
 Usunięty detachment można przywrócić, a okna nie zamykają się od dotknięcia ich marginesu ⇒ A deleted detachment can be restored, and dialogs no longer close when you tap their margin
+Aplikacja pamięta miejsce, także po odświeżeniu i po zamknięciu przez telefon ⇒ The app remembers your place, even after a refresh or when the phone closes it
+„Zagraj tą listą”: jedna bitwa łączy obie armie, przeciwnika, czary i punkty ⇒ “Play this list”: one battle connects both armies, your opponent, spells and points
+Straty zaznaczasz przy oddziałach w widoku bitewnym, a punkty liczą się same ⇒ Mark losses next to units in the battle view and the points add up by themselves
+Zapisywanie wyników i historia bitew z bilansem, tak jak w aplikacji do Herezji ⇒ Saved results and a battle history with your record, as in the Heresy app
+Kopia list zawiera też zapisane bitwy ⇒ The copy of your lists also includes saved battles
+1 stycznia 2027 ⇒ 1 January 2027
+Wyszukiwarka zasad, czarów, przedmiotów i jednostek: ikona lupy na górze ekranu ⇒ Search for rules, spells, items and units: the magnifier icon at the top of the screen
+Komunikat, gdy jest nowa wersja aplikacji ⇒ A message when a new version of the app is available

@@ -61,14 +61,15 @@ async function zeZdjecia(f){const{czytajQR}=await modul(),b=await createImageBit
  const m=Math.max(b.width,b.height),k=document.createElement('canvas'),x=k.getContext('2d',{willReadFrequently:true});
  for(const r of[1000,1600,600,2400]){const s=Math.min(1,r/m);k.width=Math.max(1,Math.round(b.width*s));k.height=Math.max(1,Math.round(b.height*s));x.drawImage(b,0,0,k.width,k.height);const w=czytajQR(x.getImageData(0,0,k.width,k.height).data,k.width,k.height);if(w?.data)return w.data;if(s==1)break}
  return''}
-export function wymiana({M,at,esc,gora,herb,ik,E,idz,rys,tost,listy,zapisz,ek,skopiuj,dlg}){
+export function wymiana({M,at,esc,gora,herb,ik,E,idz,rys,tost,listy,zapisz,ek,skopiuj,dlg,H,P}){
  const W=stworzWymiane(M),zeb={};
  const opis=e=>/^(jednostka|przedmiot): /.test(e.message)?`Na liście jest coś, czego nie ma w danych tej aplikacji (${e.message}). Usuń to albo wyślij listę jako tekst.`:'Tej listy nie da się zapisać w kodzie. Wyślij ją jako tekst.';
  const blad=(e,skad)=>{console.info(e);const t=e.message;return t=='pusto'?skad=='foto'?'Na zdjęciu nie widać kodu listy. Zrób je z bliska, prosto i bez odblasków.':'W tym tekście nie ma kodu listy. Wklej cały link od przeciwnika.':t=='niepełny'?'Kod jest niepełny. Skopiuj cały link jeszcze raz.':'Nie udało się odczytać listy. Najczęściej ktoś ma starszą wersję aplikacji. Odświeżcie ją na obu telefonach i wyślijcie listę ponownie.'};
  async function wez(cz){const r=await W.zloz(cz,zeb);if(!r.l)return r;
   const L=listy(),jest=L.find(x=>x.wrog&&x.kod==r.l.kod);if(jest){jest.kiedy=Date.now();zapisz();return{l:jest,byla:true}}
   r.l.wrog=1;r.l.kiedy=Date.now();L.push(r.l);zapisz();return r}
- const pokaz=r=>{if(r.l){ek([{e:'listy'},{e:'bitwa',l:r.l.id}]);tost(r.byla?'Tę listę już masz':'Zapisano listę przeciwnika')}else tost(`Mam część ${r.ma} z ${r.n}. Teraz kod ${r.brak.join(' i ')}.`)};
+ // lista przyjęta w trakcie zakładania bitwy albo liczenia punktów od razu trafia na swoje miejsce
+ const pokaz=r=>{if(r.l){const s=ek(),i=s.findLastIndex(x=>x.e=='zagraj'||x.e=='licz');if(i>=0){const x=s[i],b=H().wcz();if(x.e=='zagraj')x.on=r.l.id;else if(b){H().przypisz(b,0,r.l.id);P.set('pow.bitwa',JSON.stringify(b))}ek(s.slice(0,i+1))}else ek([{e:'listy'},{e:'bitwa',l:r.l.id}]);tost(r.byla?'Tę listę już masz':'Zapisano listę przeciwnika')}else tost(`Mam część ${r.ma} z ${r.n}. Teraz kod ${r.brak.join(' i ')}.`)};
  const sprobuj=async(t,skad)=>{try{const r=await wez(W.znajdz(t));if(document.querySelector('#dlg').open)document.querySelector('#dlg').close();pokaz(r)}catch(e){dlg(`<h2 id="dt">Nie mam tej listy</h2><p class="opis">${esc(blad(e,skad))}</p><button class="go" ${at('zamknij')}>Rozumiem</button>`)}};
  return{
  async zHasza(){const h=location.hash;if(!W.znajdz(h).length)return;try{history.replaceState(history.state,'',location.pathname+location.search)}catch{}await sprobuj(h,'link')},
