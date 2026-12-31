@@ -1,0 +1,116 @@
+#executioners-axe Na zranienie zawsze wystarcza 2+, bez względu na T celu.
+#extra-arm +1 A (nie dla wierzchowca).
+#falcon-horn-of-fredemund Jednorazowe. W Command sub-phase, poza walką, zdaj test na własne Leadership: do następnej tury wrogowie nie mogą używać Fly.
+#feedback-scroll Jednorazowe. Zamiast rozpraszać: czar działa, a potem rzucasz 2D6 osobno i za każde 4+ rzucający traci 1 W.
+#filth-mace Zraniony wróg testuje Toughness. Po porażce ma -1 T do końca tury.
+#fistful-of-laurels Jednorazowe. Postać i jej oddział przerzucają test Break.
+#flail-of-skulls Premia do siły działa tylko przeciw wrogom zaszarżowanym w tej turze.
+#flail-of-wrecks Siła i Armour Bane (1) działają tylko przeciw wrogom zaszarżowanym w tej turze. Naturalna 1 na zranienie zabiera właścicielowi 1 I do końca bitwy.
+#flamestrike-wand Jednorazowe. Rzuca Fireball jako Bound spell z Power Level 3. Tylko w Bretonnian Exiles.
+#flying-carpet Fly (8) i Swiftstride, ale postać nie może dołączyć do oddziału.
+#flying-horror Fly (10), ale wampir nie może dołączyć do oddziału.
+#focus-familiar Jednorazowe. Rzucając czar, postaw znacznik w 12": zasięg, widoczność i efekty mierzysz od niego.
+#foe-bane Na zranienie zawsze wystarcza 4+, bez względu na T celu.
+#foebreaker Zraniony wróg testuje Toughness. Po porażce ma -1 WS i -1 A do końca następnej fazy walki.
+#frontier-axe Potężny topór oburęczny. Tylko w Bretonnian Exiles.
+#frostblade Zraniony wróg testuje Toughness. Po porażce do końca bitwy ma Strike Last i I 1.
+#full-plate-chaos-armour Full plate armour i 5+ Ward save. Czarodziej może w nim czarować.
+#fungus-wine Jednorazowe. W Command sub-phase, poza walką, zdaj test na własne Leadership: do następnej tury postać i jej oddział mają Immune to Psychology.
+#gauntlet-of-the-duel Wyzwania tej postaci nie można odmówić.
+#gem-of-courage Jednorazowe. Przy teście Break rzuć dodatkową D6 i odrzuć najwyższą. Tylko w Chracian Warhost.
+#giant-blade Ciężkie ostrze: każda rana zabiera 2 W.
+#giantbreaker +1 S (nie dla wierzchowca). Postać nie może odmówić wyzwania, a ona i jej oddział nie mogą uciekać przed szarżą.
+#gilded-cuirass Heavy armour i Regeneration (5+).
+#glamour-weave-kindred 5+ Ward save i Tree Spirit.
+#glamourweave Wróg przed atakiem na postać w walce testuje Leadership. Po porażce trafia tylko naturalną 6.
+#glittering-scales Light armour. Raz na turę wróg musi przerzucić jedno trafienie tej postaci.
+#glittering-wotnots Zamiast rozpraszać czar wymierzony w postać lub jej oddział rzuć D6: na 4+ czar wraca do rzucającego.
+#glowy-green-amulet Zamiast rozpraszać czar wymierzony w postać lub jej oddział rzuć D6: na 2+ czar znika, na 1 amulet wybucha i postać traci 1 W.
+#glyph-necklace 5+ Ward save i Magic Resistance (-2).
+#gnarled-hide Armoured Hide (1).
+#golden-lion Postać i jej oddział przerzucają nieudane testy Fear, Panic, Rally i Terror.
+#goretooth Postać może też znać czary z Lore of Primal Magic.
+#gouge-tusks W walce AP broni postaci jest lepsze o 1.
+#grail-pendant Jednorazowe. Przy stracie ostatniej rany na 2+ postać jej nie traci.
+#grand-banner-of-superiority +D3 do wyniku walki.
+#great-standard-of-sundering Wrodzy czarodzieje, którzy widzą ten model, mają -1 do rzucania czarów.
+#griffon-standard Każdy szereg za pierwszym daje +2 Rank Bonus zamiast +1.
+#grim-verdict Po przegranej walce właściciel dostaje ranę bez pancerza.
+#grimoire-of-ogvold Czarodziej zna wszystkie siedem czarów swojej Lore, ale na turę rzuca najwyżej tyle, ile wynosi jego poziom.
+#grisly-trophy-rack Wrogowie w 6" mają -1 Ld.
+#gromril-great-helm Pancerz lepszy o 1 (najwyżej 2+) i przerzut naturalnych 1 na pancerz.
+#grudge-rune W walce przerzut jednej naturalnej 1 na trafienie za każdą taką runę.
+#grudge-settler Ma Master Rune of Smiting i Rune of Parrying.
+#gruts-sickle Po rzuceniu czaru dodaj D3 do wyniku, ale własny model w 3" traci 1 W.
+#guardian-feng-shi-bo Wrogowie atakujący postać w walce mają -1 na trafienie.
+#guffs-windy-banner Oddział przerzuca nieudane testy Panic.
+#gut-maw Heavy armour. Za każdą niewybronioną ranę zadaną w wyzwaniu odzyskuje 1 W.
+#hagtree-fetish Przy Magic Missile przerzut naturalnych 1 na zranienie.
+#hail-of-doom-arrow Jednorazowe. Strzał z Asrai longbow; po trafieniu szablon 3" na środku celu: S 4, AP -1, Magical.
+#halfling-cookbook Command range, zasięg rozpraszania i zasięg jednego wybranego czaru większe o 3".
+#hammer-of-righteousness Za każde trafienie cel testuje Leadership. Po porażce rana jest automatyczna, bez pancerza.
+#hand-of-dust Bound spell z Power Level 2, Assailment, 9+: 2D6 trafień S 5, AP -1. Przy każdym użyciu rzuć D6: na 1 przedmiot się rozpada.
+#harrowing-scrutiny Postać ma Terror.
+#hawks-talon Magiczny łuk o zasięgu 30".
+#headsmans-axe Topór oburęczny z Killing Blow.
+#healing-potion Jednorazowe. W Command sub-phase odzyskuje D3 W.
+#heart-of-the-wilds +1 do rzucania czarów w naturalnym terenie (las, trudny lub niebezpieczny teren). Ustalcie przed grą, który teren się liczy.
+#heartwood-lance Lanca, działa tylko w turze szarży.
+#heartwood-pendant Postać może też znać czary z Lore of the Wilds.
+#heavy-chaos-armour Heavy armour i 5+ Ward save. Czarodziej może w nim czarować.
+#hell-forged-axe Magiczny topór: +1 S.
+#hellheart Jednorazowe. W Command sub-phase postać traci 1 W, a do następnej tury każdy naturalny dublet wrogiego czarodzieja to miscast.
+#hellshard Gdy postać straci w walce ostatnią ranę, atakujący oddział dostaje D6 trafień S 5, AP -1.
+#helm-of-commandment W Command sub-phase zdaj test na własne Leadership: do następnej tury postać i jej oddział mają +D3 WS.
+#helm-of-courage Pancerz lepszy o 1. Raz na bitwę postać i jej oddział przerzucają test Break.
+#helm-of-many-eyes Strike First, ale też Stupidity.
+#helm-of-the-hunt Pancerz lepszy o 1 (najwyżej 2+). W turze szarży +1 WS i +1 A.
+#helmcutter Przy naturalnej 6 na zranienie pancerz nie działa.
+#hide-of-the-cold-ones Pancerz lepszy o 1 (najwyżej 2+), ale postać ma Stupidity.
+#hieratic-jar Jednorazowe. W Command sub-phase, poza walką, postać używa Arise! dwa razy zamiast raz.
+#higher-state-of-mind Postać ma Ethereal.
+#horn-of-the-first-beast Własne oddziały w 18" używają Leadership postaci w teście Primal Fury.
+#horn-of-the-great-hunt Raz na turę rzut na wejście Ambushers możesz zmienić o +1 lub -1.
+#horn-of-the-wild-hunt Raz na bitwę, w Command sub-phase: do końca tury własne oddziały w Command range Oriona mają Frenzy.
+#horned-one Cold One postaci ma M 8 i nie ma Stupidity.
+#hunt-masters-pride Multiple Wounds (2) działa tylko przeciw monstrous infantry, monstrous cavalry, monstrous creatures i behemotom.
+#hunters-scorn Zraniony model z co najmniej 2 W i jego oddział mają do końca bitwy -1 I. Efekt znika na stałe po strzale, który nie zrani.
+#hunters-spear Strzela jak bolt thrower (Through & Through).
+#hydras-tooth Pocisk, którym można celować w konkretny model w oddziale.
+#icon-of-darkness Strzelający do oddziału mają -1 na trafienie.
+#icon-of-endless-war Oddział może przerzucić rzut na szarżę.
+#icon-of-eternal-virulence +1 do wyniku walki za każdą niewybronioną ranę z Poisoned Attacks (najwyżej +3).
+#icon-of-fortitude Multiple Wounds zabiera postaci tylko 1 W.
+#icon-of-heavenly-fury Jednorazowe. W Command sub-phase, poza walką, zdaj test na własne Leadership: do następnej tury wrogowie nie mogą używać Fly.
+#icon-of-morr Oddział ma Fear, a jeśli już miał Fear, to Terror.
+#icon-of-rakaph Jeśli oddział nie szarżował, po ruchu w Remaining Moves robi darmowy reform.
+#icon-of-rulership Rydwan ma Unit Strength 6 zamiast 3, a jego Impact Hits AP -2 i Magical Attacks.
+#icon-of-sorcery Pink Horrors rzucają Bound spell z Power Level równym podwójnemu Rank Bonus.
+#icon-of-the-sacred-eye Oddział ma +1 WS.
+#idol-of-gork Zasięg czarów +3". Raz na turę przerzut rzucania czaru.
+#idol-of-mork Zasięg rozpraszania +3". Raz na turę przerzut rozpraszania.
+#imperial-banner Oddziały w Command range rzucają w testach Fear, Panic i Terror 3D6 i odrzucają najwyższą kość.
+#infernal-enrapturess W Command range czarodzieje Daemons of Slaanesh mają +1 do rzucania, a wrogowie -1.
+#infernal-familiar Czarodziej zna dodatkowo Doombolt albo Winds of Chaos. Po miscaście tego czaru już go nie rzuci.
+#infernal-puppet Gdy wrogi czarodziej w 15" rzuca czar, możesz kazać mu rzucić dodatkową D6 i odrzucić najwyższą. Nie w walce.
+#iridescent-corona Strzelający do modelu mają -1 na trafienie.
+#iron-rimmed-shield Tarcza. +1 atak, wykonywany zwykłą hand weapon.
+#ironhide-talisman Wrogowie przerzucają naturalne 6 na zranienie tej postaci (nie przy automatycznych trafieniach).
+#ironspike-shield Tarcza. W walce każda naturalna 1 wroga na trafienie lub zranienie postaci daje mu trafienie S 3, AP -1. Tylko w Bretonnian Exiles.
+#itxi-grub Jednorazowe. Przed rzuceniem czaru zdaj test Toughness: po sukcesie +3 do rzutu, po porażce tracisz 1 W.
+#jade-amulet Killing Blow zabiera postaci tylko 1 W, a pancerz i Regeneration działają.
+#jade-armour-of-beichai Full plate armour, 5+ Ward save i Magic Resistance (-2).
+#jade-blade-of-the-great-fleet Właściciel ma Regeneration (5+).
+#jade-lion Postać i jej oddział przerzucają nieudane testy Fear, Panic, Rally i Terror.
+#jagged-dagger Przed rzuceniem czaru możesz zabić model ze swojego oddziału i dodać jego W do wyniku.
+#jaguar-standard W pościgu rzuć dodatkową D6 i odrzuć najniższą.
+#judgement Broń oburęczna: każda rana zabiera 2 W.
+#kineater Własne modele w Command range przerzucają nieudane testy Panic i Rally. Tylko generał.
+#laurels-of-victory Każda niewybroniona rana zadana przez postać liczy się za 2 do wyniku walki.
+#learned-feng-shi-bo Czarodziej zna o jeden czar więcej.
+#levitating-shield Tarcza, której można używać w walce razem z bronią oburęczną.
+#lion-standard Oddział automatycznie zdaje testy Fear i Terror.
+#longstrider Postać ma +1 M.
+#longstriders Oddział bez heavy i full plate armour ma Vanguard.
+#lord-of-the-night W Command sub-phase zdaj test na własne Leadership: jeden oddział Fell Bats, Bat Swarms lub Dire Wolves w 12" odzyskuje D6 W.
+#lore-familiar Czarodziej wybiera czary ze swojej Lore zamiast losować.

@@ -1,0 +1,77 @@
+#close-order Oddział może stać w zwartym szyku: szeregi i kolumny, wszyscy zwróceni w jedną stronę. Gdy front jest co najmniej tak szeroki jak głębokość (Combat Order), liczy Rank Bonus, a z Unit Strength 10 lub więcej także +1 do wyniku walki. Głębszy szyk to Marching Column.
+#open-order Oddział może stać w luźniejszych szeregach. Trudny i niebezpieczny teren nie robi go Disrupted, a po ruchu w Remaining Moves, jeśli nie maszerował, może się obrócić do 90°. Rank Bonus liczy normalnie, ale bez +1 za Close Order.
+#skirmishers Oddział może stać w rozproszeniu. Widzi, szarżuje i strzela dookoła (360°), nie ma boków ani tyłu, każdy model porusza się swobodnie. Ostrzał w oddział złożony z modeli o Unit Strength 1 ma -1 na trafienie. Bez Rank Bonus i nie powoduje Disrupted.
+#lance-formation Oddział może stać klinem: 1 model z przodu, 2 w drugim szeregu, 3 w trzecim itd. W walce biją wszystkie modele z zewnątrz klina. +1 Rank Bonus za każdy dość liczny szereg i +1 do wyniku walki przy Unit Strength 5 lub więcej. Klin nie robi zwrotów (turn), ale może wheel i reform.
+#strike-the-runes Anvil of Doom rzuca runy jako Bound spells z Power Level 2. Oath & Steel (8+/11+, 24"): przerzut pancerza, na 11+ także pancerz lepszy o 1. Hearth & Home (8+): krasnoludy w 21" mają Immune to Psychology. Haste & Urgency (10+, 24"): własny oddział rusza się jeszcze raz. Wrath & Ruin (9+, 27"): 2D6 trafień S 4, AP -2.
+#vortex-of-souls Casket of Souls rzuca Bound spells z Power Level 2. Light of Death (7+, 36"): cel testuje Leadership i dostaje D3 trafień S 3, AP -1, a po porażce D6+3 trafień S 6 z Multiple Wounds (2) bez pancerza i Regeneration. Light of Protection (8+, w grze): własne oddziały w 18" mają 6+ Ward save, a wrogowie -1 na trafienie ich.
+#gifts-of-khaine Death Hag wybiera jeden dar. Cry of War: wrogowie w jej Command range mają -1 Ld. Rune of Khaine: +D3 ataków. Witchbrew: ona i jej oddział nie mogą stracić Frenzy.
+#abominable-attacks Zamiast zwykłych ataków wybierz jeden. Feed: jeden model w kontakcie, po trafieniu dostaje D3 ran bez pancerza. Avalanche of Flesh: szablon 3" na środku wrogiego oddziału, trafienia z S modelu, AP -2.
+#mastery-of-the-storm-winds Miao Ying może wymienić do dwóch wylosowanych czarów na czary Lore of Yang, Lore of Yin, signature spell albo The Storm Dragon's Fury (10+, 18": 2D3 trafień S 5, AP -3, Flaming, a cel musi zrobić Give Ground).
+#deploying-weapon-teams Weapon Team rozstawiasz razem z oddziałem, dla którego został kupiony, w 3" od niego.
+#weapon-team-leadership W 3" od swojego oddziału Weapon Team dodaje do Leadership jego Rank Bonus (najwyżej do 10).
+#targeting-weapon-teams W 3" od swojego oddziału (co najmniej 5 modeli, nieuciekającego) Weapon Team nie może być celem ostrzału ani czarów, chyba że jest najbliżej.
+#safe-from-harm Za każde trafienie z ostrzału rzuć D6: na 1–4 obrywa Rat Ogre, na 5+ Packmaster. W walce wróg wybiera cel spośród modeli, z którymi się styka.
+#crushing-bulk Stomp Attacks mają AP -1. Oddział, który dostał Impact Hits, zdaje test Leadership; po porażce jest Disrupted do końca fazy walki.
+#zzzzap Na końcu każdej fazy strzelania połóż do trzech szablonów 3" w 6" od modelu, każdy z rozrzutem D6". Trafienia (także własnych) mają siłę z Artillery dice i AP -2. Misfire: szablon znika, a Doom Wheel traci 1 W.
+#the-hunger Po fazie walki, w której postać zadała niewybronioną ranę, na 6 na D6 odzyskuje 1 W. W pościgu rzuca (razem z oddziałem) tylko jedną D6.
+#the-newly-dead Wskrzeszanie może powiększyć oddział ponad stan początkowy, ale nie ponad maksymalną liczebność.
+#accursed-weapons Hand weapon tego modelu ma AP -1 i Magical Attacks.
+#daemonic-charge Trafienia Impact Hits mają AP -2.
+#running-with-the-pack Hunter w oddziale Sabretusks ma Swiftstride, a Sabretusks tracą Impetuous, dopóki jest z nimi.
+#blessings-of-the-volcano-god 4+ Ward save przeciw ranom od Flaming Attacks.
+#traps-and-snares Wróg, który zakończy szarżę w kontakcie z tym modelem, zdaje test Dangerous Terrain.
+#mournfang-charge Trafienia Impact Hits mają AP -1 i Armour Bane (1).
+#ravenous-hunger Gorger może przerzucić rzut na szarżę.
+#guardians Trafienie z ostrzału w Slanna w 3" od oddziału możesz na 2+ przenieść na Temple Guard. W Command range Slanna każdy Temple Guard może rzucać i przyjmować wyzwania.
+#drop-rocks Raz na bitwę, przelatując w Remaining Moves nad wrogiem, który nie walczy, oddział zadaje mu D3 trafień S 4 bez AP za każdy model.
+#toad-rage Przed bitwą połóż po jednym znaczniku ropuchy na wrogi oddział za każdy oddział Ripperdactyl Riders. W walce z oznaczonym celem Ripperdactyls mają +1 atak i przerzucają naturalne 1 na trafienie.
+#primeval-roar Raz na bitwę, w Command sub-phase, zdaj test na własne Leadership. Po sukcesie Lizardmen w 7" mają do końca tury Furious Charge.
+#blazing-body Na początku fazy walki każdy model w kontakcie (swój i wrogi, bez tej zasady) dostaje trafienie S 3 bez AP, Flaming. Te rany nie liczą się do wyniku walki.
+#carriage-hauler Do dwóch machin ze Steam Carriage, stojących za modelem w 8", może ruszać się razem z nim. Jeśli nie użył Lumbering Destruction ani szarży, machiny liczą się jak nieruszone.
+#forsaken-by-khorne Oddział ma Hatred (all enemies).
+#forsaken-by-nurgle Oddział ma Fear.
+#forsaken-by-slaanesh Oddział ma Swiftstride.
+#forsaken-by-tzeentch Oddział ma Magic Resistance (-3).
+#the-origins-of-the-infamous Postacie w Renegade Crowns mogą kupić Infamous Origin (pochodzenie), które daje dodatkowe opcje niektórym oddziałom.
+#oi-watch-dis Raz na bitwę, w Command sub-phase, Orc Mob lub Boar Boy Mob bierze do końca tury +1 na zranienie. Wrogowie w walce z nim mają wtedy +1 na trafienie.
+#discipline-of-the-dragon Raz na bitwę, w Command sub-phase, Sky Lantern zdaje test Leadership i wybiera strategię dla Cathay w 12" do następnej tury: Stubborn (a Stubborn staje się Unbreakable); piechoty i kawalerii nie rani wynik 2; albo regular infantry ma +1 M i przerzut szarży, ucieczki i pościgu.
+#chracian-pride Postacie Chracian Warhost mogą wybrać tylko honor Shadow Stalker, Chracian Hunter lub Pure of Heart. Chieftain liczy się jak Chracian Hunter przy dołączaniu do White Lions.
+#chaotic-cults Oddział Marauders może zamiast Mark of Chaos należeć do jednego kultu. Postać z dowolnym Mark może dołączyć do oddziału z dowolnego kultu.
+#from-the-wilds Jeden oddział Slayers z Unit Strength do 10 może mieć Ambushers i Skirmishers za +1 pkt za model.
+#collapse-and-burn Raz na bitwę, na początku swojej tury, możesz spróbować zniszczyć Treasure Trove: na 3+ znika, a oddział, który go kontrolował, dostaje D3 trafień S 3, AP -1.
+#chieftains-of-the-hunter-king Wood Elf Nobles mogą mieć Talismanic Tattoos za 10 pkt za model.
+#ancestral-fury W turze szarży na co najmniej 3" albo follow up oddział ma +1 S.
+#grind-them-down W Command range generała rydwany mogą przerzucić rzut na liczbę Impact Hits.
+#dynastic-rulers Armia Tomb Kings może należeć do jednej z sześciu dynastii. Daje ona postaciom dodatkową zasadę, ale ogranicza dobór oddziałów.
+#bloodshed-and-butchery Doombulls, Gorebulls, Minotaur Herds i Gor Herds mają Impetuous.
+#acts-of-gallantry W 12" od nieuciekającego modelu z Questing Vow oddział Grail Reliquae ma Immune to Psychology i Unbreakable.
+#cunning-hunters Goblin Wolf Rider Mobs mogą mieć Ambushers za +1 pkt za model, a goblińscy bossowie i szamani na wilkach za +10 pkt.
+#banished-lords Baronowie i paladyni nie mogą mieć Grail Vow. Wymienione postacie i oddziały mogą za darmo zamienić Knight's Vow na Exile's Vow.
+#battle-wizards Liche Priests mogą też znać czary z Battle Magic i Dark Magic.
+#an-unholy-union W 6" od siebie oddziały Warriors of Chaos przerzucają naturalne 1 na trafienie, a Beastmen naturalne 1 na zranienie. Oba mogą też zmniejszyć rzut na ucieczkę o 1. Nie dotyczy postaci.
+#chaos-rewards Tabela darów Chaosu do gier fabularnych i kampanii: championa rozwijasz trzema rzutami 2D6 przed bitwą. Nie jest przeznaczona do Matched Play.
+#horn-of-isha Raz na bitwę, w Command sub-phase, zdaj test na własne Leadership. Po sukcesie do następnej tury postać i jej oddział mają +1 na trafienie i zranienie.
+#flee-to-safety Wóz z taborem, który dotrze do krawędzi stołu w strefie rozstawienia przeciwnika, schodzi ze stołu jako uratowany, a nie zniszczony.
+#cathayan-black-powder Pierwszy strzał oddziału z handgun, pistol, brace of pistols, repeater handgun lub repeater pistol ma zasięg +3".
+#bellowers-and-musicians Bellower to muzyk ogrów. W grze działa jak zwykły muzyk.
+#big-guns-know-no-fear Empire Engineer i jego oddział mają Immune to Psychology, gdy w jego Command range jest własna machina wojenna.
+#warriors-of-the-field Peasant Levy nie są Disrupted w trudnym i niebezpiecznym terenie. Jeden oddział na 1000 pkt może mieć Move Through Cover za 20 pkt.
+#entrenched-position Przy rozstawieniu okopujesz jedną machinę wojenną za każdego Empire Engineera. Jest w częściowej osłonie i broni niskiej przeszkody, dopóki się nie ruszy.
+#hit-em-fast-and-hit-em-ard Orkowie na dzikach mają Impact Hits (1) z siłą dzika i AP -1. Jeden Boar Boyz Mob na 1000 pkt może mieć Vanguard za +1 pkt za model.
+#campaign-yeomen Jeden oddział Men-At-Arms można ulepszyć za +1 pkt za model: WS 3 i Veteran.
+#the-mercenary-hosts Za każdą postać z Might of Miragliano jeden oddział Sellsword Infantry może stać się heavy infantry i mieć Phalanx za 10 pkt.
+#the-language-of-the-priests Generałem musi być Tomb King lub Tomb Prince. Za 35 pkt może mieć Arise! i być czarodziejem poziomu 1 z Necromancy (oraz Hierophantem). Może czarować w pancerzu.
+#for-the-dark-gods Postać, która zabije przeciwnika w wyzwaniu, od razu rzuca w tabeli Gaze of the Gods. Raz na bitwę generał może przerzucić taki rzut.
+#mercenary-handgun-drill Raz na bitwę każdy oddział State Missile Troops może strzelać z jednego dodatkowego szeregu.
+#praising-the-gods Raz na bitwę, w Command sub-phase, oddział z kultu zdaje test Leadership. Po sukcesie do następnej tury ma premię swojego kultu: Bloodied Hound +1 WS, Carrion Crow +1 T, Slithering Serpent Poisoned Attacks, Fell Raptor 6+ Ward save przeciw niemagicznym atakom.
+#look-snorri-trolls Po rozstawieniu, przed Scouts i Vanguard, Slayers i Brotherhood of Grimnir ruszają się o D3+1" (bez marszu).
+#big-stabbas Cały oddział (nie każdy model) ma Impact Hits (D3).
+#oathstone Wyzwania tej postaci nie można odmówić. Ona i jej oddział automatycznie zdają testy Panic, ale nie mogą uciekać przed szarżą.
+#khemri-the-first-dynasty Tomb Kings i Princes mają +1 WS, +1 I i AP niemagicznej broni lepsze o 1. Monarcha nie może odmówić wyzwania.
+#gorefeast Za każdą ranę, którą wróg straci od Impact Hits tego modelu, rzuć D6. Na 6 model odzyskuje 1 W.
+#flaming-arrows Empire Archers mogą mieć Flaming Attacks w łukach za 0,5 pkt za model.
+#riches-and-heirlooms Postacie mogą wydać na runy o 25 pkt więcej, tak samo oddziały na runy sztandarowe (poza Royal Clan Warriors).
+#devotees-of-ruin Wybierasz jednego boga dla całej armii. Modele z Mark lub kultem muszą mieć jego Mark, jego kult albo Mark of Chaos Undivided.
+#finest-charioteers Do dwóch oddziałów Skeleton Chariots można ulepszyć za +6 pkt za model: I 3, Regeneration (5+), First Charge i Khopesh.
+#non-combatant Model nie może szarżować, ścigać ani robić follow up. Nie korzysta z Leadership generała ani przerzutów sztandaru armii.
+#hidden-trails Jeden oddział Elven Spearmen lub Archers na 1000 pkt może mieć Move Through Cover za +1 pkt za model. Raz na bitwę zmień rzut na wejście Ambushers o +1 lub -1.

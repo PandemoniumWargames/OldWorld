@@ -1,0 +1,1477 @@
+{
+"tura": [
+{
+"n": "Strategy",
+"p": "Strategia",
+"o": "Zdolności, czary wsparcia i zbieranie uciekających",
+"sub": [
+{
+"n": "Start of Turn",
+"p": "Początek tury",
+"o": "Sprawdzasz, co dzieje się na starcie tury.",
+"k": [
+"Zakończ efekty, które trwały „do następnej tury”.",
+"Zrób testy i użyj zasad, które mają w opisie Start of Turn.",
+"Sprawdź, czy scenariusz każe coś zrobić teraz."
+],
+"cz": [],
+"no": [],
+"w": [],
+"str": "116"
+},
+{
+"n": "Command",
+"p": "Rozkazy",
+"o": "Postacie używają swoich zdolności.",
+"k": [
+"Wybierz postać, która nie ucieka i ma zasadę działającą w Command.",
+"Powiedz, której zasady używa i na kim. Zrób test, jeśli jest potrzebny.",
+"Powtórz dla pozostałych postaci."
+],
+"cz": [],
+"no": [
+"Jedna postać nie użyje tej samej zasady dwa razy w tej podfazie."
+],
+"w": [],
+"str": "117"
+},
+{
+"n": "Conjuration",
+"p": "Zaklinanie",
+"o": "Rzucasz klątwy na wroga i wzmocnienia na swoich.",
+"k": [
+"Wybierz czarodzieja, który nie ucieka.",
+"Powiedz, jaki czar rzucasz i na kogo.",
+"Rzuć 2D6 i dodaj połowę poziomu czarodzieja, w górę. Wynik musi być co najmniej równy wartości czaru.",
+"Powtórz dla kolejnych czarów i czarodziejów.",
+"Możesz też spróbować rozproszyć wrogi czar, który został w grze (Remains in Play)."
+],
+"cz": [
+"Hex",
+"Enchantment"
+],
+"no": [
+"Nie rzucisz więcej czarów w turze, niż wynosi poziom czarodzieja.",
+"Każdego czaru próbujesz tylko raz na turę.",
+"Czarodziej w walce może tu rzucić tylko czar z zasięgiem Self.",
+"Cel nie może być w walce, chyba że opis czaru na to pozwala."
+],
+"w": [
+"Po każdym udanym czarze może spróbować go rozproszyć (Dispel)."
+],
+"str": "108, 117"
+},
+{
+"n": "Rally Fleeing Troops",
+"p": "Zbieranie uciekających",
+"o": "Próbujesz zatrzymać swoje uciekające oddziały.",
+"k": [
+"Dla każdego uciekającego oddziału rzuć 2D6. Wynik równy Ld lub niższy to sukces.",
+"Zostało mniej niż 50% modeli: -1 do Ld. Mniej niż 25%: udaje się tylko podwójna 1.",
+"Sukces: oddział się zbiera i może od razu się przeformować.",
+"Porażka: ucieka dalej w Compulsory Moves."
+],
+"cz": [],
+"no": [
+"Zebrany oddział nie szarżuje w tej turze, a przy strzelaniu liczy się, jakby się ruszył."
+],
+"w": [],
+"str": "117"
+}
+]
+},
+{
+"n": "Movement",
+"p": "Ruch",
+"o": "Szarże, ruchy przymusowe i zwykły ruch",
+"sub": [
+{
+"n": "Declare Charges & Charge Reactions",
+"p": "Zgłaszanie szarż i reakcje",
+"o": "Mówisz, kto kogo szarżuje, a przeciwnik odpowiada.",
+"k": [
+"Zmierz odległość. Najdalsza możliwa szarża to M + 6\".",
+"Wskaż oddział i cel. Cel musi być widoczny i choć częściowo z przodu oddziału.",
+"Zgłoś wszystkie szarże, zanim przeciwnik zacznie reagować."
+],
+"cz": [],
+"no": [
+"Nie szarżuje oddział, który walczy, ucieka albo zebrał się w tej turze."
+],
+"w": [
+"Hold: czeka na szarżę.",
+"Stand & Shoot: strzela do szarżujących z -1 do trafienia. Nie może, gdy są bliżej niż ich własne M.",
+"Flee: ucieka."
+],
+"str": "119–120"
+},
+{
+"n": "Charge Moves",
+"p": "Ruch szarży",
+"o": "Sprawdzasz, czy szarże dojdą do celu.",
+"k": [
+"Rzuć 2D6, odrzuć niższą kość i dodaj M. Tyle cali ma szarża.",
+"Starczyło: dosuń oddział do wroga.",
+"Nie starczyło: oddział rusza się w stronę celu o wynik wyższej kości.",
+"Powtórz dla każdej szarży po kolei."
+],
+"cz": [],
+"no": [],
+"w": [],
+"str": "121"
+},
+{
+"n": "Compulsory Moves",
+"p": "Ruchy przymusowe",
+"o": "Ruszają się oddziały, które nie mają wyboru.",
+"k": [
+"Najpierw rusz uciekające oddziały, każdy o 2D6\".",
+"Potem inne ruchy przymusowe, na przykład Random Movement."
+],
+"cz": [],
+"no": [],
+"w": [],
+"str": "122"
+},
+{
+"n": "Remaining Moves",
+"p": "Pozostałe ruchy",
+"o": "Rusza się reszta armii.",
+"k": [
+"Wybierz oddział i rusz go najwyżej o M.",
+"Albo maszeruj: do 2 × M. W 8\" od wroga, który nie ucieka, marsz wymaga testu Ld.",
+"W dowolnym momencie możesz rzucić czar Conveyance."
+],
+"cz": [
+"Conveyance"
+],
+"no": [
+"Nie ruszy się oddział, który ucieka, szarżował albo ruszył się w Compulsory Moves.",
+"Po marszu oddział nie strzela w tej turze.",
+"Nie wejdziesz teraz do walki. Do tego służy tylko szarża."
+],
+"w": [
+"Po każdym udanym czarze może spróbować go rozproszyć (Dispel)."
+],
+"str": "122–123"
+}
+]
+},
+{
+"n": "Shooting",
+"p": "Strzelanie",
+"o": "Strzały i czary ofensywne",
+"sub": [
+{
+"n": "Choose Unit & Declare Target",
+"p": "Wybór oddziału i celu",
+"o": "Wybierasz, kto strzela i do kogo.",
+"k": [
+"Wybierz oddział z bronią strzelecką albo czarodzieja.",
+"Sprawdź, czy widzi cel i czy cel jest w zasięgu.",
+"Wskaż cel.",
+"Czarodziej rzuca teraz czary Magic Missile i Magical Vortex."
+],
+"cz": [
+"Magic Missile",
+"Magical Vortex"
+],
+"no": [
+"Nie strzela oddział, który szarżował, maszerował, walczy albo ucieka.",
+"Nie strzelasz do wroga, który jest w walce."
+],
+"w": [
+"Po każdym udanym czarze może spróbować go rozproszyć (Dispel)."
+],
+"str": "137, 143",
+"z": "Kroki od wyboru oddziału do testu Panic zrób dla jednego oddziału, a dopiero potem wybierz następny."
+},
+{
+"n": "Roll To Hit",
+"p": "Rzut na trafienie",
+"o": "Sprawdzasz, ile strzałów trafiło.",
+"k": [
+"Strzela pierwszy szereg.",
+"Rzuć D6 za każdy strzał. BS 3 trafia na 4+, a BS 4 na 3+.",
+"Po -1 za: ruch w tej turze, cel dalej niż połowa zasięgu, częściową osłonę."
+],
+"cz": [],
+"no": [],
+"w": [],
+"str": "138–139"
+},
+{
+"n": "Roll To Wound & Make Armour Saves",
+"p": "Zranienie i pancerz",
+"o": "Trafienia zamieniają się w rany.",
+"k": [
+"Za każde trafienie rzuć na zranienie. Równe S i T to 4+.",
+"Przeciwnik rzuca na pancerz i odejmuje AP broni od rzutu.",
+"Potem rzuca Ward save lub Regeneration, jeśli je ma."
+],
+"cz": [],
+"no": [],
+"w": [],
+"str": "140–141"
+},
+{
+"n": "Remove Casualties & Make Panic Tests",
+"p": "Straty i panika",
+"o": "Zdejmujesz modele i sprawdzasz, czy cel nie wpadł w panikę.",
+"k": [
+"Przeciwnik zdejmuje zabite modele.",
+"Oddział, który w tej fazie stracił ponad 25% modeli, od razu testuje Ld (Panic test).",
+"Porażka: gdy ma jeszcze ponad 50% początkowych modeli, cofa się (Fall Back in Good Order). W innym razie ucieka.",
+"Wróć do wyboru kolejnego oddziału."
+],
+"cz": [],
+"no": [],
+"w": [],
+"str": "142, 160–161"
+}
+]
+},
+{
+"n": "Combat",
+"p": "Walka wręcz",
+"o": "Ciosy, wynik starcia i pościg",
+"sub": [
+{
+"n": "Choose & Fight Combat",
+"p": "Wybór walki i ciosy",
+"o": "Obie strony walczą, od najszybszych modeli.",
+"k": [
+"Wybierz jedną walkę. Rozegraj ją do końca, zanim przejdziesz do następnej.",
+"Atakują modele od najwyższej Initiative. Szarżujący dostaje +1 I za każdy cal szarży, najwyżej +3 od frontu.",
+"Rzuć na trafienie (WS), zranienie (S i T), a przeciwnik na pancerz.",
+"Czarodziej w walce może rzucić czar Assailment, gdy przyjdzie jego kolej według Initiative."
+],
+"cz": [
+"Assailment"
+],
+"no": [
+"Assailment działa tylko na wroga, z którym czarodziej walczy."
+],
+"w": [
+"Też atakuje i też może rzucić Assailment.",
+"Po każdym udanym czarze może spróbować go rozproszyć (Dispel)."
+],
+"str": "145–150, 158"
+},
+{
+"n": "Calculate Combat Result",
+"p": "Wynik starcia",
+"o": "Liczycie punkty. Więcej punktów wygrywa.",
+"k": [
+"+1 za każdą ranę, której przeciwnik nie wybronił.",
+"+1 za każdy dodatkowy szereg (Rank Bonus), +1 za sztandar, +1 za Battle Standard.",
+"+1 za atak z boku, +2 za atak z tyłu, +1 za wyższą pozycję.",
+"+1 za Close Order przy Unit Strength 10 lub więcej.",
+"Remis: walka trwa dalej w następnej turze."
+],
+"cz": [],
+"no": [],
+"w": [],
+"str": "151–152"
+},
+{
+"n": "Break Test",
+"p": "Test złamania",
+"o": "Przegrany sprawdza, czy wytrzyma.",
+"k": [
+"Przegrany rzuca 2D6 za każdy swój oddział w tej walce.",
+"Same kości wyższe niż Ld: oddział łamie się i ucieka.",
+"Kości mieszczą się w Ld, ale po dodaniu różnicy punktów już nie: Fall Back in Good Order, czyli odwrót w porządku.",
+"Mieści się nawet z różnicą albo wypadła podwójna 1: Give Ground, czyli 2\" w tył."
+],
+"cz": [],
+"no": [],
+"w": [],
+"str": "153–154"
+},
+{
+"n": "Follow Up & Pursuit",
+"p": "Podążanie i pościg",
+"o": "Zwycięzca decyduje, co dalej.",
+"k": [
+"Restrain: zostajesz i się przeformowujesz. Potrzebny test Ld.",
+"Follow up: idziesz za oddziałem, który zrobił Give Ground.",
+"Pursuit: gonisz oddział, który ucieka lub się cofa. Uciekający, którego dogonisz, jest zniszczony.",
+"Wybierz następną walkę. Gdy nie ma już żadnej, Twoja tura się kończy."
+],
+"cz": [],
+"no": [],
+"w": [],
+"str": "156"
+}
+]
+}
+],
+"czary": {
+"Hex": {
+"p": "klątwa na wroga",
+"o": "Osłabia wrogi oddział.",
+"f": "Strategy",
+"k": 2,
+"c": "wróg",
+"s": "Conjuration"
+},
+"Enchantment": {
+"p": "wzmocnienie swoich",
+"o": "Wzmacnia własny oddział.",
+"f": "Strategy",
+"k": 2,
+"c": "własny oddział",
+"s": "Conjuration"
+},
+"Conveyance": {
+"p": "czar ruchu",
+"o": "Przesuwa lub przenosi własny oddział.",
+"f": "Movement",
+"k": 7,
+"c": "własny oddział",
+"s": "Remaining Moves"
+},
+"Magic Missile": {
+"p": "magiczny pocisk",
+"o": "Trafia automatycznie. Czarodziej musi widzieć cel.",
+"f": "Shooting",
+"k": 8,
+"c": "wróg",
+"s": "Choose Unit & Declare Target"
+},
+"Magical Vortex": {
+"p": "magiczny wir",
+"o": "Kładziesz okrągły szablon na polu bitwy, nie na modelach. Zostaje w grze.",
+"f": "Shooting",
+"k": 8,
+"c": "miejsce na stole",
+"s": "Choose Unit & Declare Target"
+},
+"Assailment": {
+"p": "magiczny cios w walce",
+"o": "Trafia automatycznie. Można go rzucić także w turze przeciwnika.",
+"f": "Combat",
+"k": 12,
+"c": "wróg w walce z czarodziejem",
+"s": "Choose & Fight Combat"
+}
+},
+"slownik": [
+[
+"A (Attacks)",
+"ataki",
+"Ile kości rzuca model w walce wręcz."
+],
+[
+"Active player",
+"gracz, którego trwa tura",
+"Jego przeciwnik to inactive player."
+],
+[
+"AP (Armour Piercing)",
+"przebicie pancerza",
+"Odejmujesz je od rzutu celu na pancerz."
+],
+[
+"Armour save",
+"rzut na pancerz",
+"Pierwsza obrona przed raną. AP ją pogarsza."
+],
+[
+"Assailment",
+"magiczny cios w walce",
+"Trafia automatycznie. Można go rzucić także w turze przeciwnika."
+],
+[
+"Bound spell",
+"czar z przedmiotu",
+"Rzucasz go bez premii za poziom czarodzieja i bez ryzyka Miscast."
+],
+[
+"Break",
+"złamanie",
+"Oddział przegrał walkę, nie wytrzymał i ucieka."
+],
+[
+"Break Test",
+"Test złamania",
+"Przegrany sprawdza, czy wytrzyma."
+],
+[
+"BS (Ballistic Skill)",
+"strzelanie",
+"Im wyższa, tym łatwiej trafić strzałem."
+],
+[
+"Calculate Combat Result",
+"Wynik starcia",
+"Liczycie punkty. Więcej punktów wygrywa."
+],
+[
+"Casting value",
+"wartość czaru",
+"Tyle trzeba uzyskać na 2D6 z premią za poziom, żeby rzucić czar."
+],
+[
+"Charge Moves",
+"Ruch szarży",
+"Sprawdzasz, czy szarże dojdą do celu."
+],
+[
+"Choose & Fight Combat",
+"Wybór walki i ciosy",
+"Obie strony walczą, od najszybszych modeli."
+],
+[
+"Choose Unit & Declare Target",
+"Wybór oddziału i celu",
+"Wybierasz, kto strzela i do kogo."
+],
+[
+"Close Order",
+"zwarty szyk",
+"Modele stoją w równych szeregach, podstawka przy podstawce."
+],
+[
+"Command",
+"Rozkazy",
+"Postacie używają swoich zdolności."
+],
+[
+"Command range",
+"zasięg dowodzenia",
+"Odległość, w której działa generał lub Battle Standard Bearer."
+],
+[
+"Compulsory Moves",
+"Ruchy przymusowe",
+"Ruszają się oddziały, które nie mają wyboru."
+],
+[
+"Conjuration",
+"Zaklinanie",
+"Rzucasz klątwy na wroga i wzmocnienia na swoich."
+],
+[
+"Conveyance",
+"czar ruchu",
+"Przesuwa lub przenosi własny oddział."
+],
+[
+"Declare Charges & Charge Reactions",
+"Zgłaszanie szarż i reakcje",
+"Mówisz, kto kogo szarżuje, a przeciwnik odpowiada."
+],
+[
+"Dispel",
+"rozproszenie",
+"Próba zatrzymania czaru przeciwnika. Trzeba przebić jego wynik."
+],
+[
+"Disrupted",
+"zakłócony szyk",
+"Oddział traci Rank Bonus, na przykład przez teren lub atak z boku."
+],
+[
+"Enchantment",
+"wzmocnienie swoich",
+"Wzmacnia własny oddział."
+],
+[
+"Engaged in combat",
+"w walce",
+"Oddział styka się z wrogiem."
+],
+[
+"Fall Back in Good Order",
+"odwrót w porządku",
+"Oddział cofa się i od razu sam się zbiera."
+],
+[
+"Fighting rank",
+"walczący szereg",
+"Szereg, który styka się z wrogiem i atakuje."
+],
+[
+"Flee",
+"ucieczka",
+"Oddział biegnie od wroga i nic nie robi, dopóki się nie zbierze."
+],
+[
+"Follow Up & Pursuit",
+"Podążanie i pościg",
+"Zwycięzca decyduje, co dalej."
+],
+[
+"Give Ground",
+"ustąpienie pola",
+"Oddział cofa się o 2\", ale nie ucieka."
+],
+[
+"Hex",
+"klątwa na wroga",
+"Osłabia wrogi oddział."
+],
+[
+"I (Initiative)",
+"szybkość",
+"Kto ma wyższą, ten atakuje wcześniej."
+],
+[
+"Ld (Leadership)",
+"dowodzenie",
+"Test zdajesz, gdy na 2D6 wypadnie tyle samo lub mniej."
+],
+[
+"M (Movement)",
+"ruch",
+"O ile cali porusza się model."
+],
+[
+"Magic Missile",
+"magiczny pocisk",
+"Trafia automatycznie. Czarodziej musi widzieć cel."
+],
+[
+"Magical Vortex",
+"magiczny wir",
+"Kładziesz okrągły szablon na polu bitwy, nie na modelach. Zostaje w grze."
+],
+[
+"Marching Column",
+"kolumna marszowa",
+"Wąski i głęboki szyk do szybkiego marszu. Nie wykona ruchu szarży."
+],
+[
+"Miscast",
+"nieudane rzucanie",
+"Podwójna 1 przy rzucaniu. Rzucasz w tabeli skutków."
+],
+[
+"Open Order",
+"luźny szyk",
+"Szeregi z zasadami, które ułatwiają ruch w terenie."
+],
+[
+"Panic test",
+"test paniki",
+"Test Ld po dużych stratach albo gdy obok ginie lub ucieka swój oddział."
+],
+[
+"Rally",
+"zebranie się",
+"Uciekający oddział wraca do gry po zdanym teście Ld."
+],
+[
+"Rally Fleeing Troops",
+"Zbieranie uciekających",
+"Próbujesz zatrzymać swoje uciekające oddziały."
+],
+[
+"Rank Bonus",
+"premia za szeregi",
+"Punkty do wyniku starcia za pełne szeregi za pierwszym."
+],
+[
+"Reform",
+"przeformowanie",
+"Oddział zmienia ustawienie szeregów i kierunek."
+],
+[
+"Regeneration",
+"regeneracja",
+"Rzut D6 po utracie rany. Udany ją przywraca, ale rana i tak liczy się do wyniku starcia."
+],
+[
+"Remaining Moves",
+"Pozostałe ruchy",
+"Rusza się reszta armii."
+],
+[
+"Remains in Play",
+"zostaje w grze",
+"Czar działa, dopóki nie zostanie rozproszony, zakończony albo czarodziej nie zginie."
+],
+[
+"Remove Casualties & Make Panic Tests",
+"Straty i panika",
+"Zdejmujesz modele i sprawdzasz, czy cel nie wpadł w panikę."
+],
+[
+"Roll To Hit",
+"Rzut na trafienie",
+"Sprawdzasz, ile strzałów trafiło."
+],
+[
+"Roll To Wound & Make Armour Saves",
+"Zranienie i pancerz",
+"Trafienia zamieniają się w rany."
+],
+[
+"S (Strength)",
+"siła",
+"Porównujesz ją z T celu, żeby zranić."
+],
+[
+"Self",
+"zasięg na siebie",
+"Czar działa na czarodzieja lub wokół niego. Można go rzucić, będąc w walce."
+],
+[
+"Signature spell",
+"czar podstawowy szkoły",
+"Możesz go wziąć zamiast jednego wylosowanego czaru."
+],
+[
+"Skirmish",
+"rozproszony szyk",
+"Modele stoją luźno, bez szeregów."
+],
+[
+"Start of Turn",
+"Początek tury",
+"Sprawdzasz, co dzieje się na starcie tury."
+],
+[
+"T (Toughness)",
+"wytrzymałość",
+"Chroni przed zranieniem."
+],
+[
+"Unit Strength (US)",
+"siła oddziału",
+"Suma modeli liczona według ich typu. Decyduje o wielu zasadach."
+],
+[
+"VP (Victory Points)",
+"punkty zwycięstwa",
+"Kto ma ich więcej na końcu, wygrywa."
+],
+[
+"W (Wounds)",
+"rany",
+"Ile ran wytrzyma model, zanim zginie."
+],
+[
+"Ward save",
+"rzut ochronny",
+"Dodatkowa obrona po pancerzu. AP na nią nie działa."
+],
+[
+"Wheel",
+"skręt",
+"Oddział skręca, obracając się wokół przedniego rogu."
+],
+[
+"WS (Weapon Skill)",
+"walka wręcz",
+"Im wyższa, tym łatwiej trafić wręcz i trudniej zostać trafionym."
+]
+],
+"grupy": [
+{
+"n": "Tabele",
+"w": [
+{
+"n": "Trafienie w walce wręcz",
+"tab": "ws",
+"str": "148",
+"w": "Naturalna 1 zawsze chybia, a naturalna 6 zawsze trafia."
+},
+{
+"n": "Trafienie przy strzelaniu",
+"str": "138–139",
+"t": [
+[
+"BS",
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9",
+"10"
+],
+[
+"Trafia na",
+"6+",
+"5+",
+"4+",
+"3+",
+"2+",
+"2+",
+"2+",
+"2+",
+"2+",
+"2+"
+],
+[
+"Przerzut",
+"–",
+"–",
+"–",
+"–",
+"–",
+"6+",
+"5+",
+"4+",
+"3+",
+"2+"
+]
+],
+"cz": [
+{
+"n": "Modyfikatory, po -1 za każdy",
+"k": [
+[
+"Ruch",
+"Oddział ruszył się w tej turze."
+],
+[
+"Daleki zasięg",
+"Cel jest dalej niż połowa zasięgu broni."
+],
+[
+"Stand & Shoot",
+"Strzał w odpowiedzi na szarżę."
+],
+[
+"Partial cover",
+"Część celu jest zasłonięta. Full cover daje -2."
+],
+[
+"Skirmishers",
+"Cel w Skirmish z modelami o Unit Strength 1."
+]
+]
+},
+{
+"n": "Gdy potrzeba więcej niż 6",
+"k": [
+[
+"7+",
+"Wyrzuć 6, potem jeszcze 4+."
+],
+[
+"8+",
+"Wyrzuć 6, potem 5+."
+],
+[
+"9+",
+"Wyrzuć 6, potem drugą 6."
+],
+[
+"10+",
+"Nie da się trafić."
+]
+]
+}
+]
+},
+{
+"n": "Zranienie",
+"tab": "st",
+"str": "140",
+"w": "Równe S i T to 4+, a każdy punkt różnicy zmienia wynik o 1. Kreska: zranić się nie da."
+},
+{
+"n": "Pancerz i Ward save",
+"str": "141",
+"t": [
+[
+"Pancerz",
+"Wartość"
+],
+[
+"Bez pancerza",
+"7+"
+],
+[
+"Light armour",
+"6+"
+],
+[
+"Heavy armour",
+"5+"
+],
+[
+"Full plate armour",
+"4+"
+],
+[
+"Shield",
+"lepszy o 1"
+],
+[
+"Barding",
+"lepszy o 1"
+]
+],
+"cz": [
+{
+"k": [
+[
+"Granica",
+"Pancerz nie może być lepszy niż 2+."
+],
+[
+"AP",
+"Odejmij AP od rzutu na pancerz, nie od wartości."
+],
+[
+"Ward save",
+"AP nie ma na niego wpływu."
+],
+[
+"Parry",
+"Hand weapon z tarczą w walce: pancerz lepszy o 1, najwyżej 3+."
+]
+]
+}
+]
+},
+{
+"n": "Typy oddziałów",
+"str": "190–197",
+"w": "US: Unit Strength jednego modelu. Szereg: ile modeli trzeba, żeby szereg się liczył. Bonus: najwyższy Rank Bonus.",
+"t": [
+[
+"Typ",
+"US",
+"Szereg",
+"Bonus"
+],
+[
+"Regular Infantry",
+"1",
+"5",
+"+2"
+],
+[
+"Heavy Infantry",
+"1",
+"4",
+"+2"
+],
+[
+"Monstrous Infantry",
+"3",
+"3",
+"+2"
+],
+[
+"Swarms",
+"3",
+"–",
+"–"
+],
+[
+"Light Cavalry",
+"2",
+"5",
+"+1"
+],
+[
+"Heavy Cavalry",
+"2",
+"4",
+"+1"
+],
+[
+"Monstrous Cavalry",
+"3",
+"3",
+"+1"
+],
+[
+"War Beasts",
+"1",
+"5",
+"+1"
+],
+[
+"Light Chariots",
+"3",
+"3",
+"+1"
+],
+[
+"Heavy Chariots",
+"5",
+"–",
+"–"
+],
+[
+"Monstrous Creatures",
+"W",
+"–",
+"–"
+],
+[
+"Behemoths",
+"W",
+"–",
+"–"
+],
+[
+"War Machines",
+"W",
+"–",
+"–"
+]
+],
+"cz": [
+{
+"k": [
+[
+"W w kolumnie US",
+"Unit Strength równa się początkowej liczbie Wounds."
+]
+]
+}
+]
+}
+]
+},
+{
+"n": "Walka i morale",
+"w": [
+{
+"n": "Wynik starcia",
+"str": "151–152",
+"t": [
+[
+"Za co",
+"Punkty"
+],
+[
+"Każda niewybroniona rana",
+"+1"
+],
+[
+"Rank Bonus",
+"+1 za szereg"
+],
+[
+"Sztandar",
+"+1"
+],
+[
+"Battle Standard",
+"+1"
+],
+[
+"Atak z boku",
+"+1"
+],
+[
+"Atak z tyłu",
+"+2"
+],
+[
+"Wyższa pozycja",
+"+1"
+],
+[
+"Overkill w wyzwaniu",
+"+1 za ranę, maks. +5"
+],
+[
+"Close Order, US 10 lub więcej",
+"+1"
+],
+[
+"Massed Infantry, większa US",
+"+1"
+]
+],
+"cz": [
+{
+"k": [
+[
+"Remis",
+"Strona z muzykiem dostaje +1, chyba że obie go mają."
+]
+]
+}
+]
+},
+{
+"n": "Break test",
+"str": "153–154",
+"w": "Przegrany rzuca 2D6 i dodaje różnicę punktów starcia. Porównaj z Ld.",
+"cz": [
+{
+"k": [
+[
+"Ucieczka",
+"Sama suma kości jest większa niż Ld. Oddział łamie się i ucieka 2D6\"."
+],
+[
+"Fall Back in Good Order",
+"Kości mieszczą się w Ld, ale po dodaniu różnicy już nie. Oddział cofa się o wyższą z 2D6 i sam się zbiera. Gdy zwycięzca ma ponad dwa razy większą Unit Strength, oddział ucieka."
+],
+[
+"Give Ground",
+"Suma z różnicą mieści się w Ld albo wypadła podwójna 1. Oddział cofa się o 2\"."
+],
+[
+"Przerzut",
+"Przy Battle Standard Bearerze w zasięgu można przerzucić obie kości."
+]
+]
+}
+]
+},
+{
+"n": "Pościg",
+"str": "155–157",
+"cz": [
+{
+"k": [
+[
+"Restrain",
+"Zdaj test Ld, żeby zostać w miejscu i się przeformować."
+],
+[
+"Follow up",
+"Podążasz za oddziałem, który zrobił Give Ground."
+],
+[
+"Pursuit",
+"Ścigasz uciekających. Dogoniony oddział jest zniszczony. Dogoniony po Fall Back in Good Order walczy dalej, a Ty liczysz się jako szarżujący."
+],
+[
+"Overrun",
+"Gdy wróg zginął co do modelu, możesz ruszyć dalej do przodu."
+]
+]
+}
+]
+},
+{
+"n": "Panic",
+"str": "160–161",
+"cz": [
+{
+"n": "Kiedy testować Ld",
+"k": [
+[
+"Straty",
+"Oddział stracił ponad 25% modeli w jednej fazie, poza fazą Combat."
+],
+[
+"Zniszczony sojusznik",
+"Własny oddział z Unit Strength 5 lub więcej zginął w 6\"."
+],
+[
+"Uciekający sojusznik",
+"Taki oddział złamał się lub cofnął z walki w 6\" albo przebiegł przez Twój oddział."
+]
+]
+},
+{
+"n": "Po nieudanym teście",
+"k": [
+[
+"Ponad 50% modeli",
+"Fall Back in Good Order."
+],
+[
+"50% lub mniej",
+"Oddział ucieka."
+]
+]
+}
+]
+}
+]
+},
+{
+"n": "Magia",
+"w": [
+{
+"n": "Rzucanie czarów",
+"str": "106–109",
+"cz": [
+{
+"k": [
+[
+"Rzut",
+"2D6 + połowa poziomu czarodzieja, w górę. Musi dać co najmniej wartość czaru."
+],
+[
+"Podwójna 6",
+"Czar się udaje i nie można go rozproszyć."
+],
+[
+"Podwójna 1",
+"Czar się nie udaje. Rzuć w tabeli Miscast."
+],
+[
+"Kiedy",
+"Enchantment i Hex w Conjuration, Conveyance w Remaining Moves, Magic Missile i Magical Vortex w Shooting, Assailment w Combat."
+]
+]
+}
+]
+},
+{
+"n": "Rozpraszanie",
+"str": "110",
+"cz": [
+{
+"k": [
+[
+"Rzut",
+"2D6 + połowa poziomu, w górę. Wynik musi być wyższy niż wynik rzucania."
+],
+[
+"Zasięg",
+"18\" dla poziomów 1 i 2, 24\" dla poziomów 3 i 4, od rozpraszającego do rzucającego."
+],
+[
+"Fated dispel",
+"Raz na turę można rozpraszać bez czarodzieja i bez premii za poziom."
+],
+[
+"Podwójna 6 i 1",
+"Podwójna 6 zawsze rozprasza. Podwójna 1 to porażka i rzut w tabeli Miscast."
+]
+]
+}
+]
+},
+{
+"n": "Miscast",
+"str": "109",
+"t": [
+[
+"2D6",
+"Efekt"
+],
+[
+"2–4",
+"Szablon 5\" na czarodzieju, trafienia S 10, AP -4"
+],
+[
+"5–6",
+"Szablon 3\" na czarodzieju, trafienia S 6, AP -2"
+],
+[
+"7",
+"Czarodziej dostaje trafienie S 4, AP -1"
+],
+[
+"8–9",
+"Czar działa z minimalnym wynikiem, ale to koniec czarów w tej turze"
+],
+[
+"10–12",
+"Czar działa bez możliwości rozproszenia, ale to koniec czarów w tej turze"
+]
+]
+}
+]
+},
+{
+"n": "Ruch i teren",
+"w": [
+{
+"n": "Szyki",
+"str": "100, 182–185",
+"cz": [
+{
+"k": [
+[
+"Close Order",
+"Zwarty szyk. Daje +1 do wyniku starcia przy Unit Strength 10 lub więcej. Teren łatwo go zakłóca."
+],
+[
+"Open Order",
+"Teren go nie zakłóca. Po zwykłym ruchu bez marszu może obrócić się o 90°."
+],
+[
+"Skirmish",
+"Modele stoją luźno i widzą w promieniu 360°. Bez Rank Bonus. Przed walką oddział ustawia się w szereg."
+],
+[
+"Marching Column",
+"Close Order w kolumnie maszeruje o 3 × M."
+]
+]
+}
+]
+},
+{
+"n": "Marsz i szarża: ograniczenia",
+"str": "118–124",
+"cz": [
+{
+"k": [
+[
+"Marsz blisko wroga",
+"W 8\" od nieuciekającego wroga trzeba zdać test Ld. Muzyk daje +1."
+],
+[
+"Po marszu",
+"Nie wolno strzelać, a w trakcie marszu można tylko skręcać (wheel)."
+],
+[
+"Kto nie szarżuje",
+"Oddział, który walczy, ucieka albo zebrał się w tej turze."
+]
+]
+}
+]
+},
+{
+"n": "Teren",
+"str": "268–271",
+"cz": [
+{
+"k": [
+[
+"Difficult terrain",
+"-1 M, a do szarży liczy się niższa kość."
+],
+[
+"Dangerous terrain",
+"Jak trudny, a do tego każdy model rzuca D6. Przy 1 traci 1 Wound."
+],
+[
+"Niska przeszkoda",
+"Liczy się jak trudny teren."
+],
+[
+"Wysoka przeszkoda",
+"Nie do przejścia."
+],
+[
+"Wzgórze",
+"Otwarty teren. Strzela jeden szereg więcej, a w walce jest +1 do wyniku starcia."
+],
+[
+"Disrupted",
+"Gdy 25% modeli stoi w trudnym terenie albo wróg z Unit Strength 5 lub więcej uderzył z boku lub tyłu, oddział traci Rank Bonus."
+]
+]
+}
+]
+}
+]
+},
+{
+"n": "Dowódcy i zwycięstwo",
+"w": [
+{
+"n": "Generał i sztandar armii",
+"str": "203",
+"cz": [
+{
+"k": [
+[
+"Generał",
+"Oddziały w jego Command range używają jego Ld, dopóki nie ucieka."
+],
+[
+"Battle Standard Bearer",
+"Oddziały w jego Command range przerzucają nieudane testy Panic i Rally oraz Break test."
+]
+]
+}
+]
+},
+{
+"n": "Punkty zwycięstwa",
+"str": "286",
+"w": "Dostajesz punkty (VP) za to, co stracił przeciwnik. On dostaje punkty za Twoje straty. Potem porównujecie sumy.",
+"t": [
+[
+"Oddział na koniec bitwy",
+"VP"
+],
+[
+"Zginął albo uciekł ze stołu",
+"cały koszt"
+],
+[
+"Ucieka",
+"połowa"
+],
+[
+"Zostało 25% siły lub mniej",
+"połowa"
+],
+[
+"Każdy inny",
+"0"
+],
+[
+"Generał przepadł",
+"koszt i +100"
+],
+[
+"Zdobyty sztandar",
+"+50"
+],
+[
+"Battle Standard Bearer przepadł",
+"koszt i +50"
+]
+],
+"cz": [
+{
+"n": "Przykład",
+"k": [
+[
+"Twoje punkty: 496",
+"Wrogi oddział za 200 pkt zginął (200). Wrogi oddział za 151 pkt ucieka (76, połowa w górę). Wrogi generał za 120 pkt zginął (120 za koszt i 100 premii)."
+],
+[
+"Przeciwnik: 150",
+"Zniszczył Twój oddział za 150 pkt."
+],
+[
+"Wynik",
+"Masz 346 VP więcej, czyli ponad 100, więc wygrywasz. To też ponad dwa razy więcej, więc Crushing Victory."
+]
+]
+},
+{
+"n": "Kto wygrywa",
+"k": [
+[
+"Mniej niż 100 VP różnicy",
+"Remis."
+],
+[
+"100 VP lub więcej",
+"Wygrywa ten, kto ma więcej."
+],
+[
+"Dwa razy więcej niż rywal",
+"Crushing Victory."
+]
+]
+}
+]
+},
+{
+"n": "Turniej: skala wygranej",
+"w": "Matched Play Guide. D remis, MV Marginal Victory, RV Resounding Victory, CV Crushing Victory. Wiersz to różnica VP, kolumna to wielkość bitwy.",
+"t": [
+[
+"Różnica",
+"do 1000",
+"do 1500",
+"do 2000",
+"do 3000",
+"3001+"
+],
+[
+"0–100",
+"D",
+"D",
+"D",
+"D",
+"D"
+],
+[
+"101–200",
+"MV",
+"D",
+"D",
+"D",
+"D"
+],
+[
+"201–300",
+"MV",
+"MV",
+"D",
+"D",
+"D"
+],
+[
+"301–450",
+"RV",
+"MV",
+"MV",
+"D",
+"D"
+],
+[
+"451–600",
+"RV",
+"MV",
+"MV",
+"MV",
+"D"
+],
+[
+"601–750",
+"RV",
+"RV",
+"MV",
+"MV",
+"MV"
+],
+[
+"751–950",
+"CV",
+"RV",
+"RV",
+"MV",
+"MV"
+],
+[
+"951–1150",
+"CV",
+"RV",
+"RV",
+"RV",
+"MV"
+],
+[
+"1151–1400",
+"CV",
+"CV",
+"RV",
+"RV",
+"RV"
+],
+[
+"1401–1700",
+"CV",
+"CV",
+"CV",
+"RV",
+"RV"
+],
+[
+"1701–2500",
+"CV",
+"CV",
+"CV",
+"CV",
+"RV"
+],
+[
+"2501+",
+"CV",
+"CV",
+"CV",
+"CV",
+"CV"
+]
+]
+}
+]
+}
+]
+}

@@ -1,0 +1,87 @@
+#the-death-of-a-general Generał Vampire Counts musi być czarodziejem. Gdy zginie, Necromantic Undead tracą Regeneration, a na końcu tej fazy i na początku każdej twojej tury testują Leadership: tyle ran, o ile nie zdały.
+#champions-of-slaughter Gdy generał wpadnie w Frenzy przez Blood Rage, wpadają w nią też własne oddziały w jego Command range.
+#the-spirit-of-kurnous Jeden oddział Glade Riders, Warhawk Riders lub Beast Packs na 1000 pkt może mieć Furious Charge i Impetuous za 10 pkt.
+#cry-of-war Wrogowie w Command range Death Hag mają -1 Ld, dopóki ona nie ucieka.
+#rune-of-khaine Postać ma +D3 ataków.
+#witchbrew Postać, jej wierzchowiec i jej oddział nie mogą stracić Frenzy.
+#unity-and-harmony Jade Warriors i Jade Lancers w 3" od własnych najemników przerzucają w walce 1 na trafienie.
+#gun-limbers Jedna machina na 1000 pkt może mieć Vanguard i Veteran: Great Cannon lub Mortar +5 pkt, Helstorm +10, Helblaster +15.
+#worthy-of-kurnous Po rozstawieniu wskaż wrogą postać lub potwora. Twoje modele przerzucają przeciw niemu naturalne 1 na trafienie. +100 VP, jeśli zginie, ucieknie ze stołu albo ucieka na koniec.
+#pious-fury Free Company Militia i Empire Road Wardens mają Hatred (all enemies) i Magic Resistance (-1).
+#warriors-of-chrace Elven Spearmen i Archers mogą mieć Lion Cloak za 10 pkt za oddział.
+#rasetra-the-second-dynasty Tomb Kings i Princes mają o 25 pkt więcej na magiczne przedmioty. Raz na bitwę kapłan odzyskuje z Arise! o 1 ranę więcej.
+#totem-of-endless-bloodletting Daemons of Khorne w Command range modelu, które w tej turze szarżowały, przerzucają naturalne 1 na trafienie.
+#the-eyes-of-chaos Champion Marauders lub Marauder Horsemen z Exalted Sorcererem w oddziale ma Gaze of the Gods.
+#holy-weapons Niemagiczne great weapons modeli z Questing Vow mają Armour Bane (2) i Magical Attacks.
+#noble-cavalry Do dwóch oddziałów Skeleton Horsemen można ulepszyć za +3 pkt za model: WS 3, Regeneration (5+) i Khopesh.
+#untrusting-allies Postacie Chaosu i Beastmenów nie dołączają do oddziałów drugiej strony ani do Chaos Cultists, a oddziały nie używają Leadership postaci z drugiej listy.
+#borne-aloft Postać i trzech tarczowników to jeden model na jednej podstawce z rozdzielonym profilem, jak kawaleria. Poza tym liczy się jako heavy infantry.
+#warriors-of-the-land Przy Fall Back in Good Order Peasant Levy same wybierają, którą kość odrzucić.
+#skulking-menace Nasty Skulkers zaczynają bitwę ukryci w Goblin Mob. Zapisz, gdzie są. Ujawniasz ich na początku pierwszej rundy walki tego oddziału. Nie mogą go opuścić i giną, jeśli oddział wcześniej zniknie.
+#cult-of-the-bloodied-hound Modele z tego kultu mają +1 WS.
+#phalanx Oddział w Close Order liczy się jak w Combat Order także wtedy, gdy jest głębszy niż szerszy: ma Rank Bonus i może szarżować, ale nie maszeruje ×3. Szarża wroga z First Charge nie robi go Disrupted.
+#troll-hunters Jedna postać na 1000 pkt (nie Ungrim) może mieć Scouts za 10 pkt.
+#spawn-of-khorne Spawn of Khorne ma Killing Blow.
+#butchers-cauldron Impact Hits (D3+1) zamiast (2). W Command sub-phase, poza walką, zdaj test na własne Leadership: po sukcesie postać i jej oddział mają do następnej tury Regeneration (5+), po porażce postać traci 1 W.
+#reclaimed-glory Armia nie modli się przed bitwą. Oddział zyskuje Blessings of the Lady po overrun, dogonieniu uciekającego wroga albo gdy jego postać zabije wrogą postać w wyzwaniu. Raz utracone już nie wraca.
+#hunting-packs Goblin Wolf Rider Mob może zamienić Open Order i Skirmishers na Close Order i Horde.
+#lay-in-wait Jeden oddział Skeleton Skirmishers na 1000 pkt ma Ambushers za darmo.
+#striking-a-grudge Po rozstawieniu wskaż wrogą postać. Cała armia ma wobec niej Hatred. +75 VP, jeśli zginie, ucieknie ze stołu albo ucieka na koniec.
+#guardians-of-the-herdstones Doombulls i Gorebulls mogą wydać do 50 pkt na Chaos Mutations i Gifts of Chaos.
+#servants-of-loec Shadowdancer może używać Dances of Loec także bez oddziału Wardancers.
+#forbidden-poisons Assassin wybiera jedną truciznę. Black Lotus: każda niewybroniona rana daje wrogiej postaci -1 Ld do końca bitwy. Dark Venom: Killing Blow. Manbane: rani zawsze na 4+.
+#war-balloons Jedna Sky Lantern na 1000 pkt może mieć Ambushers za 15 pkt. Raz na bitwę przerzuca rzut na wejście.
+#warriors-of-the-wilderness Po rozłożeniu terenu dostawiasz jeden trudny teren (od 3" do 9"), poza strefą przeciwnika i ponad 6" od special feature.
+#ancient-enemies Wszystkie oddziały mają Hatred (Beastmen Brayherds).
+#spawn-of-nurgle Spawn of Nurgle ma Poisoned Attacks.
+#shades-of-death Do dwóch oddziałów Skeleton Skirmishers można ulepszyć za +3 pkt za model: Ethereal i Magical Attacks.
+#magics-of-the-dark-gods Generałem musi być Doombull lub Gorebull. Za 35 pkt może być czarodziejem poziomu 1, za 65 pkt poziomu 2 (Battle Magic lub Dark Magic). Może czarować w pancerzu.
+#on-da-move Wszystkie postacie muszą być na wierzchowcach.
+#questing-heroes Postacie z Chivalrous Vow mogą złożyć Noble Pledge, a oddziały Knightly Pledge. Oddział, który wypełni ślub, odzyskuje Blessings of the Lady.
+#masterful-outriders Jeden oddział Skeleton Horse Archers na 1000 pkt ma Chariot Runners za darmo.
+#crusading-knights Wymienione postacie i oddziały mają Crusader's Zeal. Te z Knight's Vow mogą za darmo zamienić go na Crusader's Vow.
+#fury-of-chaos Warhoofs i Centigors mogą zamienić Drunken na Furious Charge i Impetuous. Jeden Warhoof i jeden Centigor Herd mogą dostać do tego Hatred (all enemies).
+#expeditionary-marksmen Jeden oddział Thunderers na 1000 pkt (+1 pkt za model) oraz inżynierowie (+10 pkt) mogą nie mieć kary za strzelanie po ruchu.
+#zandri-the-third-dynasty Postacie dynastii na Skeleton Chariots mają First Charge, przerzut 1 w Dangerous Terrain i Impact Hits z AP -1.
+#cult-of-the-carrion-crow Modele z tego kultu mają +1 T.
+#the-outcast-knights Za każdą postać z Renegade Knight jeden oddział Freeblade Knights może mieć Lance Formation i Noble Disdain za +2 pkt za model.
+#handgun-drill Raz na bitwę każdy detachment State Missile Troops może strzelać z jednego dodatkowego szeregu.
+#wards-of-grimnir Oddział z chorążym może za +1 pkt za model mieć 6+ Ward save przeciw niemagicznemu ostrzałowi.
+#netters Gdy zaczyna się walka oddziału, rzuć D6. Na 2+ wybrany wróg jest zaplątany i ma -1 S (minimum 1) do końca fazy. Na 1 karę dostaje sam oddział.
+#warriors-of-the-wind Jeden oddział Peasant Levy na 1000 pkt może mieć Reserve Move i Scouts za +2 pkt za model.
+#black-lotus Każda niewybroniona rana zadana wrogiej postaci daje jej -1 Ld do końca bitwy.
+#dark-venom Postać ma Killing Blow.
+#manbane Na zranienie zawsze wystarcza 4+, bez względu na T celu.
+#tower-shields Tarcza poprawia pancerz o 3 (zamiast 1) przeciw atakom z przodu. Z boku i z tyłu nie działa.
+#spawn-of-slaanesh Spawn of Slaanesh ma Strike First.
+#blood-frenzy Gdy wierzchowiec zada niewybronioną ranę, wpada w Frenzy, nawet jeśli wcześniej ją stracił. Jeździec nie dostaje +1 A.
+#function-over-form Cannon, Organ Gun i Flame Cannon mogą mieć T mniejsze o 1, ale tracą wtedy Move or Shoot.
+#armies-of-the-sea-lord Postacie mogą wybrać tylko honor Shadow Stalker, Pure of Heart lub Sea Guard.
+#vassals-of-the-great-land Wszyscy Royal Heralds mają Honour Thy King, nawet gdy nie są generałem. Generał może jechać na Necrolith Bone Dragon za 195 pkt.
+#shimmering-quickness Jeden oddział Wardancers może mieć Reserve Move za +1 pkt za model, a jeden Shadowdancer za 10 pkt.
+#crusaders-zeal Maksymalny zasięg szarży +1" i +1 do rzutu na szarżę. Oddział ma też Impetuous.
+#ancient-sorcery Beastmen Shamans mogą też znać czary z Lore of Primal Magic.
+#primal-magic Bray-Shaman może znać czary z Lore of Primal Magic.
+#in-tune-with-nature Wood Elf Mages, Treeman Ancients i Branchwraiths mogą też znać czary z Lore of the Wilds.
+#grail-monk Grail Monk działa jak champion. Oddział z nim i Yeomanem ma dwóch championów.
+#cult-of-the-slithering-serpent Modele z tego kultu mają Poisoned Attacks.
+#the-outlaw-and-renegade Za każdą postać z Noble Outlaw jeden oddział Hireling Outriders może mieć Ambushers za +1 pkt za model.
+#solitary-fighters Black Orc Bosses nie mają zasad Da Boyz ani Quell Impetuosity.
+#lybaras-the-fourth-dynasty Tomb Kings i Princes mają Hatred (all enemies) i Poisoned Attacks. Po rozstawieniu wskaż wrogą postać: +50 VP, jeśli zginie w wyzwaniu.
+#worst-among-equals Generałem musi być Ungrim, a bez niego Daemon Slayer lub Dragon Slayer. Slayer jako generał nie ma Inspiring Presence.
+#warriors-of-faith Z Blessings of the Lady modele z Questing Vow mają 5+ Ward save przeciw każdej ranie, bez względu na siłę ataku.
+#pledges-of-honour Śluby na czas bitwy: Noble Pledges dla postaci i Knightly Pledges dla oddziałów. Każdy ma warunek i nagrodę.
+#the-hierophant Armia musi mieć Liche Priesta. Hierophantem jest ten z najwyższym poziomem; wskaż go przed rozstawieniem. Gdy zginie, Nehekharan Undead tracą Regeneration, a na końcu tej fazy i na początku każdej twojej tury testują Leadership: tyle ran, o ile nie zdały.
+#quatar-the-fifth-dynasty Necrotects mają Ld 8, a Tomb Kings i Princes zasadę Commander of Constructs.
+#noble-pledges-of-honour Postać z Questing Vow (w Questing Host z każdym Chivalrous Vow) może złożyć ślub: Conquest, Duel, Hunter, Mage-slayer, Victory lub Wrath. Zapisz go na rozpisce i pokaż przeciwnikowi. Działa raz.
+#the-crusaders-vow Model ma Veteran. Nie testuje Panic z powodu oddziałów Peasantry. Nie łączy się w jeden oddział z modelami Peasantry.
+#grail-reliquae Stoi w środku frontu i zajmuje miejsce sześciu modeli. Dopóki żyją Battle Pilgrims, nie traci ran. Liczy się jako chorąży i muzyk. W 12" od nieuciekającego modelu z Grail Vow jego oddział ma Immune to Psychology i Unbreakable.
+#veteran-outriders Jeden oddział Outriders strzela bez zasady Ponderous.
+#cult-of-the-fell-raptor Modele z tego kultu mają 6+ Ward save przeciw niemagicznym atakom.
+#the-wandering-duelists Za każdą postać z Wandering Diestro jeden oddział Border Princes Brigands może mieć +1 WS za +2 pkt za model. Raz na bitwę wróg musi przerzucić przeciw niemu udane trafienia w walce.
+#engine-of-the-gods Ancient Stegadon z tą machiną ma Arcane Configuration (przy dwóch lub więcej machinach czarodzieje w 6" mają +1 do rzucania) i Burning Alignment (Bound spell z Power Level 3, 8+, 15": 2D6 trafień S 4 bez AP, Flaming).
+#spawn-of-tzeentch Spawn of Tzeentch ma Flaming Attacks i Magical Attacks.
+#human-form W ludzkiej formie Cathayan Dragon działa jak postać typu heavy infantry.
+#dark-coven Bray-Shaman ma +1 do rzucania i rozpraszania, gdy w jego Command range jest inny własny czarodziej. Naturalna podwójna 1 oznacza Miscast dla niego i wszystkich własnych czarodziejów w tym zasięgu.
+#protectors-of-the-ancient-wood Oddział, który kontroluje special feature, przerzuca w walce naturalne 1 na trafienie i zranienie.
+#from-the-mists Po rozstawieniu, przed Scouts i Vanguard, możesz przestawić jeden swój oddział w inne miejsce swojej strefy.

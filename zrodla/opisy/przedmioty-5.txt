@@ -1,0 +1,115 @@
+#standard-of-slaughter W turze szarży +D3 do wyniku walki.
+#standard-of-the-cursing-word Po fazie, w której wróg zabił modele z oddziału, testuje Leadership. Po porażce dostaje D3 trafień S 2 bez AP za każdy zabity model.
+#standard-of-the-fell-warrior Jednorazowe. W Remaining Moves darmowe redress the ranks tuż przed ruchem. Potem oddział rusza się normalnie, ale bez zwrotów.
+#standard-of-wei-jin Oddział ma Fear. Wrogowie w 12" mają -1 Ld w testach Fear, Panic i Terror.
+#star-lance Lanca, działa tylko w turze szarży.
+#stone-of-spite Jednorazowe. W Command sub-phase, poza walką: do następnej tury wszyscy czarodzieje, także własni, mają -2 do rzucania.
+#storm-banner Jednorazowe. W Command sub-phase: do następnej tury wrogowie nie używają Fly, a ich ostrzał ma -1 na trafienie.
+#storm-daemon Bound spell z Power Level 1, Magic Missile, 8+, 18": D3+1 trafień S 5, AP -2.
+#storms-wrath Premia do siły działa tylko przeciw wrogom zaszarżowanym w tej turze.
+#stream-of-contagion Breath Weapon z Magical Attacks.
+#strollaz-rune Oddział ma Vanguard.
+#sun-and-moon-blades Killing Blow zadany właścicielowi na 4+ jest sparowany i nie działa.
+#sun-standard-of-chotec Wróg nie może zrobić Stand & Shoot przeciw oddziałowi, a strzelający do niego mają -1 na trafienie.
+#supernatural-horror Wampir ma Terror.
+#sword-of-battle Miecz: +1 S i +1 atak.
+#sword-of-heroes Na zranienie zawsze wystarcza 5+, bez względu na T celu.
+#sword-of-justice Przerzut nieudanych zranień.
+#sword-of-kings Killing Blow działa na naturalne 5 i 6.
+#sword-of-might Prosty miecz: +1 S.
+#sword-of-reaving Jeśli ataki nie zadały żadnej rany, właściciel dostaje D3 trafień S 4, AP -1.
+#sword-of-ruin Przeciw tej broni nie działa pancerz, Ward save ani Regeneration.
+#sword-of-sorrow Broń tylko do strzelania. Ward save i Regeneration przeciw niej nie działają.
+#sword-of-striking W walce +1 na trafienie.
+#sword-of-swiftness Miecz ze Strike First.
+#sword-of-the-quest Profil wybierasz na początku rundy walki: jedną ręką bije pierwszy, oburącz bije ostatni, ale mocniej.
+#sword-of-the-stout-hearted Miecz oburęczny, daje właścicielowi Immune to Psychology.
+#tablets-of-tahoth Jednorazowe, najwyżej trzy na postać. Każda użyta tabliczka daje +1 do rzucenia czaru.
+#talisman-of-authority Jednorazowe. W jednej fazie walki wróg, który chce zaatakować postać, testuje Leadership. Po porażce nie atakuje.
+#talisman-of-protection 5+ Ward save.
+#talisman-of-the-carrion-crow Regeneration (5+) i Poisoned Attacks.
+#talisman-of-the-soaring-eagle Magic Resistance (-2) i 5+ Ward save przeciw Magical Attacks.
+#talons-of-the-storm Magiczna broń z AP -2.
+#tapestry-of-conquered-lands Sztandar zdobyty przez oddział daje 100 VP.
+#tapestry-of-sigmars-triumph W pierwszej rundzie walki oddział przerzuca naturalne 1 na zranienie.
+#tapestry-of-talsyn Command range chorążego 18", a własne oddziały w nim mają +1 Ld (najwyżej 10). Tylko w Host of Talsyn.
+#taskmasters-scourge W Command sub-phase zdaj test na własne Leadership: do następnej tury postać i jej oddział mają +D3 M.
+#tenderiser Ciężka broń: bije ostatnia, +1 atak, a każda rana zabiera D3 W.
+#the-accursed-armour Full plate armour i +1 T, ale -1 WS i -1 I.
+#the-all-seeing-eye-of-numas Przy strzelaniu ignoruje osłonę, a las nie zasłania widoku.
+#the-armour-of-dust Full plate armour, którego nic nie zmienia (także AP). Każda naturalna 1 na pancerz zabiera 1 T do końca bitwy.
+#the-armour-of-fate Heavy armour z przerzutem nieudanego pancerza. Naturalna 1 na przerzucie: trafienie S 5 bez pancerza.
+#the-armour-of-jet Heavy armour, w którym można czarować. W tabeli Miscast -1 do rzutu.
+#the-armour-of-skaldour Heavy armour i 4+ Ward save przeciw Killing Blow i Multiple Wounds.
+#the-armour-of-the-warbird Heavy armour, Counter Charge, Fly (9) i Swiftstride, ale postać nie może dołączyć do oddziału.
+#the-axe-of-abandon Extra Attacks (+D3). Po wyrzuceniu 3 właściciel ma -1 na trafienie do końca tej fazy walki.
+#the-axe-of-dargo Potężny topór: +2 S i AP -3.
+#the-axes-of-khorgor W walce przerzut naturalnych 1 na zranienie.
+#the-banner-of-lothern Z thrusting spears bije też połowa modeli z trzeciego szeregu (w górę).
+#the-banner-of-the-bold Oddział ma Veteran.
+#the-banner-of-the-dark-heart W testach Fear, Panic i Terror oddział rzuca dodatkową D6 i odrzuca najwyższą, ale nie korzysta z Leadership generała.
+#the-banner-of-the-free-state-of-nuln Oddział ma Stubborn. Tylko w City-state of Nuln.
+#the-banner-of-the-resolute-dead W testach Leadership i Break oddział rzuca dodatkową D6 i odrzuca najwyższą, ale ma -1 M.
+#the-banner-of-xen-wun Wróg szarżowany przez oddział musi zdać test Leadership, żeby zrobić Stand & Shoot lub Fire & Flee. Po porażce robi Hold.
+#the-beast-banner Maksymalny zasięg szarży +3" i +D3 do rzutu na szarżę.
+#the-big-red-raggedy-flag Oddział ma +1 WS i +1 do wyniku walki.
+#the-black-maul Extra Attacks (+D6). Każda wyrzucona 6 zabiera właścicielowi 1 WS do końca bitwy.
+#the-blackened-plate Full plate armour i 3+ Ward save przeciw Flaming Attacks.
+#the-blade-of-leaping-gold Ostrze z D3 dodatkowymi atakami i Armour Bane (2).
+#the-blazing-banner Oddział ma Flaming Attacks.
+#the-blessed-blade-of-ptra Zraniony wróg ma do końca bitwy -1 na trafienie, w strzelaniu i w walce.
+#the-brass-cleaver Przy naturalnej 6 na zranienie nie działa pancerz, Ward save ani Regeneration.
+#the-brazen-blade Przy naturalnej 6 na zranienie nie działa Ward save ani Regeneration.
+#the-briar-bow Trafienie zadaje tyle trafień, ile wskaże Artillery dice. Misfire: jedno trafienie w strzelca, a łuk się niszczy.
+#the-bronze-shield Tarcza. Gdy Assailment, Magic Missile lub Vortex zrani postać, rzucający dostaje D3 trafień S 4, AP -2. Działa raz.
+#the-chariot-of-the-gods Impact Hits mają Flaming i Magical Attacks. W Nehekharan Royal Host może dołączyć do Tomb Guard Chariots.
+#the-cloak-of-beards Postać ma Terror, ale inne modele nie mogą używać jej Leadership.
+#the-collar-of-zorga W walce wrogie wierzchowce i zwierzęta pociągowe mają -1 na trafienie postaci i jej oddziału.
+#the-conquerors-blade W wyzwaniu Killing Blow działa na 5 i 6. Zabicie wrogiego generała w wyzwaniu daje 100 VP.
+#the-crown-of-fury Furious Charge i Impetuous (nie dla wierzchowca).
+#the-crown-of-nehekhara My Will Be Done Settry działa na wszystkie Nehekharan Undead w 6".
+#the-dolorous-blade Profil wybierasz na początku rundy walki: Rapid Strikes (dużo ataków) albo Deadly Blows (mocne ciosy).
+#the-fellblade Nie działa przeciw niej pancerz, Ward save ani Regeneration. W swojej Command sub-phase rzuć D3: na 1 właściciel traci 1 W.
+#the-fires-of-nan-gau Jednorazowa Breath Weapon.
+#the-flail-of-conquered-kings Premia do siły działa tylko przeciw wrogom zaszarżowanym w tej turze.
+#the-flaming-sword Cele z Flammable rani zawsze na 4+. Właściciel nie może dołączyć do oddziału z Regeneration.
+#the-flayed-hauberk Heavy armour, w którym można czarować, i 6+ Ward save.
+#the-fur-of-sharggu Przeciw niemagicznemu ostrzałowi pancerz lepszy o 2 (najwyżej 2+).
+#the-gleaming-pennant Jednorazowe. Przerzut jednego nieudanego testu Leadership (nie Break).
+#the-golden-shield Tarcza. W walce wrogowie przerzucają naturalne 6 na trafienie postaci.
+#the-gore-banner Wróg, który chce zaszarżować oddział, testuje Leadership. Po porażce nie rusza się i liczy się to jako nieudana szarża.
+#the-graven-sceptre Na zranienie zawsze wystarcza 4+, bez względu na T celu.
+#the-griffon-helm 5+ Ward save. Killing Blow zabiera Hansowi tylko 1 W, a pancerz i Regeneration działają.
+#the-guiding-eye Jednorazowe. W jednej fazie strzelania postać i jej oddział przerzucają nieudane trafienia.
+#the-jade-banner +2 do wyniku walki.
+#the-kinbands-of-argwylon Oddział ma Magic Resistance (-1).
+#the-kinbands-of-atylwyth Oddział przerzuca naturalne 1 na trafienie. Armia może mieć wtedy najwyżej jeden oddział Tree Spirit na 1000 pkt.
+#the-kinbands-of-cavaroc Oddział ma Vanguard i +1 M (także wierzchowce).
+#the-kinbands-of-cythral Oddział zdaje automatycznie testy Dangerous Terrain i ma 5+ Ward save przeciw ranom od potworów.
+#the-kinbands-of-modryn W fazie strzelania oddział przerzuca naturalne 1 na zranienie.
+#the-kinbands-of-torgovann Jedna wybrana niemagiczna broń do walki ma AP lepsze o 1. Zapisz ją na rozpisce.
+#the-lammasus-beard Oddział ma 6+ Ward save i Magic Resistance (-2). Własne oddziały w 6" mają 5+ Ward save w fazie strzelania i Magic Resistance (-1).
+#the-loremasters-cloak Postać i jej oddział mają 4+ Ward save przeciw Magic Missile.
+#the-mantle-of-heaven Przeciw niemagicznemu ostrzałowi pancerz lepszy o 2 (najwyżej 2+).
+#the-mask-of-the-furnace Pancerz lepszy o 1 (najwyżej 2+) i 3+ Ward save przeciw Flaming Attacks.
+#the-might-of-miragliano +1 Ld, Stubborn i Tilean Stoicism.
+#the-monkey-kings-wisdom Broń ze stałą siłą 10 i AP -4.
+#the-mouldering-banner Strzelający do oddziału mają -1 na trafienie, ale własne oddziały w 6" też strzelają z -1.
+#the-noble-outlaw +1 BS, +1 Ld i Hold the Line. Może kupować przedmioty Empire of Man, broń strzelecką oraz Ambushers albo Scouts (po 10 pkt).
+#the-obsidian-pendant 4+ Ward save przeciw Magic Missile. Po pierwszym nieudanym rzucie przedmiot się niszczy.
+#the-pariah-stone Kto chce rzucić czar na postać, najpierw testuje Leadership. Po porażce musi wybrać inny cel.
+#the-pelt-of-charandis Regeneration (5+). Pancerz lepszy o 1 w walce, a o 2 (najwyżej 2+) przeciw niemagicznemu ostrzałowi.
+#the-plague-chalice Każdy naturalny dublet przy rzucaniu (poza podwójną 1) to perfect invocation, ale postać dostaje wtedy trafienie S 4 bez pancerza.
+#the-rangers-glass +1 do rzutu o pierwszą turę, gdy ma go generał. Jeśli mają go obaj generałowie, rzut decyduje, czyj działa.
+#the-renegade-knight +1 WS, +1 S, Noble Disdain i Veteran. Może kupować przedmioty Kingdom of Bretonnia.
+#the-scarab-brooch-of-usirian 5+ Ward save.
+#the-screaming-banner Wróg testujący Fear przez ten oddział rzuca dodatkową D6 i odrzuca najniższą.
+#the-seal-of-parravon Postać trafia zawsze na 3+, bez względu na WS celu.
+#the-shroud-of-shiyama Oddział ma Fear, a jeśli już miał Fear, to Terror.
+#the-silver-horn Postać i jej oddział przerzucają D6 ze Swiftstride.
+#the-skull-of-the-unicorn-lord 6+ Ward save przeciw niemagicznym atakom i 5+ przeciw magicznym.
+#the-slayer-crown Pancerz lepszy o 2 i 5+ Ward save.
+#the-soiled-tapestry Oddział ma Hatred (all enemies), ale wszyscy wrogowie mają Hatred wobec niego.
+#the-spear-of-kurnous Osobny profil do rzutu i do walki. Rzucona działa jak bolt thrower (Through & Through).
+#the-staff-of-the-elements Lady Élisse może wymienić dwa wylosowane czary na dwa signature spells z Elementalism lub Lore of the Lady.
+#the-sword-of-nan-gau Magiczny miecz z AP -3.

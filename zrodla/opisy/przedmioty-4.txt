@@ -1,0 +1,128 @@
+#rune-of-blazing-fury Model ma Flaming Attacks.
+#rune-of-burning Machina wojenna ma Flaming Attacks.
+#rune-of-cleaving AP broni lepsze o 1 za każdą taką runę.
+#rune-of-concussive-force Trafiony oddział ma Stupidity do twojej następnej tury.
+#rune-of-confusion Szarża na front oddziału jest nieuporządkowana.
+#rune-of-courage Oddział automatycznie zdaje testy Fear i Terror.
+#rune-of-endless-battle W turze szarży każdy atak, który zada niewybronioną ranę, daje od razu kolejny atak. Dodatkowe ataki i Impact Hits już go nie dają.
+#rune-of-fear Oddział ma Fear.
+#rune-of-fire Broń ma Flaming Attacks.
+#rune-of-forging Jednorazowe. Przerzut jednego Misfire na Artillery dice.
+#rune-of-fortitude +1 T za każdą taką runę.
+#rune-of-fury +1 A za każdą taką runę.
+#rune-of-grit Model ma +1 T.
+#rune-of-iron Model ma +1 W.
+#rune-of-luck Jednorazowe. Przerzut jednego nieudanego trafienia, zranienia lub pancerza.
+#rune-of-might +1 S za każdą taką runę.
+#rune-of-molten-steel Broń ma Flaming Attacks.
+#rune-of-parrying Wrogowie atakujący właściciela w walce mają -1 na trafienie.
+#rune-of-passage Postać i jej oddział mają Move Through Cover.
+#rune-of-preservation Killing Blow i Multiple Wounds zabierają tylko 1 W.
+#rune-of-rapid-fire Broń ma Multiple Shots (2) i Quick Shot.
+#rune-of-reloading Machina może strzelać co turę, nawet po awarii w poprzedniej.
+#rune-of-shielding 6+ Ward save, lepszy o 1 za każdą kolejną taką runę.
+#rune-of-skewering Bolt thrower ma +1 S, a pancerz przeciw niemu nie działa.
+#rune-of-speed +1 I za każdą taką runę.
+#rune-of-spellbreaking Jednorazowe. Automatycznie rozprasza czar.
+#rune-of-stone Jednorazowe. Przerzut jednego nieudanego pancerza za każdą taką runę.
+#rune-of-striking +1 WS za każdą taką runę.
+#rune-of-the-beast-ascendant Bestigor, Gor i Ungor Herds w Command range mają +1 Ld (najwyżej 10).
+#rune-of-the-dauntless Model zawsze rzuca i przyjmuje wyzwania, a w wyzwaniu przerzuca nieudane trafienia.
+#rune-of-the-dishonoured Z ostatnią raną model ma 3+ Ward save. Zabity nie daje VP, a jeśli przeżyje, przeciwnik dostaje VP równe jego kosztowi.
+#rune-of-the-furnace 3+ Ward save przeciw Flaming Attacks.
+#rune-of-the-hateful Model ma Hatred (all enemies).
+#rune-of-the-reckless Frenzy i +1 na trafienie w walce, ale wrogowie też mają +1 na trafienie tego modelu.
+#rune-of-the-true-beast Wrogie potwory w 6" mają -1 WS.
+#rune-of-warding Jednorazowe. 2+ Ward save przeciw jednej ranie.
+#rune-of-wrath Model ma +1 A.
+#runefang Na zranienie zawsze wystarcza 2+, bez względu na T celu.
+#sacrament-of-the-lady Jednorazowe. +2 do rzucenia czaru.
+#sacred-incense Strzelający do postaci i jej oddziału mają -1 na trafienie.
+#scale-of-false-promise Heavy armour, +1 T i +1 W, ale postać ma Stupidity. Jeśli już ją miała, dodaje 1 do rzutu w tym teście.
+#scarab-brooch Oddział z From Beneath the Sands może wyjść w 18" od Liche Priesta zamiast 12".
+#sceptre-of-de-noirot Invocation of Nehek dwa razy w Command sub-phase. Przy każdym użyciu rzuć D6: na 1 postać traci 1 W.
+#sceptre-of-power +1 do rzucania i rozpraszania. Każdy naturalny dublet: postać dostaje trafienie S 10, AP -3.
+#scimitar-of-skultar Ostrze: każda rana zabiera 2 W.
+#scimitar-of-the-sun-resplendent Ognisty miecz z D3 dodatkowymi atakami.
+#scourge-of-the-burdened Rzuca Call of the Wild jako Bound spell z Power Level 2.
+#scout-kindred Quick Shot i Scouts.
+#scroll-of-awakening Magic Missile, 9+, 27": szablon 3" na środku celu, trafienia S 4, AP -2.
+#scroll-of-binding Jednorazowe. Przy rzucaniu czaru rzucasz 3D6 zamiast 2D6. Dwie 1 na dowolnych kościach to miscast.
+#scroll-of-deathly-whispers Jednorazowe. Zamiast własnego czaru rzuca Deathly Cabal.
+#scroll-of-disruption Raz na turę przerzut rozpraszania (wszystkie kości).
+#scroll-of-fiery-convocation Jednorazowe. Zamiast własnego czaru rzuca Fireball.
+#scroll-of-invocation Jednorazowe. Czar wchodzi bez rzutu, z najniższym wymaganym wynikiem. Wróg może go normalnie rozpraszać.
+#scroll-of-obfuscation Jednorazowe. Zamiast własnego czaru rzuca Confounding Convocation.
+#scroll-of-righteous-smiting Enchantment, 7+, zostaje w grze: machiny w Command range przerzucają raz na turę jedną Artillery lub Scatter dice.
+#scroll-of-summoning Enchantment, 8+, 21": własny oddział odzyskuje D3 W, a do następnej tury ma Regeneration lepsze o 1.
+#scroll-of-the-outcast-dead Magical Vortex, 8+, 18", zostaje w grze: szablon 3" to trudny teren z rozrzutem D6" co turę. Oddział, który przez niego przejdzie lub na który najedzie, dostaje trafienie S 4, AP -2 z Multiple Wounds (D3), a po ranie testuje Panic.
+#scroll-of-transmogrification Jednorazowe. Zamiast rozpraszać: czar działa, potem rzucający musi wyrzucić na D6 najwyżej swój poziom. Inaczej zmienia się w żabę: cechy (poza W) spadają do 1, bez czarów i ekwipunku. Co turę wraca na 4+.
+#scroll-of-urgency Conveyance, 7+, 21": własny oddział, który już się ruszył w tej fazie (nie po nieudanej szarży), rusza się jeszcze raz.
+#scroll-of-withering Hex, 8+, 21", także we wroga w walce: do następnej tury -1 S, -1 I, bez Ward save i Regeneration.
+#scrolls-of-wei-jin Czarodziej zna o jeden czar więcej, ale na turę rzuca najwyżej tyle, ile wynosi jego poziom.
+#sea-guard Może jechać tylko na Lothern Skycutter i za darmo wziąć warbow. Ma Naval Discipline i Rallying Cry.
+#sea-raiders-crest Oddział ma Fear, a jeśli już miał Fear, to Terror. Tylko w Wolves of the Sea.
+#seal-of-xing-po Możesz wymienić dwa wylosowane czary na dwa signature spells z Lore of Yang albo Lore of Yin.
+#seed-of-rebirth Regeneration (5+).
+#serpent-staff Dwuręczny, zatruty kostur Liche Priesta.
+#shadow-magnet Strzelający do postaci i jej oddziału mają -1 na trafienie.
+#shadow-stalker Bez wierzchowca i bez heavy lub full plate armour. Za darmo bow of Avelorn. Ma Ambushers, Evasive, Fire & Flee, Move Through Cover i Scouts.
+#shadowed-mantle Light armour. W 6" od własnego oddziału nie można strzelać ani czarować do postaci, nawet jeśli jest najbliżej.
+#shield-of-ghrond Tarcza. Ataki na tę postać mają -1 S.
+#shield-of-nan-gau Tarcza. W turze, w której postać została zaszarżowana, pancerz lepszy o 2 (najwyżej 2+).
+#shield-of-ptra Tarcza. Wrogowie atakujący postać w walce mają -1 WS.
+#shield-of-the-gorgon Tarcza. Wrogowie w kontakcie mają -1 A (minimum 1). Tylko w Knightly Order.
+#shield-of-the-mirror-pool Tarcza. Gdy Magic Missile zrani postać, rzucający dostaje trafienie S 5, AP -2.
+#shield-of-the-warrior-true Tarcza i 5+ Ward save przeciw ranom w fazie strzelania.
+#shroud-of-iron Postać i jej oddział mają 6+ Ward save przeciw niemagicznym szablonom.
+#shroud-of-the-ancestor Oddział ma Hatred (Dwarfs).
+#sigil-of-asuryan Jednorazowe. Automatycznie rozprasza czar (nie perfect invocation).
+#sigil-of-centuries Wrogowie w 6" mają -1 I.
+#sigil-of-smoke-and-powder Strzelający do postaci i jej oddziału mają -1 na trafienie.
+#sigil-of-the-mage-queen Jednorazowe. +2 do rzucenia czaru.
+#silver-mirror Jednorazowe. Przy rozpraszaniu rzuć dodatkową D6 i odrzuć najniższą. Po sukcesie rzucający dostaje trafienie S 4, AP -2. Dwie 1: Outclassed.
+#silvery-wand Czarodziej zna o jeden czar więcej.
+#siren-song Jednorazowe. Na początku fazy szarż wroga wskaż oddział, który może zaszarżować ten model. Zdaje test Leadership, a po porażce musi szarżować.
+#siren-standard Wróg szarżowany przez oddział musi zdać test Leadership, żeby uciekać (także Fire & Flee). Po porażce robi Hold.
+#siriennes-locket Multiple Wounds zabiera postaci tylko 1 W.
+#skalm Jednorazowe. W Command sub-phase odzyskuje 1 W i do następnej tury ma +1 T.
+#skavenbrew Jednorazowe. W Command sub-phase, poza walką, zdaj test na własne Leadership: do następnej tury postać i jej oddział mają Frenzy.
+#skavenpelt-banner Oddział ma Frenzy i Hatred (Skaven).
+#skin-of-man Scouts i Vanguard.
+#skirmishers-blade W walce z boku lub od tyłu wroga przerzut nieudanych zranień.
+#skull-of-katam Postać i każdy czarodziej w 3", także wrogi, mają +1 do rzucania czarów.
+#skull-staff Zasięg rozpraszania +3" i +1 do rozpraszania.
+#skull-totem Oddział (bez wierzchowców) ma Furious Charge.
+#skullplucker Ostrze, które bije pierwsze i ma Killing Blow.
+#slayers-hourglass Wrogie potwory w kontakcie mają -1 WS.
+#sloppity-bilepiper Daemons of Nurgle zaczynające ruch w Command range mają +1 M.
+#slug-skin Wrogowie atakujący model i jego oddział w walce mają -1 na trafienie.
+#sorcerous-void Magic Resistance (-D3). Rzuć D3 przed rozstawieniem.
+#sorrows-end Miecz: +1 S, a każda rana zabiera 2 W.
+#soul-of-stone Wynik w tabeli Miscast możesz zmienić o +1 lub -1.
+#spangleshard 4+ Ward save, ale naturalna 1 na tym rzucie niszczy przedmiot.
+#sparkly-wizard-finda Magic Resistance (-2) i Hatred (enemy Wizards).
+#spear-of-talsyn Magiczna włócznia z AP -1.
+#spear-of-twilight Na zranienie zawsze wystarcza 3+, bez względu na T celu.
+#spell-eater Model może rozpraszać czary jak czarodziej poziomu 2.
+#spell-familiar Czarodziej zna o jeden czar więcej.
+#spelleater-axe Daje właścicielowi Magic Resistance (-2).
+#spellshield Tarcza i 5+ Ward save przeciw Magic Missile, Magical Vortex i Assailment.
+#spellthieving-sword Zraniony wrogi czarodziej zapomina jeden losowy czar do końca bitwy.
+#spirit-lantern Postać ma Terror i przerzuca naturalne 1 na zranienie demonów i nieumarłych.
+#spirit-longma-spear Tylko kawaleria, potwory i rydwany. Premie do siły i AP działają tylko w turze szarży.
+#spiteful-shield Tarcza. W walce każda naturalna 1 wroga na trafienie lub zranienie postaci daje mu trafienie S 4 bez AP.
+#spoilpox-scrivener Daemons of Nurgle w Command range przerzucają naturalne 1 na trafienie.
+#squintsoffens-marvellous-magnifier Postać i jej oddział nie mają kary za daleki zasięg. Tylko w City-state of Nuln.
+#staff-of-aeons Trafiony w walce model ma do końca bitwy pancerz gorszy o 1. Tylko w Mortuary Cult.
+#staff-of-awakening Piechota lub kawaleria wskrzeszana przez Arise! odzyskuje jeszcze D3 W.
+#staff-of-baduumm +D3 do rzucania czarów. Podwójna 1 lub 6: szablon 5" na postaci, trafienia S 6, AP -1, a kostur się niszczy.
+#staff-of-change Zraniony wróg testuje Toughness. Po porażce traci wszystkie pozostałe W.
+#staff-of-quietude W Command sub-phase zdaj test Leadership: znikają wszystkie czary pozostające w grze, także własne.
+#staff-of-solidity Jednorazowe. Możesz pominąć rzut w tabeli Miscast.
+#staff-of-the-lost-sun Osobny profil do strzelania i do walki.
+#stalwart-rune Machina wojenna ma +1 do wyniku walki.
+#standard-of-chaotic-glory Demony w Command range mają +1 Ld (najwyżej 10).
+#standard-of-hellish-vigour Oddział ma Reserve Move.
+#standard-of-mornings-chill Rzuca Swirling Mists jako Bound spell z Power Level 2.
+#standard-of-seeping-decay W walce oddział przerzuca naturalne 1 na zranienie.

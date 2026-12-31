@@ -1,0 +1,6 @@
+#bolt-throwers Strzela na BS obsługi, jak zwykła broń.
+#stone-throwers Strzela przez Bombardment, bez BS: kładziesz szablon 3" i losujesz rozrzut. Tabela Stone Thrower Misfire. Wartości w nawiasie i Multiple Wounds (D3+1) dotyczą modelu pod środkiem szablonu.
+#cannon Strzela przez Cannon Fire, bez BS: wskazujesz punkt, a kula leci i odbija się o wynik Artillery dice. Tabela Black Powder Misfire.
+#mortars Strzela jak katapulta (Bombardment), szablon 5", tabela Black Powder Misfire. Wartości w nawiasie i Multiple Wounds (D3) dotyczą modelu pod środkiem szablonu.
+#fire-throwers Strzela przez Column of Fire, bez BS. Tabela Black Powder Misfire.
+#organ-guns Liczba strzałów to suma dwóch Artillery dice (Multi-Barrelled). Tabela Black Powder Misfire.

@@ -1,0 +1,363 @@
+{
+"zr": "Matched Play Guide",
+"cele": {
+"strategic": {
+"n": "Strategic Locations",
+"str": "30–31",
+"o": "Znaczniki na okrągłych podstawkach 40 mm, ponad 3\" od terenu. Na koniec każdej tury znacznik kontroluje najbliższy oddział Core w 6\", który ma Unit Strength 10 lub więcej, nie ucieka i nie uległ Stupidity. Przy równej odległości decyduje większa Unit Strength, a gdy i ona jest równa, nikt go nie kontroluje. Za każdy kontrolowany znacznik dostajesz 30 VP na koniec tury każdego z graczy."
+},
+"special": {
+"n": "Special Features",
+"str": "29",
+"o": "Na środku stołu stoi charakterystyczny teren, najwyżej 6\" szeroki, nieprzekraczalny i zasłaniający widok. Kontroluje go najbliższy oddział Core w 6\" z Unit Strength 10 lub więcej. Kto kontroluje go na koniec bitwy, dostaje 200 VP. Gracz, którego oddział go kontroluje w Start of Turn, rzuca D6, a efekt trwa do końca tury: 1–2 Magic Resistance (-3), 3–4 Hatred (all enemies), 5–6 Unbreakable."
+},
+"baggage": {
+"n": "Baggage Trains",
+"str": "28",
+"o": "Każdy gracz stawia przed rozstawieniem swój tabor (podstawka 60 × 100 mm) w swojej strefie, co najmniej 3\" od krawędzi stołu. Kontroluje go najbliższy oddział w 6\" z Unit Strength 10 lub więcej. Każdy tabor kontrolowany na koniec bitwy daje 100 VP. Wrogi tabor niszczy oddział z Unit Strength 5 lub więcej, który dotknie go w Remaining Moves i wciąż przy nim stoi na początku swojej następnej tury, poza walką. Daje to 250 VP."
+},
+"domination": {
+"n": "Domination",
+"str": "30",
+"o": "Stół dzieli się na cztery ćwiartki. Na koniec bitwy ćwiartkę kontroluje gracz z większą łączną Unit Strength modeli, które są w niej w całości i nie uciekają. Każda daje 100 VP, dodatkowe 50 VP przy ponad dwukrotnej przewadze, a dodatkowe 100 VP, gdy wróg nie ma tam nikogo."
+}
+},
+"dl": {
+"staly": {
+"n": "Sześć rund",
+"str": "18",
+"o": "Fixed Turn Limit: bitwa trwa sześć rund. To też domyślny wybór, gdy coś jest niejasne."
+},
+"losowy": {
+"n": "Losowa długość",
+"str": "18",
+"o": "Random Game Length: na koniec rundy 5 i każdej następnej rzuć D6 i dodaj numer rundy. Wynik 10 lub więcej kończy bitwę."
+},
+"zlamanie": {
+"n": "Break Point",
+"str": "18–19",
+"o": "Zsumuj Unit Strength całej armii i podziel przez 4, w dół. Gdy na początku tury armia ma mniej, jest złamana i bitwa się kończy. Przeciwnik dostaje 500 VP. Gdy złamane są obie, zwycięstwo jest najwyżej Marginal."
+}
+},
+"wspolne": [
+[
+"Dead or Fled",
+"Pełny koszt każdego wrogiego oddziału, który zginął albo uciekł ze stołu. Połowa kosztu (w górę), gdy na koniec bitwy ucieka albo ma 25% lub mniej początkowej Unit Strength."
+],
+[
+"The King is Dead",
+"100 VP, jeśli wrogi generał zginął, uciekł ze stołu albo ucieka na koniec bitwy."
+],
+[
+"Trophies of War",
+"50 VP za każdy zdobyty sztandar i 50 VP, jeśli wrogi Battle Standard Bearer zginął, uciekł ze stołu albo ucieka na koniec."
+]
+],
+"przed": [
+[
+"Teren",
+"Jeden element na każde rozpoczęte 12\" dłuższej krawędzi stołu, czyli sześć przy 72\". Element szerszy niż 8\" liczy się jako dwa, a szerszy niż 12\" jako trzy."
+],
+[
+"Strony",
+"Rzućcie kością. Zwycięzca wybiera strefę i wystawia pierwszy oddział."
+],
+[
+"Rozstawienie",
+"Na zmianę po jednym oddziale. Wszystkie machiny wojenne wystawia się naraz, a postacie na samym końcu, też naraz."
+]
+],
+"sc": [
+{
+"id": "glory",
+"n": "Upon the Field of Glory",
+"str": 20,
+"o": "Klasyczna bitwa wzdłuż długich krawędzi.",
+"m": {
+"a": [
+[
+0,
+0,
+72,
+0,
+72,
+12,
+0,
+12
+]
+],
+"b": [
+[
+0,
+36,
+72,
+36,
+72,
+48,
+0,
+48
+]
+]
+},
+"roz": "Pas wzdłuż całej długiej krawędzi, 12\" od linii środkowej.",
+"dl": [
+"staly",
+"losowy",
+"zlamanie"
+],
+"ob": [],
+"op": [
+"baggage",
+"special",
+"domination",
+"strategic"
+],
+"ile": 3,
+"zas": []
+},
+{
+"id": "hill",
+"n": "King of the Hill",
+"str": 21,
+"o": "Obie armie walczą o wzgórze na środku.",
+"m": {
+"a": [
+[
+8,
+0,
+64,
+0,
+64,
+14,
+8,
+14
+]
+],
+"b": [
+[
+8,
+34,
+64,
+34,
+64,
+48,
+8,
+48
+]
+],
+"hill": 1
+},
+"roz": "Przy długiej krawędzi, 8\" od boków stołu. Armie dzieli 20\".",
+"dl": [
+"losowy",
+"zlamanie"
+],
+"ob": [],
+"op": [
+"baggage",
+"special"
+],
+"zas": [
+[
+"The Hill",
+"Na środku stoi wzgórze, najwyżej 12\" × 18\". Na koniec każdej tury kontroluje je najbliższy oddział Core w 9\" od środka z Unit Strength 10 lub więcej, który nie ucieka i nie uległ Stupidity. Daje to 100 VP na koniec tury każdego z graczy."
+],
+[
+"Running up-hill",
+"Nie wolno robić ruchów Vanguard."
+]
+],
+"wzg": 1
+},
+{
+"id": "drawn",
+"n": "Drawn Battlelines",
+"str": 22,
+"o": "Rozstawienie po przekątnej, część armii może się spóźnić.",
+"m": {
+"a": [
+[
+0,
+0,
+72,
+0,
+72,
+24
+]
+],
+"b": [
+[
+0,
+24,
+72,
+48,
+0,
+48
+]
+]
+},
+"roz": "Strefy leżą po przekątnej. Między nimi jest 24\" przerwy mierzonej wzdłuż krótkiej krawędzi stołu.",
+"dl": [
+"staly",
+"losowy"
+],
+"ob": [
+"strategic"
+],
+"op": [
+"domination",
+"baggage"
+],
+"ile": 3,
+"zas": [
+[
+"Reserves",
+"Przed rozstawieniem obaj gracze rzucają D6. Jeśli któremuś wypadnie 1, każdy zostawia w rezerwie jeden oddział piechoty albo kawalerii. Postacie mogą być w tym oddziale. Rezerwy wchodzą w Compulsory Moves dowolnej tury poza pierwszą, z krawędzi stołu w swojej strefie."
+]
+]
+},
+{
+"id": "close",
+"n": "Close Quarters",
+"str": 23,
+"o": "Wąski przesmyk z nieprzekraczalnymi bokami.",
+"m": {
+"a": [
+[
+6,
+0,
+66,
+0,
+66,
+12,
+6,
+12
+]
+],
+"b": [
+[
+6,
+36,
+66,
+36,
+66,
+48,
+6,
+48
+]
+],
+"boki": 1
+},
+"roz": "Przy długiej krawędzi, 6\" od boków stołu i 12\" od linii środkowej.",
+"dl": [
+"staly",
+"zlamanie"
+],
+"ob": [
+"strategic"
+],
+"op": [
+"domination"
+],
+"ile": 2,
+"zas": [
+[
+"Bottleneck",
+"Krótkie krawędzie stołu są nieprzekraczalne. Nie da się przez nie wejść, wyjść ani uciec, chyba że oddział ma Ethereal albo Fly."
+]
+]
+},
+{
+"id": "chance",
+"n": "A Chance Encounter",
+"str": 24,
+"o": "Armie wpadają na siebie w przeciwległych ćwiartkach.",
+"m": {
+"a": [
+[
+0,
+24,
+36,
+24,
+36,
+48,
+0,
+48
+]
+],
+"b": [
+[
+36,
+0,
+72,
+0,
+72,
+24,
+36,
+24
+]
+],
+"kolo": 9
+},
+"roz": "Przeciwległe ćwiartki stołu, co najmniej 9\" od środka. Zwycięzca rzutu wybiera jedną z czterech ćwiartek, a przeciwnik dostaje przeciwległą.",
+"dl": [
+"losowy",
+"zlamanie"
+],
+"ob": [
+"special"
+],
+"op": [
+"domination",
+"baggage"
+],
+"zas": []
+},
+{
+"id": "encirclement",
+"n": "Encirclement",
+"str": 25,
+"o": "Długie krawędzie z jednym odsłoniętym skrzydłem.",
+"m": {
+"a": [
+[
+0,
+0,
+60,
+0,
+60,
+12,
+0,
+12
+]
+],
+"b": [
+[
+12,
+36,
+72,
+36,
+72,
+48,
+12,
+48
+]
+]
+},
+"roz": "Pas przy długiej krawędzi, 12\" od linii środkowej, ale nie bliżej niż 12\" od lewego skrzydła.",
+"dl": [
+"staly",
+"losowy"
+],
+"ob": [
+"strategic"
+],
+"op": [
+"baggage",
+"special"
+],
+"ile": 4,
+"zas": []
+}
+]
+}

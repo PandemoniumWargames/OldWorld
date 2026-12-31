@@ -1,0 +1,77 @@
+#subterranean-ambush Przed bitwą kładziesz dwa znaczniki min (+1 za każdy kolejny oddział Miners): poza strefą wroga, ponad 12" od siebie, 6" od wrogów i 3" od celów. Miners z rezerw wchodzą w 6" od znacznika, ponad 6" od wrogów, i w tej turze nie szarżują.
+#authority-of-the-hierophant Armia musi mieć Liche Priesta jako Hierophanta i to on musi być generałem.
+#enhanced-regeneration Modele z Regeneration przerzucają nieudaną Regeneration przeciw niemagicznym atakom.
+#implacable-defence Oddział z tarczami w Close Order może po przegranej nie robić Give Ground, chyba że zwycięzca ma ponad dwa razy większe Unit Strength.
+#harmonious-incantations Gdy Liche Priest używa Arise! w Command range innego Liche Priesta, oddział odzyskuje o 1 ranę więcej.
+#the-awakened-wood Dryads i Tree Kin mogą mieć Ambushers za +1 pkt za model, a Treemen za 10 pkt.
+#from-the-storm-clouds Jeden Lothern Skycutter na 1000 pkt może mieć Ambushers za 10 pkt.
+#commander-of-constructs Raz na bitwę, w Command sub-phase, poza walką, wskaż Tomb Scorpiona, Warsphinxa lub oddział Ushabti w Command range. Do końca tury ma Regeneration lepsze o 1 (najwyżej 4+).
+#pavise Pancerz 4+ przeciw atakom z przodu. Z boku i z tyłu nie działa.
+#gifts-from-the-dark-gods Postacie mają o 25 pkt więcej na magiczne przedmioty i o 25 pkt więcej na Chaos Mutations.
+#the-knightly-orders Generałem jest Grand Master lub Chapter Master wybranego zakonu, a wszyscy rycerze należą do tego samego zakonu. Zakon zmienia dostępne oddziały.
+#pledge-of-conquest +50 VP, jeśli na koniec bitwy postać jest w strefie rozstawienia przeciwnika.
+#cannonade Liczba strzałów to suma dwóch Artillery dice. Jeden Misfire: -1 na trafienie. Dwa Misfire: brak strzału i utrata 1 W.
+#deepwood-ambush Dryads i Tree Kin mogą mieć Ambushers za +1 pkt za model, a Branchwraiths i Treemen za 10 pkt. Mogą wejść z rezerw w lesie, ponad 6" od wrogów.
+#handler Handler zaczyna w oddziale Chaos Warhounds i nie może go opuścić. Warhounds w jego Command range używają jego Leadership, dopóki nie ucieka.
+#arcane-configuration Gdy armia ma co najmniej dwie Engines of the Gods, własni czarodzieje w 6" od jednej z nich mają +1 do rzucania czarów.
+#retinue-of-the-saints Możesz mieć jedną Grail Reliquae za każdą postać lub oddział z Grail Vow.
+#tilean-stoicism Oddział z tą postacią jest Stubborn, dopóki nie wykona ona pierwszego testu Break w bitwie.
+#earn-your-spurs Sztandar zdobyty przez Knights Errant daje 100 VP. W 6" od modelu z Grail Vow lub Lorda oddział przerzuca naturalne 1 na trafienie.
+#dragon-form W formie smoka Cathayan Dragon działa jak postać typu behemoth i nie ma Inspiring Presence, nawet jako generał.
+#oi-dis-way Troll Mobs w Command range szamana lub Troll Hag używają jego Leadership, dopóki nie ucieka.
+#knights-panther Armia może mieć jeden oddział Empire lub Inner Circle Knights z Order of the White Wolf jako najemników, bez zasad Misbehaving Mercenaries.
+#the-grudgestone Na początku tury Thorgrim może ustawić Grudgestone. Od tej chwili on i jego oddział są Unbreakable i zdają testy Panic, ale nie mogą uciekać ani się ruszać poza Give Ground, follow up i reform.
+#pledge-of-the-duel Jeden na armię. +100 VP, jeśli postać zabije wrogiego generała w wyzwaniu.
+#roaming-warbands Stada Gors, Ungors, Primal Warherds i Centigors mogą mieć Ambushers za +1 pkt za model, wodzowie za 10 pkt. Jedno stado na 1000 pkt z Unit Strength do 10 ma je za darmo.
+#noble-disdain Kawaleria nie testuje Panic z powodu zniszczonej lub uciekającej własnej piechoty.
+#cloud-of-dust Wrogowie strzelający do modelu mają -1 na trafienie.
+#old-world-rangers Jeden oddział Shadow Warriors z Unit Strength do 10 ma Ambushers za darmo.
+#death-of-a-dragon Rany schodzą z obu form naraz. Gdy forma smoka pierwszy raz spadnie do 0 W, smok wraca do ludzkiej formy, odzyskuje D3 W i nie może się już przemienić. 0 W w ludzkiej formie oznacza śmierć.
+#blessings-of-khaine Bound spell z Power Level 2, 9+, także w walce. Do następnej tury model oraz Death Hags, Witch Elves i Sisters of Slaughter w Command range mają do wyboru: Furious Charge, Cleaving Blow albo 5+ Ward save.
+#sepulchral-animus Raz na turę Liche Priest może zabrać 1 W własnemu konstruktowi lub rojowi w Command range, by dodać +1 do rzucenia czaru.
+#wilful-beast Na początku swojej tury zdaj test na własne Leadership. Po porażce wierzchowiec ma Frenzy do następnej tury (jeździec bez +1 A).
+#bhagar-the-sixth-dynasty Postacie dynastii na Skeletal Steeds mają First Charge. Tomb Kings i Princes mają o 25 pkt więcej na magiczne przedmioty.
+#leader-of-the-pack-skaven Modele z tą zasadą stoją z tyłu oddziału Rat Ogres lub Giant Rats, a bestie zawsze z przodu. Master Moulder może rzucać i przyjmować wyzwania także z tylnego szeregu.
+#skullcracker Impact Hits (2D6+2) zamiast (D6+1) oraz Armour Bane (1).
+#troll-tongue Szamani mogą też znać czary z Lore of Troll Magic.
+#burning-alignment Bound spell z Power Level 3, Magic Missile, 8+, 15": 2D6 trafień S 4 bez AP, Flaming.
+#knights-of-the-white-wolf Dowolna liczba Teutogen Guard jako Special i jeden Free Company Militia jako Core na 1000 pkt. Bez kapłanów Sigmara i Witch Hunters.
+#the-terrors-below Za +2 pkt za model. Po wyjściu spod piasku wskaż w 8" oddział regular lub heavy infantry: wykonuje tyle testów Initiative, ile wynosi Unit Strength tego oddziału. Każda porażka zabija model.
+#transformation W Command sub-phase swojej tury smok może zmienić formę i odzyskać D3 W. Nową formę stawiasz w 6", ponad 3" od wrogów. W tej turze nie szarżuje. Tak może też opuścić walkę.
+#dynastic-armies Jeśli postacie należą do dynastii, obowiązują ją także limity i ulepszenia oddziałów tej dynastii.
+#jump-up-and-down Cel dostaje D6+1 trafień z S modelu bez pancerza (Ward i Regeneration działają).
+#thump-with-club Jeden model w szeregu walczącym: atak z S+4, AP -4 i Multiple Wounds (D6).
+#mighty-swing-bonegrinder-giant Cel dostaje D6+1 trafień z S+1, AP -2.
+#belly-flop Szablon 3" na środku celu: trafienia z S modelu, AP -2, także we własnych.
+#eadbutt-bonegrinder-giant Jedno trafienie: D3+1 ran bez pancerza i Regeneration (Ward działa).
+#feint-and-dodge Raz na bitwę możesz zmusić atakujący model do przerzucenia udanych trafień.
+#look-out-gnoblar Champion lub postać w oddziale może użyć „Look Out, Sir!” już przy dwóch zwykłych modelach, a przy pięciu lub więcej może ten rzut przerzucić.
+#plague-proboscis +1 I dla Rot Flies (nie dla jeźdźców).
+#born-of-fire 3+ Ward save przeciw ranom od Flaming Attacks.
+#pledge-of-the-hunter Jeden na armię. Postać ma Monster Slayer, ale nie może mieć magicznej broni. Jeśli nie zabije potwora, przeciwnik dostaje 150 VP.
+#pride-of-the-fleet Sea Guard mają Regimental Unit. Jeden oddział na 1000 pkt ma Drilled za darmo.
+#knights-of-the-blazing-sun Do dwóch Master Mages i jedno Great Cannon lub Mortar na 1000 pkt. Bez Lectors of Sigmar i High Priests of Ulric.
+#pledge-of-the-mage-slayer +50 VP, jeśli postać zabije w walce wrogiego czarodzieja.
+#sorcerous-miasma W walce z postacią na Lammasu magiczna broń wroga działa jak zwykła hand weapon.
+#blessings-of-the-horned-rat 5+ Ward save przeciw niemagicznym atakom.
+#armies-of-khemri Najwyżej jeden Tomb King i jeden potwór, monstrous infantry lub monstrous cavalry na 1000 pkt. Skeleton Warriors można ulepszyć na Khemrian Spearmen (+1 pkt za model, WS 3).
+#ark-of-sotek Bastiladon ma Slithering Serpents (w Command sub-phase wrogowie w D6" dostają 2D6 trafień S 2 bez AP) i Spawn of Sotek (na 4+ jeden Jungle Swarm w 6" odzyskuje D3 W).
+#pledge-of-wrath Gdy postać zniszczy wrogi oddział w walce lub w pościgu, ma do końca bitwy +1 A i Command range większy o 3".
+#pledge-of-victory Jeden na armię. Postać ma Killing Blow. Jeśli nie zabije wrogiego Battle Standard Bearera, przeciwnik dostaje 100 VP.
+#quake Oddziały w 2D6" od środka szablonu, także własne, mają do twojej następnej tury -1 M i nie używają Swiftstride.
+#holy-fervour Własne oddziały w 6" automatycznie zdają testy Fear i przerzucają nieudane testy Panic, dopóki ten nie ucieka.
+#breath-weapon Raz na rundę, w swojej fazie strzelania, połóż szablon płomienia od przedniej krawędzi podstawki. Modele pod nim mogą zostać trafione. Nie działa w walce ani przy Stand & Shoot.
+#bully Orc Bully zaczyna przy machinie wojennej i nie może jej opuścić. Machiny w jego Command range używają jego Leadership, dopóki nie ucieka.
+#screaming-skulls Oddział, który dostał od tej broni niewybronioną ranę, zdaje test Panic jak po ciężkich stratach.
+#daemonic-instability Po przegranej walce oddział testuje Leadership, dodając do rzutu różnicę wyniku. Po porażce traci tyle ran, o ile nie zdał. Naturalna podwójna 6 usuwa cały oddział.
+#slithering-serpents W Command sub-phase każdy wróg w D6" dostaje 2D6 trafień S 2 bez AP.
+#armies-of-rasetra Wymagany Royal Herald oraz Mortuary Priest na każde 1000 pkt. Możliwe Tomb Guard Chariots jako Special i ulepszenie Tomb Guard: Killing Blow zamiast Cleaving Blow.
+#hellcannon-misfire-table D6. 1: demon się uwalnia, każdy oddział w 3D6" dostaje D6 trafień S 5, AP -1, a działo znika. 2–4: ginie jeden z obsługi. 5–6: Hellcannon rusza o 3D6" jak z Random Movement.
+#knights-of-morr Armia może mieć Wizard Lords i Master Mages. Bez kapłanów Sigmara i Ulrica.
+#tolling-the-bell W Command sub-phase rzuć 2D6, zasięg zwykle 18". 2: wszyscy w Command range dostają D3 trafień S 4, AP -2. 3–4: wrogowie -1 Ld. 5–6: Skaveni mają Fear. 7: czarodzieje +1 do rzucania. 8–9: Immune to Psychology. 10–11: +1 atak. 12: wrogowie testują Leadership, szczegóły w pełnej zasadzie.
+#symbol-of-might Command range Lectora na War Altar wynosi 12" (18", gdy jest generałem).
+#big-uns W walce model ma +1 S i Armour Bane (1).
+#skulls-of-the-foe Wrogowie w 2D6" od środka szablonu mają -1 Ld do twojej następnej tury.
+#spawn-of-sotek W Command sub-phase na 4+ jeden Jungle Swarm w 6" odzyskuje D3 W.
+#slow-reload Jeśli broń strzelała w poprzedniej turze, rzuć D6: na 1–2 teraz nie strzela. Ogre Loader daje +1 do rzutu.
+#knights-of-the-fiery-heart Dowolna liczba Flagellants jako Rare. Bez kapłanów Ulrica.

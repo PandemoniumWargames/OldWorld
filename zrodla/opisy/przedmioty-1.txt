@@ -1,0 +1,235 @@
+#crown-of-antlers Armour Bane (1) i Impact Hits (D3) z AP -2.
+#soporific-musk Wrogowie walczący z modelem nie mogą użyć Strike First, a pozostali mają Strike Last.
+#favour-of-the-gods Jednorazowe. Przerzut D6 w tabeli Gaze of the Gods.
+#eadbuttin-at Impact Hits (1) z AP -2.
+#a-befuddlement-of-mischiefs W walce jeden wrogi oddział w kontakcie ma -1 WS i -1 I.
+#a-blight-of-terrors Postać i jej oddział mają Terror.
+#a-lamentation-of-despairs Wrogowie w 6" mają -1 Ld w testach Fear, Panic i Terror, dopóki postać nie ucieka.
+#a-murder-of-spites Na początku walki jeden wróg dostaje D3 trafień S 2, AP -1.
+#a-muster-of-malevolents Wróg trafiony z Asrai longbow tej postaci dostaje jeszcze D3 trafień S 2 bez AP, z Armour Bane (1).
+#a-resplendence-of-luminescents Postać i jej oddział mają Magical Attacks.
+#acid-ichor Za każdą ranę straconą w wyzwaniu przeciwnik dostaje trafienie S 4, AP -2.
+#aether-blade Przeciw ranom od hand weapon demona pancerz nie działa (Ward i Regeneration tak).
+#alchemists-mask Rzuca Plague of Rust jako Bound spell z Power Level 1.
+#allure-of-slaanesh Wróg przed atakiem na model w walce testuje Leadership. Po porażce trafia tylko naturalną 6.
+#amulet-of-spell-attraction Raz na turę, gdy Magic Missile lub Hex celuje w oddział w Command range, zdaj test Leadership, a czar trafi w tę postać.
+#amulet-of-the-serpent Postać i jej oddział mają Poisoned Attacks.
+#amulet-of-the-tempest Wrodzy czarodzieje w 9" nie dodają poziomu do rzucania czarów.
+#an-annoyance-of-netlings Przeciwnik w wyzwaniu ma -1 na trafienie.
+#annulian-crystal Raz na turę, po rzuceniu czaru, możesz go wymienić na nowy losowy.
+#anointed-armour Heavy armour. Z Blessing of the Lady Killing Blow i Multiple Wounds zabierają tylko 1 W.
+#anointed-of-asuryan Może jechać tylko na feniksie i za darmo wziąć ceremonial halberd. Ma Blessings of Asuryan, Fear i Witness to Destiny oraz Veteran zamiast Valour of Ages.
+#antlers-of-the-great-hunt Na warhorse postać i jej oddział mają Move Through Cover.
+#arcane-familiar Czarodziej zna czary z dwóch Lores zamiast jednej. Losujesz osobno dla każdej.
+#arch-lightning-rod Jednorazowe. W Command sub-phase, poza walką, zdaj test na własne Leadership: do następnej tury wrogowie nie mogą używać Fly.
+#ariels-favour Magic Resistance (-2).
+#armour-of-bazherak-the-cruel Full plate armour, Immune to Psychology i Magic Resistance (-2).
+#armour-of-caledor Full plate armour i 5+ Ward save.
+#armour-of-dark-faith Light armour z przerzutem nieudanego pancerza. Przerzut znika po stracie pierwszej rany.
+#armour-of-destiny Heavy armour i 4+ Ward save.
+#armour-of-fortune Heavy armour i 6+ Ward save. Killing Blow zabiera tylko 1 W, a pancerz i Regeneration działają.
+#armour-of-khorne Heavy armour i 5+ Ward save.
+#armour-of-meteoric-iron Pancerz 5+, którego nic nie poprawia ani nie pogarsza (także AP).
+#armour-of-mork Heavy armour i Magic Resistance (-2).
+#armour-of-silvered-steel Pancerz 3+, którego nie można poprawić.
+#armour-of-stars Heavy armour. Killing Blow zabiera tylko 1 W, a pancerz i Regeneration działają.
+#armour-of-tarnus Light armour dla czarodzieja, bez kary do czarowania, i 5+ Ward save.
+#armour-of-the-ages Light armour. Wrogowie przerzucają udane zranienia tej postaci.
+#armour-of-the-damned Full plate armour. W walce wrogowie przerzucają udane trafienia tej postaci.
+#ashen-banner Strzelający do oddziału mają -1 na trafienie.
+#aspect-of-the-bear +1 S i +1 T.
+#aspect-of-the-boar Impact Hits (1), a w turze szarży AP broni lepsze o 1.
+#aspect-of-the-cat Armour Bane (1) i przerzut nieudanych trafień w wyzwaniu.
+#aspect-of-the-hound Postać i jej oddział przerzucają w walce naturalne 1 na trafienie.
+#asyendis-bane Działa jak Asrai longbow. Przerzut jednego nieudanego trafienia, ale jeśli znów spudłuje, strzelec dostaje trafienie S 3 bez AP.
+#aura-of-pain Raz na bitwę, na początku walki, jeden wróg dostaje D6 trafień S 3 bez pancerza i Regeneration.
+#aura-of-quetzl Wrogowie atakujący postać w walce mają -1 na trafienie.
+#axe-of-khorne Topór oburęczny z Killing Blow.
+#axe-of-men Po zabiciu wrogiej postaci lub championa w wyzwaniu właściciel ma do końca bitwy Terror.
+#backstabbers-blade W walce z boku wroga przerzut nieudanych zranień, a od tyłu nieudanych trafień i zranień.
+#banner-of-acquiescence Jeden wróg w walce z oddziałem ma -D3 WS i I (minimum 1).
+#banner-of-arcane-protection Oddział ma Magic Resistance (-3), a własne oddziały w 6" Magic Resistance (-1).
+#banner-of-balance W tej walce ani wrogowie, ani oddział ze sztandarem nie przerzucają trafień i zranień.
+#banner-of-chalons Przeciw szarży oddziału wróg nie może zrobić Stand & Shoot.
+#banner-of-change Na początku fazy walki jeden wróg w walce dostaje 3D6 trafień S 2 bez AP.
+#banner-of-confidence Przy Stand & Shoot oddział nie ma kary -1 na trafienie.
+#banner-of-discord Oddział ma Magic Resistance (-3), a własne oddziały w 6" Magic Resistance (-1).
+#banner-of-duty Przerzut nieudanych testów Rally.
+#banner-of-ellyrion Oddział ma Move Through Cover.
+#banner-of-har-ganeth Broń do walki oddziału ma AP lepsze o 1.
+#banner-of-honourable-warfare W pierwszej rundzie walki z wrogiem uzbrojonym w broń strzelecką oddział przerzuca nieudane trafienia.
+#banner-of-iron-resolve Oddział ma Stubborn.
+#banner-of-midsummers-eve Oddział ma Ignores Cover.
+#banner-of-nagarythe Oddział ma Stubborn i +1 do wyniku walki.
+#banner-of-outrage Przerzut testu Primal Fury.
+#banner-of-rage Oddział ma Frenzy, której nie może stracić.
+#banner-of-renown Jednorazowe. +1 do wyniku walki.
+#banner-of-resilience Oddział ma +1 T.
+#banner-of-springtide Oddział ma Quick Shot.
+#banner-of-swirling-wind Strzelający do oddziału mają -1 na trafienie.
+#banner-of-the-barrows W walce oddział trafia zawsze na 3+, bez względu na WS celu.
+#banner-of-the-bastion Oddział ma Shieldwall.
+#banner-of-the-baying-hound Oddział ma Vanguard. Tylko w Heralds of Darkness.
+#banner-of-the-dark-powers Oddział ma Magic Resistance (-3).
+#banner-of-the-desert-winds Oddział piechoty ma Vanguard i Reserve Move.
+#banner-of-the-dragons-wrath Oddział ma Flaming Attacks i Impact Hits (1).
+#banner-of-the-eternal-queen +1 do wyniku walki w 6" od lasu.
+#banner-of-the-gods Oddział ignoruje wszystkie ujemne modyfikatory Leadership.
+#banner-of-the-hunter-king Oddział ma Vanguard.
+#banner-of-the-knights-panther Oddział jest Unbreakable.
+#banner-of-the-ladys-grace Oddział ignoruje wszystkie ujemne modyfikatory Leadership.
+#banner-of-the-steadfast Po przegranej oddział piechoty może zrobić Fall Back in Good Order także wtedy, gdy zwycięzca ma ponad dwa razy większe Unit Strength.
+#banner-of-the-warped-moon Jednorazowe. W Command sub-phase, poza walką, zdaj test na własne Leadership: do następnej tury wrogowie nie mogą używać Fly.
+#banner-of-the-wild-hunt +1 do wyniku walki i przerzut pościgu.
+#banner-of-the-wildwood Oddział ma Fear, a jeśli już miał Fear, to Terror.
+#banner-of-the-wildz Oddział ma Move Through Cover.
+#banner-of-the-zealous-knight Oddział ma Vanguard. Tylko w Bretonnian Exiles.
+#banner-of-unholy-victory +D3 do wyniku walki.
+#banner-of-verminous-scurrying Oddział ma Swiftstride.
+#barrow-dirt Jednorazowa Breath Weapon. Po użyciu właściciel testuje Initiative; po porażce sam może zostać trafiony.
+#battle-banner +D3 do wyniku walki.
+#battle-hunger Piechota: maksymalny zasięg szarży +2" i +D3 do rzutów na szarżę i pościg.
+#battleaxe-of-the-last-big-waaagh Extra Attacks (+D6). Po wyrzuceniu 6 dodatkowe ataki znikają na stałe po tej fazie walki.
+#beast-reaver Przeciw Beastmenom Harald przerzuca nieudane zranienia.
+#beastkiller Raz na turę przerzut jednego nieudanego zranienia celu z Large Target.
+#becalming-cogitation Raz na turę Slann przerzuca jedną kość przy rozpraszaniu. Zasięg rozpraszania +3".
+#becalming-orb Jednorazowe. Bound spell z Power Level 1, 8+: do następnej tury wrodzy czarodzieje w 15" rzucają czary z wartością wyższą o 2.
+#bedazzling-helm Pancerz lepszy o 1 (najwyżej 2+), a wrogowie w walce mają -1 na trafienie.
+#beguile Wróg przed atakiem na wampira w walce testuje Leadership. Po porażce trafia tylko naturalną 6.
+#berserker-blade Właściciel ma Impetuous.
+#big-boss-at W Command sub-phase, poza walką, zdaj test na własne Leadership: do następnej tury postać i jej oddział są Unbreakable.
+#black-dragon-egg Jednorazowe. Po zjedzeniu w Command sub-phase postać ma do końca tury T 6 i noxious breath.
+#black-hammer-of-hashut Przeciw celom z Flammable ma też Killing Blow.
+#black-staff Przy rzucaniu czaru rzuć dodatkową D6 i odrzuć najniższą. Dwie 1 na dowolnych kościach to miscast.
+#blade-of-antarhak Za każdą ranę zadaną tą bronią właściciel odzyskuje 1 W.
+#blade-of-nurglitch Zraniony wróg testuje Toughness. Po porażce ma -1 T do końca bitwy.
+#blade-of-revered-tzunki Pancerz i Ward save nie działają (Regeneration tak).
+#blade-of-sea-gold Magiczna broń ręczna. Tylko w Sea Guard Garrison.
+#blade-of-silvered-steel Nieumarli nie mają przeciw niej pancerza ani Regeneration. Tylko w Knightly Order.
+#blades-of-loec Przerzut nieudanych zranień.
+#blasted-standard Oddział przerzuca naturalne 1 na pancerz przeciw ostrzałowi.
+#blessings-of-the-ash Regeneration lepsze o 1. Wrogowie atakujący postać przerzucają naturalne 6 na trafienie.
+#blessings-of-the-oak Armoured Hide (1). Killing Blow, Monster Slayer i Multiple Wounds zabierają tylko 1 W.
+#blessings-of-the-willow Magic Resistance (-2) i 5+ Ward save przeciw Magical Attacks.
+#blessings-of-the-yew Gdy postać pierwszy raz straciłaby ostatnią ranę, rzuć D6. 1: ginie. 2–5: zostaje z 1 W. 6: odzyskuje D3 W.
+#blight-tipped-arrows Jednorazowe. Zraniony model co turę testuje Toughness, a po porażce dostaje ranę bez pancerza i Regeneration.
+#blood-armour Pancerz 5+, lepszy o 1 za każdą zadaną niewybronioną ranę (najwyżej 2+).
+#blood-drinker Jeśli w fazie walki zada niewybronioną ranę, właściciel odzyskuje 1 W.
+#blood-of-caledor Musi jechać na barded steed lub smoku. +1 WS, darmowe full plate armour, Dragon Armour i Impetuous.
+#blood-of-the-shadowgave Jednorazowe. Zamiast rozpraszać rzutem, rozpraszasz czar automatycznie (nie perfect invocation).
+#bloodcleaver Jeśli w fazie walki zada niewybronioną ranę, właściciel odzyskuje 1 W.
+#bloodskull-pendant Zamiast ataków: jedno trafienie S 8, AP -1 z Killing Blow w każdego wroga w kontakcie.
+#bog-wood-staff Za każdą zadaną nią ranę Ogdruz odzyskuje 1 W.
+#book-of-ashur Zasięg rozpraszania +3" oraz +1 do rzucania i rozpraszania, chyba że wypadnie naturalny dublet.
+#bow-of-loren Działa jak Asrai longbow. Tyle strzałów, ile wynosi Attacks, bez kary za wiele strzałów.
+#bow-of-the-seafarer Działa jak Bow of Avelorn. Strzela jak bolt thrower (Through & Through).
+#brass-orb Jednorazowe. Zamiast ataków rzut w wybrany model w walce. Trafiony testuje Initiative, a po porażce ginie.
+#brazen-collar Magic Resistance (-2).
+#brazen-will Oddział ma Magic Resistance (-1).
+#breath-of-hashut Jednorazowa Breath Weapon.
+#bull-standard Oddział przerzuca nieudane zranienia z Impact Hits.
+#burning-blade Broń ręczna z ognistymi, magicznymi atakami.
+#buzgobs-knobbly-staff Raz na turę przerzut rzucania czaru.
+#cackling-blade Extra Attacks (+D6). Po wyrzuceniu 6 właściciel traci 1 W.
+#cacophonous-dirge Wrodzy muzycy w 18" nie działają.
+#cannibal-totem Oddział ma Regeneration (5+), ale w pościgu rzuca tylko jedną D6.
+#cathayan-jet-pendant 6+ Ward save przeciw Magic Missile, Magical Vortex i Assailment.
+#cautious-shield Tarcza. Na początku walki możesz trzymać ją oburącz: pancerz lepszy o 3, ale Attacks spada do 0.
+#chalice-of-brionne Wrogie postacie w Command range mają -2 Ld w testach potrzebnych do użycia zasad i przedmiotów.
+#chalice-of-dark-rain Jednorazowe. W Command sub-phase, poza walką: do następnej tury broń strzelecka wroga ma połowę zasięgu, a jego machiny nie strzelają.
+#chaos-runesword Właściciel ma +1 WS i +1 I.
+#charmed-shield Tarcza. Raz na bitwę 5+ Ward save przeciw jednej ranie.
+#chayal W walce przerzut naturalnych 1 na trafienie.
+#chieftains-blade W wyzwaniu +1 na trafienie. Tylko w Wolves of the Sea.
+#chracian-hunter Może jechać tylko na White Lion Chariot i za darmo wziąć Chracian great blade. Ma Lion Cloak, Move Through Cover i Stubborn.
+#circlet-of-atrazar +1 W, a na piechotę lub konno także +1 T.
+#cloak-of-feathers Fly (10) i Swiftstride.
+#cloak-of-isha 5+ Ward save. Na początku swojej tury Orion na 5+ odzyskuje 1 W.
+#cloak-of-mist-and-shadows Postać ma Ethereal.
+#cloak-of-po-mei Oprócz swoich czarów zna wszystkie trzy z Lore of Yin albo Lore of Yang. Na turę rzuca najwyżej tyle czarów, ile wynosi jego poziom.
+#cloak-of-the-dunes Fly (9). Wróg, nad którym postać przeleci w Remaining Moves, dostaje D6 trafień S 2, AP -1.
+#cloak-of-tumbling-leaves Light armour, Fly (10) i Swiftstride, ale postać nie może dołączyć do oddziału.
+#clockwork-compass Jednorazowe. Automatycznie rozprasza czar oraz wszystkie czary pozostające w grze, także własne.
+#cold-blooded-banner Jednorazowe. Przy teście na Leadership (także Break) rzuć dodatkową D6 i odrzuć najwyższą.
+#collar-of-khorne Magic Resistance lepsze o 1.
+#collar-of-shapesh Jednorazowe. Przy stracie ostatniej rany na 4+ zamiast tej postaci ginie własny model w Command range.
+#conquerors-tapestry Sztandar zdobyty przez oddział daje 100 VP.
+#cornucopia-of-corpulence Na początku walki wrogowie w kontakcie testują Toughness. Po porażce tracą 1 W.
+#crimson-armour-of-dargan Heavy armour. Multiple Wounds zabiera tylko 1 W.
+#crook-and-flail-of-radiance Dwuręczna broń Tomb Kinga lub Prince'a: bije pierwsza i daje dodatkowe ataki.
+#crown-of-everlasting-conquest Regeneration (5+).
+#crown-of-horns-beastmen Postać i jej oddział mają Stubborn.
+#crown-of-jade 4+ Ward save przeciw Magic Missile, Magical Vortex i Assailment.
+#crown-of-kings W Command sub-phase, poza walką, zdaj test Leadership: jeden oddział szkieletów (piechota, łucznicy lub kawaleria) w Command range odzyskuje D3+1 W.
+#crown-of-the-damned 4+ Ward save, ale postać ma Stupidity.
+#crude-canopics Każdy naturalny dublet przy rozpraszaniu (poza podwójną 1) rozprasza czar. Podwójna 1: dwa rzuty w tabeli Miscast.
+#crusaders-clarion W turze szarży wierzchowce postaci i oddziału mają +1 S. Tylko w Errantry Crusade.
+#crusaders-lance Lanca, działa tylko w turze szarży. Tylko w Errantry Crusade.
+#crusaders-tapestry Oddział ma Frenzy. Tylko w Errantry Crusade.
+#crystal-ball Raz na turę wróg musi przerzucić jedno trafienie lub zranienie własnej postaci w Command range.
+#crystal-of-kunlan 5+ Ward save. Naturalna 6 na tym rzucie: każdy wróg w kontakcie dostaje trafienie S 3 bez AP, Flaming.
+#cube-of-darkness Jednorazowe. Automatycznie rozprasza czar oraz wszystkie czary pozostające w grze, także własne.
+#cupped-hands-of-the-old-ones Przy miscaście rzuć D6: na 2+ zamiast tabeli kładziesz szablon 3" na wrogiej postaci, trafienia S 6, AP -2.
+#curse-of-the-revenant Wampir ma +1 W.
+#curse-weaver-wand +1 do rzucania Hex.
+#da-akrit-axe Przerzut nieudanych trafień. Premia do siły tylko przeciw wrogom zaszarżowanym w tej turze.
+#da-angry-ladz-flag Oddział ma Frenzy.
+#da-banner-of-butchery W turze szarży oddział ma +1 S.
+#da-banner-of-da-nomadz W szarży, ucieczce i pościgu oddział przerzuca kości z naturalną 1.
+#da-boss-trophy-rack W turze szarży Kiknik i jego Wolf Riders mają Fear i +1 do wyniku walki.
+#da-hags-brew Szaman może też znać czary z Lore of Troll Magic.
+#da-skull-smasha Dwa profile: młot lub kilof. Wybierasz na początku walki.
+#da-spider-banner Oddział ma Poisoned Attacks, a jeśli już je miał, rany automatyczne wchodzą na naturalne 5 i 6.
+#da-thinkin-orcs-at +1 I. Postać i jej oddział nie mają Impetuous.
+#daemon-flask Jednorazowe. W Command sub-phase wszyscy wrogowie w Command range testują Panic.
+#daemon-heart Przy rozpraszaniu poziom postaci liczy się jako o 1 wyższy niż poziom rzucającego (albo Power Level czaru).
+#daemon-blooded-steed Wierzchowiec ma +1 M, S i A, ale też Impetuous.
+#daemon-flesh Wynik 2 na zranienie nigdy nie rani tej postaci.
+#daemon-forged-barding W turze szarży wierzchowce postaci i oddziału mają +1 A. Tylko w Heralds of Darkness.
+#daemon-slayer-scars Postać ma Terror.
+#daemonic-familiar Wrogowie w walce z postacią mają Ward i Regeneration gorsze o 1 (najgorzej 6+).
+#daemonic-platemail Full plate armour, +1 T i +1 I.
+#daemonic-robes Wynik 2 na zranienie nigdy nie rani tej postaci.
+#daemonsword Każda naturalna 1 na trafienie trafia własny oddział, a bez oddziału samego właściciela.
+#dagger-of-malice Daje Frenzy, której nie można stracić.
+#dagger-of-the-dark-pantheon Każda zadana rana daje +1 do następnego rzucania lub rozpraszania.
+#daiths-reaper Wrogowie przerzucają udany pancerz przeciw tej broni.
+#dark-acolyte Wampir ma Invocation of Nehek i używa jej jak czarodziej poziomu 1.
+#dark-heart Jednorazowe. W Command sub-phase odzyskuje 1 W.
+#dark-hearts Gdy taki oddział jest po stronie zwycięzców, przegrani mają -1 Ld w teście Break. Nie dotyczy Terror i Immune to Psychology.
+#dark-majesty Wrogowie w Command range mają -1 Ld w testach Fear i Terror.
+#dark-maul Zraniony wróg testuje Strength. Po porażce traci jeszcze 1 W.
+#dawnstone Przerzut naturalnych 1 na pancerz.
+#dead-ard-armour Full plate armour i +1 T.
+#death-globe Jednorazowe. Celujesz w konkretny model. Po trafieniu szablon 3": modele pod nim testują Initiative, a po porażce tracą 1 W.
+#death-mask-of-kharnutt Postać ma Terror.
+#deathcheater Raz na bitwę wróg musi przerzucić jedno zranienie tej postaci.
+#deepwood-sphere Gdy wrogi czarodziej w 6" od lasu rzuci czar, możesz zrezygnować z rozpraszania: czar działa, ale on dostaje D3 trafień S 4, AP -1. Nie w walce.
+#destroyer-of-eternities Zamiast zwykłych ataków możesz zadać oddziałowi D6 automatycznych trafień tą bronią.
+#diabolic-splendour Strzelający do postaci i jej oddziału mają -1 na trafienie.
+#diadem-of-power +1 do rzucania Magical Vortex, Magic Missile i Assailment. Tylko w Errantry Crusade.
+#diestros-blade Właściciel ma +1 I.
+#dispel-scroll Jednorazowe. Przy rozpraszaniu rzuć dodatkową D6 i odrzuć najniższą. Dwie 1 na dowolnych kościach: Outclassed.
+#doom-totem Wrogowie, którzy widzą ten model, mają -1 Ld.
+#dragon-bow Łuk o sile balisty. Tylko dla dowódców Empire.
+#dragon-helm Pancerz lepszy o 1 (najwyżej 2+) i 6+ Ward save przeciw Flaming Attacks.
+#dragon-slaying-sword Miecz z Monster Slayer.
+#dragons-eye-banner Gdy wrogi czar celuje w oddział, na 4+ wróg musi wybrać inny cel. Jeśli nie ma innego, czaru nie rzuci.
+#dragonblade Ma Rune of Fury i Grudge Rune.
+#dragonhide-banner Oddział przerzuca naturalne 1 na trafienie i ma Flaming Attacks.
+#dragonhide-cloak AP niemagicznych broni przeciw Sir Cecilowi jest gorsze o 2. Killing Blow i Multiple Wounds zabierają mu tylko 1 W. 3+ Ward save przeciw Flaming Attacks.
+#drakenhof-banner Regeneration oddziału jest lepsze o 1.
+#dreadlance Lanca, działa tylko w turze szarży. Przerzut nieudanych trafień.
+#dwarf-hide-banner Oddział ma Hatred (Dwarfs) i Stubborn.
+#earthing-rod Jednorazowe. Przerzut wyniku w tabeli Miscast.
+#effigy-of-mork Wrogowie atakujący postać w walce mają -1 na trafienie.
+#elixir-of-power Jednorazowe. W Command sub-phase: do następnej tury +1 S, A i I, a potem postać traci 1 W.
+#enchanted-almanack Przerzut D6 w tabeli Chaos of War.
+#enchanted-rune Broń ma Magical Attacks.
+#enchanted-shield Tarcza i 6+ Ward save przeciw niemagicznym atakom.
+#enchanting-aura Wrogowie walczący z postacią nie mogą użyć Strike First, a pozostali mają Strike Last.
+#enhanced-reflexes W walce z jedną hand weapon oddział ma +2 I. Nie działa z inną bronią ani na wierzchowce.
+#enkhils-kanopi Jednorazowe. W Command sub-phase, poza walką, zdaj test na własne Leadership: znikają wszystkie czary pozostające w grze, także własne.
+#enrapturing-gaze Wrogowie walczący z modelem nie korzystają z Leadership generała.
+#errantry-banner W turze szarży oddział ma +1 S, ale też stale Impetuous.
+#eternal-kindred Postać i jej oddział przerzucają w walce naturalne 1 na trafienie, a w 6" od special feature także nieudane zranienia.

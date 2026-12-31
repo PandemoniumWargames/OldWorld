@@ -1,0 +1,80 @@
+#the-sword-of-reason Killing Blow działa na naturalne 5 i 6.
+#the-tome-of-oppression Raz na turę zamiast rozpraszać: obaj czarodzieje rzucają D6 + Toughness. Wyższy wynik postaci lub remis rozprasza czar. Przegrany dostaje trafienie S 4, AP -1.
+#the-tricksters-pendant Jednorazowe. Przy rozpraszaniu rzuć dodatkową D6 i odrzuć najniższą. Po sukcesie rzucający nie rzuca już czarów w tej turze. Dwie 1: Outclassed.
+#the-vortex-shard Jednorazowe. Automatycznie rozprasza czar oraz wszystkie czary pozostające w grze, także własne.
+#the-wandering-diestro +2 WS i Feint & Dodge. Bez broni ze Strike Last. Dodatkowa hand weapon za 3 pkt.
+#the-warding-talisman 6+ Ward save.
+#the-white-cloak 5+ Ward save, a przeciw Flaming Attacks 3+.
+#the-white-sword Potężny miecz oburęczny. Tylko piechota i rydwany.
+#the-wrath-of-xen-yang Przeciw tej broni Regeneration nie działa.
+#thornspitter-stave Osobny profil do strzelania i do walki.
+#thundermace Zamiast zwykłych ataków jeden rzut na trafienie: po sukcesie szablon 3" na środku oddziału, trafienia tą bronią.
+#tome-of-furion Czarodziej zna o jeden czar więcej.
+#tome-of-midnight +1 do rzucania Daemonology, Dark Magic i Necromancy oraz jeden czar więcej. Na turę najwyżej tyle czarów, ile wynosi poziom. Postać ma Loner.
+#tome-of-spellcraft Raz na turę przerzut rzucania czaru (wszystkie kości).
+#tome-of-the-dark-gods Dowolną liczbę wylosowanych czarów możesz wymienić na czary z Lore of Chaos, jak z odpowiednim Mark.
+#totem-of-eternal-war Demony w Command range tracą o D3 mniej ran z powodu Daemonic Instability.
+#totem-of-prophecy Oddział ma Fear.
+#totem-of-rust Wszyscy w 6", także własne modele, mają -1 do rzutów na pancerz.
+#totem-of-wrath W turze szarży oddział ma AP lepsze o 1 i przerzuca naturalne 1 na zranienie.
+#trailblazers-hatchet Raz na bitwę, na początku swojej tury: do końca tury postać i jej oddział mają Move Through Cover.
+#trailblazers-hauberk Heavy armour, Move Through Cover i Scouts.
+#transcendent-healing Regeneration (5+).
+#trappings-of-nurgle Pancerz 4+, którego nie można poprawić.
+#trollhide-shawl Pancerz lepszy o 1, Regeneration (5+) i Flammable.
+#trollhide-trousers Pancerz lepszy o 1 (najwyżej 2+) i Regeneration (5+).
+#twice-blessed-armour Full plate armour. Postać rzuca Hammerhand jako Bound spell z Power Level 2.
+#twin-heads Czarodziej zna o jeden czar więcej.
+#twin-tailed-wand Raz na turę możesz rzucić jeden ze swoich czarów drugi raz. Przy miscaście zamiast tabeli postać dostaje D3 ran bez pancerza i Regeneration.
+#uncanny-senses +1 I (nie dla wierzchowca).
+#unnatural-fortitude Modele bez heavy i full plate armour mają +1 T.
+#valorous-standard W teście Break oddział rzuca 3D6 i odrzuca najwyższą.
+#vauls-wrath Raz na bitwę, jeśli strzelec się nie ruszył, strzela jak bolt thrower (Through & Through).
+#venom-of-the-firefly-frog W walce ataki niemagiczną bronią mają Poisoned Attacks i Flaming Attacks (nie dla wierzchowca).
+#vermilion-quills Jednorazowe. W jednej fazie walki przerzut nieudanych trafień i zranień.
+#vial-of-lammasu-blood Jednorazowe. Automatycznie rozprasza czar (nie perfect invocation).
+#virtue-of-audacity Przerzut nieudanych trafień przeciw wrogom z wyższym WS.
+#virtue-of-confidence Model zawsze rzuca i przyjmuje wyzwania, a w wyzwaniu przerzuca nieudane trafienia.
+#virtue-of-discipline Postać i jej oddział maszerują w 8" od wroga bez testu Leadership.
+#virtue-of-duty +1 do wyniku walki, dopóki żyje generał. Postać nie może być generałem ani dołączyć do oddziału.
+#virtue-of-empathy Postać może dołączyć do oddziału z Peasantry.
+#virtue-of-heroism Bez magicznej broni postać ma Killing Blow i Monster Slayer.
+#virtue-of-knightly-temper W turze szarży Extra Attacks (+D3) i Hatred (all enemies).
+#virtue-of-noble-disdain W pierwszej rundzie walki przerzut nieudanych trafień przeciw wrogom z bronią strzelecką.
+#virtue-of-purity Postać zawsze ma Blessings of the Lady i 5+ Ward save, nawet bez modlitwy.
+#virtue-of-stoicism Postać i jej oddział przerzucają test Break.
+#virtue-of-the-ideal +1 WS, I, A i Ld. Postać nie może być generałem ani dołączyć do oddziału.
+#virtue-of-the-impetuous-knight Impetuous. Postać i jej oddział mają maksymalny zasięg szarży +3" i +D3 do rzutu na szarżę.
+#virtue-of-the-joust Przerzut nieudanych zranień lancą.
+#virtue-of-the-penitent Postać jest Unbreakable, ale nie może dołączyć do oddziału.
+#vitriolic-totem Oddział ma Poisoned Attacks.
+#von-carstein-ring Jednorazowe. Przy stracie ostatniej rany na 2+ wampir jej nie traci.
+#von-trickschottes-wondrous-arquebus Bez kary za daleki zasięg. Tylko w City-state of Nuln.
+#waaagh-banner Maksymalny zasięg szarży +3" i +D3 do rzutu na szarżę.
+#wailing-arrow Jednorazowe. Strzał z Asrai longbow. Niewybroniona rana wymusza test Panic jak po ciężkich stratach.
+#wand-of-jet +1 do rzucania i rozpraszania. Każdy naturalny dublet niszczy przedmiot.
+#wand-of-wych-elm Raz na turę, w 3" od lasu, przerzut nieudanego rzucenia czaru.
+#wandering-deliberations Slann zna cztery signature spells z wybranych Lores zamiast losowanych. Jeden może wymienić na czar z Lore of Lustria.
+#war-banner +1 do wyniku walki.
+#warden-of-saphery Bez wierzchowca. Za darmo Sword of Hoeth. Ma Deflect Shots, Ithilmar Armour i Killing Blow.
+#warding-splint Heavy armour, w którym Liche Priest może czarować, i 5+ Ward save.
+#warp-condenser Zasięg rozpraszania +3", +1 do rzucania Magic Missile i przerzut wyniku w tabeli Miscast.
+#warpstone-amulet 4+ Ward save przeciw niemagicznym atakom.
+#warpstone-armour Heavy armour, w którym czarodziej może czarować.
+#warpstone-tokens Jednorazowe, najwyżej trzy na czarodzieja. Zużyty przed rzuceniem czaru dodaje D3 do wyniku, ale naturalna 1 zabiera 1 W.
+#warriors-rune Model ma +1 WS.
+#weeping-blade Zatrute ostrze: każda rana zabiera D3 W.
+#whip-of-agony Zraniony wróg ma -1 T do końca bitwy.
+#wild-rider-kindred Musi jechać na Elven Steed lub Great Stag i może nosić tylko light armour. Ma Counter Charge, Frenzy, Furious Charge i Talismanic Tattoos.
+#wilderness-map Przerzut D6 w tabeli Wilderness Terrain.
+#will-of-tzeentch Raz na rundę przerzut jednej dowolnej D6.
+#winged-horror Fly (8) i Swiftstride.
+#witch-hunters-ward Magic Resistance (-2). Raz na bitwę przerzut jednego nieudanego pancerza.
+#wizards-familiar +1 do rozpraszania.
+#wizards-staff +1 do rzucania Assailment i Magic Missile.
+#wizarding-hat Właściciel jest czarodziejem poziomu 1 z jednym losowym czarem z wybranej Lore, ale ma Stupidity.
+#wollopas-one-hit-wunda Jednorazowe. Profil z S 10 działa tylko w jednej, pierwszej rundzie walki. Poza tym to magiczna hand weapon.
+#woodsmans-axe Topór: +3 S i AP -4. Tylko w Chracian Warhost.
+#wraithstone Wrogowie w 6" mają -1 Ld, dopóki postać nie ucieka.
+#wyrdstone-shard Jednorazowe. +1 do jednego rzucenia czaru lub rozproszenia.
+#wyrmbreath-vial Jednorazowa Breath Weapon. Tylko w Bretonnian Exiles.

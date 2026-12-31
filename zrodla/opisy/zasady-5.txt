@@ -1,0 +1,62 @@
+#ghoulish-glamour Wróg przed atakiem na ten model w walce testuje Leadership. Po porażce trafia tylko naturalną 6.
+#daemonic-locus Własne oddziały z tym samym bóstwem w 12" tracą o 1 ranę mniej z Daemonic Instability, a podwójna 6 ich nie usuwa, tylko zabiera zwykłą liczbę ran.
+#knightly-pledges-of-honour Oddział z Questing Vow (w Questing Host z każdym Chivalrous Vow) może złożyć ślub. Zapisz go na rozpisce i pokaż przeciwnikowi. Działa raz na bitwę.
+#great-censer Stomp Attacks mają AP -2. Wrogowie w 3" od modelu mają -1 T (minimum 1).
+#armies-of-zandri Generał na Skeleton Chariot, a na każde 1000 pkt jeszcze jedna postać na rydwanie i oddział rydwanów. Zandrian Charioteers (+3 pkt za model): Impact Hits z AP -1 i przerzut 1 w Dangerous Terrain.
+#pledge-of-the-beast-slayer Jeden na armię. +50 VP, jeśli oddział zniszczy w walce monstrous infantry, monstrous cavalry, monstrous creature lub behemotha.
+#witch-bane Wszyscy czarodzieje w Command range, także własni, mają -2 do rzucania czarów.
+#armies-of-lybaras Wymagany oddział Skeleton Archers na 1000 pkt oraz Sepulchral Stalkers lub Necropolis Knights. Jeden oddział łuczników można ulepszyć na Royal Archers (+3 pkt za model): BS 3 i Volley Fire po ruchu oraz przy Stand & Shoot.
+#parry-wood-elves Z hand weapon i tarczą albo z Asrai spear i tarczą oddział ma w walce pancerz lepszy o 1.
+#blessings-of-chaos Na początku walki rzuć D6, efekt do końca fazy. 1–2: Poisoned Attacks. 3–4: ataki z AP -2. 5–6: +1 T.
+#scrying-pool Bound spell z Power Level 2, 9+, także w walce. Do następnej tury model przerzuca naturalne 1 na trafienie.
+#solar-engine Bastiladon ma Solar Radiance (Cold Blooded w 6" mają +1 I) i Beam of Chotec (Bound spell z Power Level 2, 9+, 24": 3D3 trafień S 5, AP -2, Flaming).
+#the-chivalrous-vows Śluby rycerskie: Knight's, Questing i Grail Vow. Model ma jeden z nich i korzysta z jego zasad.
+#woodland-ambush Po rozłożeniu terenu gracz Wood Elves dostawia jeden las (od 3" do 9"), poza strefą przeciwnika i ponad 12" od środka stołu.
+#armies-of-quatar Możliwe Ushabti jako Core, Necroserpents jako Special i Venerable Ushabti jako Rare. Ushabti można ulepszyć na Alabaster Sentinels (+2 pkt za model): Indomitable (2).
+#solar-radiance Własne oddziały Cold Blooded w 6" mają +1 I.
+#pledge-of-liberation +50 VP, jeśli na koniec bitwy cały oddział jest w strefie rozstawienia przeciwnika.
+#accursed-reliquary Necromantic Undead w Command range mają +1 M i +1 I.
+#leader-of-the-pack-beastmen Model stoi z tyłu oddziału Primal Warhounds, a psy zawsze z przodu.
+#daemonic-alignment Demon należy do jednego bóstwa. Oddział musi być jednego bóstwa, a postać dołącza tylko do swoich albo do oddziałów bez przynależności.
+#armies-of-bhagar Na każde 1000 pkt wymagana postać na Skeletal Steed i oddział Skeleton Horsemen. Bhagaran Cavalry (+2 pkt): WS 3 i First Charge. Bhagaran Horse Archers (+2 pkt): BS 3 i Vanguard.
+#pledge-of-honourable-warfare Jeden na armię. Oddział ma Furious Charge. Jeśli nie wygra rundy walki z oddziałem uzbrojonym w broń strzelecką, przeciwnik dostaje 100 VP.
+#blasphemous-tome Wszyscy czarodzieje w Command range, także wrodzy, mają +1 do rzucania czarów. Przy miscaście rzucają w tabeli dwa razy i stosują oba wyniki.
+#beam-of-chotec Bound spell z Power Level 2, Magic Missile, 9+, 24": 3D3 trafień S 5, AP -2, Flaming.
+#marks-of-chaos Model ma tylko jeden Mark, a cały oddział taki sam. Postać z Mark jednego boga dołącza do oddziałów z tym samym Mark, z Undivided albo bez Mark. Premie nie dotyczą wierzchowca.
+#cumbersome Tą bronią nie można strzelać przy Stand & Shoot.
+#hellbound 6+ Ward save przeciw niemagicznym atakom, Fear (albo Terror, jeśli model już miał Fear) i Magical Attacks. Raz na bitwę przerzut jednej Scatter lub Artillery dice. W tabelach Misfire ma -1.
+#feed Atak na jeden model w kontakcie. Po trafieniu D3 automatycznych ran bez pancerza (Ward i Regeneration działają).
+#pledge-of-protection Jeden na armię. +50 VP, jeśli na koniec bitwy oddział kontroluje cel.
+#balefire-brazier Wrodzy czarodzieje w 15" rzucają czary z wartością wyższą o 1.
+#avalanche-of-flesh Szablon 3" na środku celu: trafienia z S modelu, AP -2, także we własnych.
+#forming-the-lance Klin: 1 model w pierwszym szeregu, 2 w drugim, 3 w trzecim itd. Chorąży i reszta dowodzenia stoją w dwóch pierwszych szeregach.
+#mark-of-khorne Model ma Frenzy.
+#warped-tintinnabulation Własny oddział w 15" leczony przez Invocation of Nehek na 4+ odzyskuje jeszcze 1 W. Oddziały w 15" tracą też o 1 ranę mniej z powodu Unstable.
+#two-heads Imperial Griffon ma +1 A.
+#pledge-of-swift-rebuttal Tylko Questing Knights. Oddział ma Counter Charge, ale każda jego nieudana szarża daje przeciwnikowi 50 VP.
+#bonegrinder-giant-attacks Zamiast zwykłych ataków rzuć D6; wynik zależy od typu celu. Małe cele: 1–2 Crush Underfoot, 3–4 Grind its Bones, 5–6 Vomit. Duże: Crush Underfoot, Vomit, Mighty Swing. Największe: Wallop, Mighty Swing, 'Eadbutt.
+#helblaster Liczba strzałów to suma trzech Artillery dice. Jeden Misfire: -1 na trafienie. Dwa: brak strzału i tabela Misfire. Trzy: 30 strzałów z -1 na trafienie, a działo ulega zniszczeniu.
+#crush-underfoot Szablon 5" na środku celu: trafienia z S modelu, AP -3, także we własnych.
+#pledge-of-annihilation Jeden na armię. Oddział ma +1 WS i musi szarżować, gdy tylko może. Po zniszczeniu wrogiego oddziału w walce lub pościgu ma do końca bitwy Hatred (all enemies).
+#terracotta-sentinel Terracotta Sentinel ma Regeneration (6+).
+#mark-of-nurgle Wróg atakujący model w walce musi przerzucić naturalne 6 na trafienie.
+#manoeuvring-a-lance Klin nie robi turn ani redress the ranks. Może wheel (mierzone od drugiego szeregu), cofać się, iść w bok i reform.
+#guardians-of-the-temple W walce model przerzuca naturalne 1 na trafienie.
+#lightning-strike Wyznacz linię prostą o długości 8D6" od modelu. Każdy model na linii, także własny, dostaje trafienie z siłą z Artillery dice. Misfire: 1 działo wybucha, 2–4 strzał z S 6 w losowym kierunku, 5–6 brak strzału.
+#mark-of-slaanesh +1 I w pierwszej rundzie walki. Oddział z większością takich modeli automatycznie zdaje testy Panic.
+#carrion-feeders Wrogowie walczący z modelem mają -1 I.
+#the-lance-in-combat Styka się tylko czołowy model, ale biją wszystkie modele z zewnątrz klina. +1 Rank Bonus za każdy dość liczny szereg i +1 do wyniku walki przy Unit Strength 5 lub więcej. Szarża z boku rozbija klin.
+#jade-sentinel Jade Sentinel zna jeden wybrany czar z Battle Magic lub Elementalism i rzuca go jako Bound spell z Power Level 3.
+#helstorm Nie wymaga pola widzenia. Połóż D3 szablonów na celu, każdy z rozrzutem o wynik Artillery dice (przy „Hit!” minus BS obsługi). Misfire: ta rakieta nie startuje, a po strzałach rzucasz w tabeli Misfire.
+#obsidian-sentinel Magic Resistance (-2). Wrogi czarodziej w 12" przed rzuceniem czaru testuje Leadership: po porażce ma -3 do rzutu, po sukcesie -1.
+#poisoned-wind Na zranienie zawsze wystarcza 6+, bez względu na T celu. Pancerz nie działa (Ward i Regeneration tak). Użytkownicy tej broni są na nią odporni.
+#bugmans-cart W Command sub-phase oddział krasnoludów w 6" od wozu, poza walką, ma do końca tury +1 M. Nie sumuje się.
+#grind-its-bones Każdy model w szeregu walczącym celu zdaje test Initiative. Porażka go zabija. Postacie mogą użyć „Look Out, Sir!”.
+#blunting-the-lance Klin się rozbija, gdy czołowy model nie styka się z wrogiem, przy nieuporządkowanej szarży albo gdy został zaszarżowany bez Counter Charge. Oddział od razu przechodzi w Close Order.
+#granite-sentinel Pancerz lepszy o 1. Multiple Wounds na niego nie działa: niewybroniona rana zabiera tylko 1 W.
+#casualty-removal Z klina możesz zdejmować modele ze środka ostatniego szeregu.
+#miners-cart Krasnoludy w 3" od wozu, poza walką, mogą strzelać i robić Stand & Shoot jak z Blasting Charges. Zniszczony w walce na 4+ wybucha: każdy w 3" dostaje D6 trafień S 3, AP -1, Flaming.
+#warpaint 6+ Ward save przeciw wszystkim ranom. Model nie może nosić pancerza, ale może mieć tarczę.
+#assorted-weapons Każdy z załogi War Wagon ma inną broń: blunderbuss, long rifle, repeating rifle, ball & chain, hooked halberd i man-catcher. W walce każdy używa jej albo hand weapon.
+#scurrying-masses W 3" od własnego oddziału model dodaje do Leadership jego Rank Bonus (najwyżej do 10).
+#vomit Szablon płomienia na celu: trafienia S 5, AP -2, także we własnych.

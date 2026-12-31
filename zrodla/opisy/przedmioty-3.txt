@@ -1,0 +1,116 @@
+#loremaster Bez wierzchowca. Czarodziej poziomu 1 z jednym czarem (Battle Magic, Elementalism, High Magic lub Illusion). Za darmo Sword of Hoeth. Ma Ithilmar Armour, Lileath's Blessing i Lore of Saphery.
+#luckstone Jednorazowe. Przerzut jednego nieudanego rzutu na pancerz.
+#lucky-heirloom Raz na rundę przerzut jednego nieudanego trafienia, zranienia, pancerza lub Ward save. Tylko w Bretonnian Exiles.
+#mace-of-helsturm Profil wybierasz na początku rundy walki. Oburącz tylko jeden atak, ale z S 10.
+#manbane-standard Wrogowie w 6" mają -1 Ld.
+#mangelder Właściciel ma Terror. Zraniony oddział ma -1 Ld do końca tury.
+#mansmasher Premia do siły działa tylko w turze szarży.
+#mantle-of-drifting-shadow Light armour i +1 M. Nie można strzelać ani czarować do postaci z więcej niż 6". Ma Loner.
+#mantle-of-rebirth Light armour i Regeneration (5+).
+#mantle-of-stone +1 T, ale -1 I.
+#mantle-of-the-damsel-elena Poisoned Attacks nie ranią postaci automatycznie: wróg rzuca na zranienie normalnie.
+#many-arms Model ma +1 A.
+#many-limbed-fiend +1 atak (nie dla wierzchowca), wykonywany zwykłą hand weapon.
+#martogs-best-basha Właściciel ma +1 WS i +1 I.
+#master-of-mortals Chaos Marauders i Marauder Horsemen w Command range mają +1 Ld (najwyżej 10).
+#master-of-the-black-arts Poziom czarodzieja wampira większy o 1.
+#master-rune-of-adamant Postać ma T 10. Nie łączy się z innymi runami pancerza.
+#master-rune-of-alaric-the-mad Przeciw tej broni pancerz nie działa (Ward i Regeneration tak).
+#master-rune-of-balance Raz na turę przy rozpraszaniu rzuć dodatkową D6 i odrzuć najniższą.
+#master-rune-of-breaking Magiczna broń zranionego wroga jest zniszczona do końca bitwy.
+#master-rune-of-bursting-flame Trafienie zadaje 2D3 trafień zamiast jednego.
+#master-rune-of-calm Bound spell z Power Level 2, 8+: do następnej tury wrodzy czarodzieje w 18" rzucają czary z wartością wyższą o 2. Na 11+ zasięg to 36".
+#master-rune-of-disguise Machina wojenna zawsze liczy się jak w pełnej osłonie.
+#master-rune-of-dragon-slaying Behemota rani zawsze na 2+.
+#master-rune-of-flight Hand weapon, którą raz na turę można rzucić w fazie strzelania na 12".
+#master-rune-of-gromril Pancerz 2+, którego nie można poprawić.
+#master-rune-of-grungni Oddział ma 5+ Ward save, a własne oddziały w 6" 6+ Ward save przeciw ostrzałowi.
+#master-rune-of-hesitation Wróg szarżujący od frontu nie liczy się jako szarżujący przy wyborze broni i swoich zasadach.
+#master-rune-of-immolation Jednorazowe. Armata zniszczona w walce może wybuchnąć: każdy wróg w kontakcie dostaje D6 trafień S 5, AP -2.
+#master-rune-of-piercing Broń ma +1 S i strzela jak bolt thrower (Through & Through).
+#master-rune-of-skalf-blackhammer Na zranienie zawsze wystarcza 2+, bez względu na T celu.
+#master-rune-of-slaying Behemota rani zawsze na 3+. Broń ma Multiple Wounds (D3).
+#master-rune-of-smiting Broń ma Multiple Wounds (D6).
+#master-rune-of-spite Za każdą ranę straconą w walce atakujący oddział dostaje trafienie S 5, AP -2.
+#master-rune-of-stromni-redbeard Własne oddziały w Command range mają +1 do wyniku walki.
+#master-rune-of-swiftness Właściciel ma Strike First.
+#mastodon-armour Full plate armour i 6+ Ward save.
+#mathlanns-ire W walce wrogowie przerzucają jedno udane trafienie właściciela.
+#maw-shard Każdy naturalny dublet wrogiego czarodzieja w 18" przy rzucaniu to miscast.
+#mawseeker +1 T, ale postać ma Stupidity.
+#merciws-locus W walce broń nie zmienia siły ani postaci, ani modeli, które ją atakują.
+#meteor-hammer Na zranienie zawsze wystarcza 3+, bez względu na T celu.
+#might-of-khorne Model ma +1 S.
+#mighty-serpents-scalemail Heavy armour i Strike First. Tylko w Wolves of the Sea.
+#mirage-banner Strzelający do oddziału mają -1 na trafienie.
+#monster-hunters-tapestry Wrogowie nie mogą robić Stomp Attacks na ten oddział.
+#moonstone-of-the-hidden-ways Jednorazowe. Rzuca Forest Walker jako Bound spell z Power Level 3.
+#moritheins-magnifier Raz na turę zasięg czaru +3", ale jego wartość rzucania rośnie o 1.
+#morning-star-of-fracasse Magiczna broń zranionego wroga jest zniszczona do końca bitwy.
+#mountaineater Wynik 2 na zranienie nigdy nie rani tej postaci.
+#muscular-monstrosity +1 S (nie dla wierzchowca).
+#necklace-of-blessed-teef Przerzut naturalnych 1 na pancerz, Ward save i Regeneration.
+#null-stone Wszyscy czarodzieje w Command range mają -1 do rzucania i rozpraszania. W Command sub-phase, poza walką, zdaj test na własne Leadership: do następnej tury czary nie działają na tę postać.
+#nurgling-infestation W walce D6 dodatkowych ataków: I 2, WS 2, S 2 bez AP. Po śmierci w 3" stawiasz D3 Nurgling Swarms, które nie dają VP.
+#oaken-stave W 3" od lasu zasięg rozpraszania +3", a przy rozpraszaniu rzucasz dodatkową D6 i odrzucasz najniższą.
+#obsidian-dread-glaive Magiczna broń: +2 S. Tylko w Heralds of Darkness.
+#obsidian-lodestone Magic Resistance (-1) za każdy kamień, najwyżej trzy na model.
+#obsidian-vambraces +1 S i Magic Resistance (-1). Naturalna 1 na trafienie w walce niszczy przedmiot.
+#ogre-blade Miecz: +2 S, a każda rana zabiera D3 W.
+#opal-amulet Jednorazowe. 2+ Ward save przeciw jednej ranie.
+#orb-of-midsummer Raz na turę przerzut rzucania czaru.
+#orb-of-ptra Strzelający do postaci i jej oddziału mają -1 na trafienie.
+#order-of-the-blazing-sun Evasive i Flaming Attacks. Mistrzowie i Inner Circle Knights mają w turze szarży +1 do wyniku walki (nie sumuje się).
+#order-of-the-fiery-heart Hatred (enemy Wizards, Orcs & Goblins) i +1 I w pierwszej rundzie walki. Dołączają tylko mistrzowie zakonu i kapłani Sigmara. Mistrzowie i Inner Circle przerzucają w walce naturalne 1 na trafienie i zranienie.
+#order-of-the-knights-of-morr Hatred (Undead) i 6+ Ward save przeciw niemagicznym atakom. Mistrzowie i Inner Circle mają też Fear i Magical Attacks.
+#order-of-the-knights-panther Lance obowiązkowo. Przerzut jednej naturalnej 1 w rzucie na szarżę i Hatred (Warriors of Chaos, Beastmen, demony). Mistrzowie i Inner Circle mają Magic Resistance (-1).
+#order-of-the-white-wolf Great weapon lub halberd obowiązkowo (można zamienić na wolf hammer). Furious Charge. Mistrzowie i Inner Circle mają 5+ Ward save przeciw Flaming Attacks.
+#orions-favour Jednorazowe. W jednej fazie walki przerzut nieudanych trafień i zranień.
+#overseers-sigil Własne oddziały w 9" nie mają zasady Levies.
+#padded-hauberk Heavy armour, a przeciw atakom bez AP pancerz lepszy o 1 (najwyżej 2+).
+#paymasters-coin Jednorazowe. W jednej fazie walki przerzut nieudanych trafień.
+#pearl-daggers W walce przerzut nieudanych trafień.
+#pearl-of-infinite-bleakness Postać i jej oddział mają Immune to Psychology.
+#pelt-of-midnight Strzelający do postaci i jej oddziału mają -1 na trafienie.
+#pelt-of-the-dark-young Pancerz lepszy o 1 (najwyżej 2+). Postać i jej oddział mają Magic Resistance (-2).
+#pendant-of-damnation +1 A za każdą straconą ranę.
+#pendant-of-khaeleth Ward save: 5+ przeciw atakom o sile do 4, a 4+ przeciw sile 5 i większej.
+#periapt-of-soul-exchange Jednorazowe. W Command sub-phase ginie D3 własnych modeli w Command range, a postać odzyskuje tyle samo W.
+#phakths-blades-of-justice +1 A za każdy szereg wrogiego oddziału, z którym walczy. Tylko piechota.
+#phazerakts-kanopi Jednorazowe. W Command sub-phase, poza walką, zdaj test na własne Leadership: w 12" stawiasz oddział 2D6+3 szkieletów z hand weapons i tarczami. Nie dają VP.
+#piranha-blade Ostrze: każda rana zabiera 2 W.
+#poisonous-slime Poisoned Attacks (nie dla wierzchowca).
+#porkos-pigstikka Premie do siły i AP działają tylko w turze szarży. Wtedy też +1 A za każdy szereg wrogiego oddziału.
+#potion-of-fervour Jednorazowe. W Command sub-phase: do końca tury +D3 A.
+#potion-of-foolhardiness Jednorazowe. W Command sub-phase: do końca tury Immune to Psychology.
+#potion-of-speed Jednorazowe. W Command sub-phase: do końca tury +D3 I.
+#potion-of-strength Jednorazowe. W Command sub-phase: do końca tury +D3 S.
+#potion-of-toughness Jednorazowe. W Command sub-phase: do końca tury +D3 T.
+#power-scroll Jednorazowe. Przy rzucaniu czaru rzuć dodatkową D6 i odrzuć najniższą. Dwie 1 na dowolnych kościach to miscast.
+#power-vortex Wrodzy czarodzieje w zasięgu rozpraszania mają -1 do rzucania czarów.
+#prayer-icon-of-quenelles Zasięg rozpraszania +3" i +1 do rozpraszania Hex.
+#primeval-club Siła równa aktualnemu Leadership właściciela.
+#prophetic-foresight Wrodzy Scouts muszą stanąć ponad 18" od oddziału (zamiast 12"), a Ambushers ponad 12" (zamiast 8").
+#pure-of-heart Własne oddziały w Command range mogą używać Leadership postaci. Ona i jej oddział automatycznie zdają testy Panic.
+#railarians-mantle Light armour, a w 6" od lasu 4+ Ward save.
+#rampaging-banner Oddział może przerzucić rzut na szarżę.
+#rapturous-standard Szarża na front oddziału jest nieuporządkowana.
+#razor-standard Oddział ma Armour Bane (2).
+#reaver-bow Działa jak Bow of Avelorn. Tyle strzałów, ile wynosi Attacks, bez kary za wiele strzałów.
+#relic-of-the-desert-sun Postać nie ma Dry as Dust ani Flammable.
+#ring-of-doom Rzuca Doombolt jako Bound spell z Power Level 2. Po każdym rzuceniu na 4+ właściciel ma -1 T.
+#ring-of-fortune Jednorazowe. W jednej fazie walki przerzut nieudanych zranień.
+#ring-of-fury Rzuca Hammerhand jako Bound spell z Power Level 1.
+#ring-of-jet Rzuca Unquiet Spirits jako Bound spell z Power Level 1.
+#ring-of-taal Jednorazowe. Rzuca Oaken Shield jako Bound spell z Power Level 3.
+#robes-of-phakth Ethereal, Fly (8) i Loner.
+#rod-of-might +1 do rzucania czarów, ale miscast przy podwójnej 1 i podwójnej 2.
+#rod-of-the-damned Rzuca The Summoning jako Bound spell z Power Level 2.
+#rotten-icon Wróg nie dostaje punktów do wyniku walki za atak na oddział od tyłu.
+#royal-mantle Pancerz lepszy o 1 (najwyżej 2+). My Will Be Done działa na wszystkie oddziały Nehekharan Undead w 6".
+#royal-standard-of-settra Oddział ma Hatred (enemy characters) i Terror. Tylko z Settrą lub Nekaphem w armii.
+#ruby-ring-of-ruin Rzuca Fireball jako Bound spell z Power Level 1.
+#rune-maw Gdy wrogi czar celuje w oddział, na 3+ wróg musi wybrać inny cel. Jeśli nie ma innego, czaru nie rzuci.
+#rune-of-accuracy Broń nie ma żadnych ujemnych modyfikatorów trafienia.
+#rune-of-banishment Wrogowie z Warp-spawned nie mają przeciw tej broni Ward save.
+#rune-of-battle +1 do wyniku walki.

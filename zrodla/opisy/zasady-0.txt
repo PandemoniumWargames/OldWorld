@@ -1,0 +1,189 @@
+#swiftstride Gdy cały oddział ma tę zasadę, jego maksymalny zasięg szarży rośnie o 3". Do rzutu na szarżę, ucieczkę i pościg możesz dodać D6 (decydujesz przed rzutem).
+#regeneration Po utracie rany rzuć D6. Wynik X lub więcej przywraca tę ranę, ale i tak liczy się ona do wyniku walki. Zasady wpływające na pancerz nie zmieniają tego rzutu.
+#move-through-cover Trudny i niebezpieczny teren nie zmniejsza Movement. W teście Dangerous Terrain przerzucasz wyniki 1.
+#warband Oddział dodaje do Leadership swój Rank Bonus (najwyżej do 10) i może przerzucić rzut na szarżę. Premia nie działa, gdy oddział ucieka, przy teście Restraint i przy teście Impetuous. Postać bez tej zasady z premii nie korzysta.
+#immune-to-psychology Gdy ma ją większość modeli, oddział automatycznie zdaje testy Fear, Panic i Terror, ale nie może wybrać ucieczki (Flee) w reakcji na szarżę.
+#hatred W pierwszej rundzie walki przerzucasz nieudane trafienia przeciw wrogom podanym w nawiasie.
+#stomp-attacks X automatycznych trafień z niezmodyfikowaną S modelu, zadawanych na samym końcu walki. Model musi stykać się podstawką z wrogiem.
+#magic-resistance Wrogie czary rzucane na oddział z takim modelem mają karę X do rzutu na rzucenie. Kilka źródeł się nie sumuje, liczy się najwyższa kara.
+#fear Działa na wroga o mniejszej Unit Strength. Przed szarżą na oddział z Fear musi on zdać test Leadership, inaczej szarża jest nieudana i oddział stoi. W walce porażka w teście daje -1 do trafienia przeciw modelom z Fear. Test zdaje się raz na turę. Modele z Fear są na Fear odporne.
+#impact-hits X automatycznych trafień z niezmodyfikowaną S modelu, na początku walki, przed wyzwaniami. Tylko po szarży na co najmniej 3" i w kontakcie z wrogiem.
+#stubborn Gdy oddział pierwszy raz ma zdawać Break test, może zamiast tego automatycznie zrobić Fall Back in Good Order, nawet przy ponad dwukrotnej przewadze wroga. Postać nie przekazuje tej zasady oddziałowi.
+#first-charge Jeśli pierwsza szarża tego oddziału w bitwie się uda, cel jest Disrupted (traci Rank Bonus) do końca fazy walki.
+#terror Cel szarży zdaje test Leadership, a po porażce musi uciekać. Gdy po stronie zwycięzców walki jest Terror, przegrani mają -1 Leadership w Break teście. Model z Terror wywołuje też Fear.
+#armour-bane Naturalna 6 na zranienie poprawia AP tej broni o X, np. przy AP -1 i Armour Bane (1) AP wynosi -2.
+#large-target Model nie korzysta z osłony. Widać go ponad innymi oddziałami, a on widzi ponad nimi (poza innymi Large Targets). Oddział strzelający do niego strzela jednym szeregiem więcej.
+#counter-charge Reakcja na szarżę kawalerii, rydwanu lub potwora od frontu: oddział obraca się i rusza D3+1" na wroga, a oba oddziały liczą się jako szarżujące. Nie można, gdy wróg jest bliżej niż jego Movement. Raz na turę.
+#elven-reflexes +1 Initiative (najwyżej 10) w pierwszej rundzie każdej walki. Nie dotyczy wierzchowca.
+#furious-charge +1 Attacks w turze, w której model zaszarżował na co najmniej 3".
+#rallying-cry W Command sub-phase, poza walką, postać wskazuje jeden uciekający oddział w swoim Command range. Ten od razu zdaje test zebrania się (Rally). Po porażce może spróbować jeszcze raz w zwykłym momencie.
+#fly Model może lecieć, używając ruchu X. Przelatuje nad modelami i terenem, a do marszu przy wrogu nie zdaje testu Leadership. Nie kończy ruchu na innym oddziale, terenie nieprzekraczalnym ani w 1" od wroga. Nie działa przy follow up i pościgu. Postacie z Fly i bez Fly nie łączą się w jeden oddział.
+#indomitable Oddział traci o X ran mniej z powodu Unstable. Nie sumuje się, liczy się najwyższa wartość.
+#nehekharan-undead Nieumarli: nie maszerują (chyba że lecą) i mają Fear, Immune to Psychology, Unbreakable oraz Unstable. Dołączają do nich tylko postacie z tą samą zasadą.
+#necromantic-undead Nieumarli: nie maszerują (chyba że lecą) i mają Fear, Immune to Psychology, Unbreakable oraz Unstable. Dołączają do nich tylko postacie z tą samą zasadą.
+#impetuous Jeśli oddział może zaszarżować, zdaje test Leadership. Po porażce musi zadeklarować szarżę.
+#horde Maksymalny Rank Bonus oddziału jest większy o 1.
+#unbreakable Po przegranej walce oddział nie zdaje Break testu, tylko automatycznie robi Give Ground (cofa się 2"). Postacie bez tej zasady nie mogą do niego dołączyć i odwrotnie.
+#magical-attacks Ataki i trafienia są magiczne, więc ranią np. modele Ethereal. Każdy czar i trafienie z magicznego przedmiotu też ma tę zasadę.
+#resolute -1 do rzutów na ucieczkę i pościg (minimum 1). Nie dotyczy postaci Chaos Dwarfs na wierzchowcach.
+#loner Taka postać nie może być generałem ani dołączyć do oddziału bez tej zasady. Do oddziału z Loner nie dołącza postać bez niej.
+#mark-of-chaos-undivided Przerzucasz nieudane testy Fear, Panic i Terror.
+#ensorcelled-weapons Zwykła pojedyncza hand weapon ma AP -1 i Magical Attacks. Nie działa przy dwóch broniach, innej broni ani u wierzchowca.
+#poisoned-attacks Naturalna 6 na trafienie daje +2 do rzutu na zranienie. Działa przy strzelaniu i w walce, ale nie z czarami, magiczną bronią, trafieniami automatycznymi ani gdy na trafienie potrzeba 7+.
+#fire-and-flee Reakcja na szarżę: oddział strzela jak przy Stand & Shoot, a potem ucieka, rzucając 2D6 i odrzucając niższą kość. Nie można, gdy wróg jest bliżej niż jego Movement.
+#flammable Nie ma rzutu Regeneration przeciw ranom od Flaming Attacks.
+#armoured-hide Pancerz modelu i jeźdźca jest lepszy o X. Model bez pancerza liczy się jak z 7+.
+#primal-fury Na początku walki oddział zdaje test Leadership. Po sukcesie do końca fazy przerzuca naturalne 1 na trafienie.
+#motley-crew W oddziale mogą być różne modele z różną bronią i pancerzem. Każdy atakuje swoją bronią i ze swoją Initiative. W walce liczy się pancerz większości szeregu walczącego, a przy ostrzale pancerz większości oddziału.
+#vanguard Po rozstawieniu oddział może wykonać zwykły ruch bez marszu. W swojej pierwszej turze nie może potem szarżować.
+#evasive Raz na turę, gdy wróg wybierze oddział na cel strzelania, może on zrobić Fall Back in Good Order od strzelającego. Dopiero potem wróg strzela.
+#gaze-of-the-gods W Command sub-phase możesz rzucić D6 dla postaci (bez wierzchowca). 1: Stupidity do końca bitwy. 2: +1 I do następnej tury. 3: +1 T do następnej tury. 4: +1 WS do końca bitwy. 5: +1 A do końca bitwy. 6: +1 S i Ld do końca bitwy.
+#detachment Oddział można wystawić jako detachment, czyli mniejszy oddział towarzyszący dużemu regimentowi (Regimental Unit).
+#fast-cavalry W formacji Open Order oddział może zrobić Quick Turn, nawet jeśli maszerował. Zasadę muszą mieć wszystkie modele, także postacie.
+#veteran Przerzucasz nieudane testy Leadership. Break test to nie jest test Leadership.
+#regimental-unit Temu oddziałowi mogą towarzyszyć detachmenty.
+#daemonic Demony mają 5+ Ward save przeciw niemagicznym atakom oraz Daemonic Instability, Fear, Immune to Psychology, Magical Attacks, Unbreakable i Warp-spawned. Dołączają do nich tylko postacie z tą samą zasadą.
+#strike-first W walce Initiative modelu wynosi 10 (przed innymi modyfikatorami). Znosi się ze Strike Last.
+#levies Oddział nie korzysta z Leadership generała ani z przerzutów sztandaru armii. Za to inne oddziały nie zdają testu Panic, gdy Levies uciekną z walki.
+#timmm-berrr Gdy model spadnie do 0 W, wygrany w rzucie wybiera, czy pada do przodu, na bok czy do tyłu. Oddziały stykające się z nim z tej strony dostają D6 trafień z jego S i AP -1.
+#blessings-of-the-lady Po rozstawieniu armia może się pomodlić zamiast rzucać o pierwszą turę (wtedy rzut wygrywa przeciwnik). Modele z tą zasadą mają 6+ Ward save, a przeciw atakom z S 5 lub więcej 5+. Tracą go, gdy uciekają albo odmówią wyzwania. Nie działa, gdy obie armie są bretońskie.
+#valour-of-ages Oddział może przerzucić nieudany test Panic od dużych strat albo od uciekających przez niego swoich.
+#choppas W turze szarży przerzucasz naturalne 1 na zranienie, a AP broni jest lepsze o 1. Nie działa z magiczną bronią ani u wierzchowca.
+#scouts Oddział można rozstawić po wszystkich innych, gdziekolwiek ponad 12" od wrogów. W pierwszej turze nie może wtedy szarżować.
+#khopesh Zwykła pojedyncza hand weapon ma AP -1. Nie działa przy dwóch broniach, innej broni ani u wierzchowca.
+#chaos-armour-warriors-of-chaos Model ma Ward save X+ przeciw wszystkim ranom. Czarodziej może nosić pancerz bez kary.
+#celestial-forged-armour-x Model ma Ward save X+ przeciw wszystkim ranom. Czarodziej może nosić pancerz bez kary.
+#scurry-away +1 do każdego rzutu na ucieczkę.
+#frenzy +1 Attacks w turze szarży i w turze po ruchu follow up (nie dla wierzchowca). Oddział automatycznie zdaje Fear, Panic i Terror, ale musi szarżować, gdy może, nie może uciekać w reakcji na szarżę ani powstrzymać się od pościgu. Przegrana runda walki odbiera Frenzy.
+#gromril-weapons Zwykła pojedyncza hand weapon ma AP -1. Nie działa przy dwóch broniach, innej broni ani po wyryciu runy broni.
+#gromril-armour Przerzucasz naturalne 1 w rzutach na pancerz.
+#dry-as-dust Po każdej ranie od Flaming Attacks przeciwnik rzuca D6. Na 4+ model traci dodatkowo 1 ranę.
+#cleaving-blow Naturalna 6 na zranienie w walce nie pozwala piechocie (regular i heavy), kawalerii (light i heavy) ani war beasts na rzut na pancerz i Regeneration. Ward save działa.
+#fear-of-elves Wszystkie elfy wywołują Fear w tych modelach.
+#blood-rage Jeśli test na Primal Fury zdasz dubletem, oddział dostaje też Frenzy, nawet jeśli wcześniej ją stracił.
+#random-attacks Zamiast stałej liczby ataków rzucasz kością (podaną w profilu) za każdym razem, gdy model atakuje, osobno za każdy model.
+#shieldwall Raz na bitwę, w turze, w której oddział został zaszarżowany, może zrobić Give Ground zamiast Fall Back in Good Order. Musi być w Close Order i używać tarcz.
+#peasantry W 6" od nieuciekającego rycerza z Vow oddział może użyć jego Leadership. Sztandar tego oddziału nie daje wrogowi punktów. Postać z tą zasadą dołącza tylko do oddziałów z Peasantry.
+#reserve-move Na koniec swojej fazy strzelania oddział może wykonać zwykły ruch bez marszu, jeśli wcześniej nie szarżował, nie maszerował i nie uciekał.
+#will-of-the-dragons Oddział może przerzucić nieudany test Panic po zniszczeniu swoich w 6" albo gdy swoi przez niego uciekają.
+#ignore-goblin-panic Oddział nie zdaje testów Panic z powodu goblinów: gdy zginą lub uciekną z walki w 6" albo gdy przez niego przebiegną.
+#foe-render Pod wpływem Primal Fury zwykła pojedyncza hand weapon ma AP -2. Nie dotyczy wierzchowca ani innej broni.
+#ambushers Oddział może zacząć w rezerwie. Od 2. rundy na początku swojej tury rzucasz D6 i na 4+ wchodzi w Compulsory Moves z dowolnej krawędzi stołu, co najmniej 8" od wrogów. W 5. rundzie wchodzi automatycznie.
+#drilled Przed ruchem oddział może za darmo zmienić liczbę szeregów (redress the ranks). Do marszu w 8" od wroga nie zdaje testu Leadership. Dołączona postać też liczy się jako Drilled.
+#ithilmar-weapons Walcząc zwykłą pojedynczą hand weapon, przerzucasz naturalne 1 na trafienie. Nie dotyczy wierzchowca.
+#killing-blow Naturalna 6 na zranienie w walce nie pozwala piechocie i kawalerii na rzut na pancerz ani Regeneration. Niewybroniona rana zabiera wszystkie pozostałe W. Ward save działa.
+#flaming-attacks Ataki są ogniste: modele z Flammable nie mają przeciw nim Regeneration. Model wywołuje też Fear u war beasts i swarms. Nie dotyczy czarów ani magicznej broni tego modelu.
+#stupidity Na początku swojej tury oddział poza walką zdaje test Leadership. Po porażce do następnej tury nie rusza się, nie strzela, nie czaruje, nie rozprasza czarów, a zaszarżowany musi robić Hold. Głupia postać przekazuje tę zasadę oddziałowi i wierzchowcowi.
+#arrows-of-asaph Przy strzelaniu oddział nigdy nie stosuje modyfikatorów na trafienie, ani dobrych, ani złych.
+#the-knights-vow Rycerz nie zdaje testów Panic z powodu oddziałów z Peasantry. Nie łączy się z postaciami ani oddziałami z Peasantry.
+#infernal-favour Oddział traci o X ran mniej z powodu Daemonic Instability. Nie sumuje się, liczy się najwyższa wartość.
+#run-with-the-pack Dopóki w oddziale jest Beast Keeper, bestie nie są Undisciplined i nie boją się Flaming Attacks. Oddział rusza się z Movement większości modeli.
+#random-movement Zamiast stałego ruchu rzucasz kośćmi, a model rusza się w Compulsory Moves. Nie maszeruje i nie deklaruje szarży, może tylko robić wheel. Jeśli dojdzie do wroga, liczy się to jak szarża, a wróg musi zrobić Hold.
+#dwarf-crafted Bez kary -1 na trafienie przy Stand & Shoot.
+#tree-spirit Łączy się i dzieli Leadership tylko z modelami, które mają tę samą zasadę.
+#cold-blooded W testach Fear, Panic i Terror rzucasz dodatkową D6 i odrzucasz najwyższą kość.
+#deathblow Gdy model zginie w walce, oddział zabójcy dostaje trafienie z S 3 i AP -1. W wyzwaniu dostaje je sam zabójca.
+#martial-prowess +1 WS w pierwszej rundzie walki. Oddział może wykonywać supporting attacks także na boki i do tyłu.
+#master-of-battle Empire Knights, Inner Circle Knights lub Demigryph Knights z tym modelem mają Immune to Psychology.
+#curse-of-the-necropolis Gdy model zginie od ataku, oddział zabójcy zdaje test Leadership. Po porażce dostaje D3 trafień z S 2 bez AP.
+#eternal-hatred Hatred przeciw High Elves działa w każdej rundzie walki, nie tylko w pierwszej. Nie dotyczy wierzchowca.
+#inner-circle W walce model przerzuca naturalne 1 na trafienie. Nie dotyczy wierzchowca.
+#ignore-panic Oddział nie zdaje testów Panic z powodu swoich, którzy nie mają tej zasady (zniszczeni lub uciekający z walki w 6" albo przebiegający przez niego).
+#waaagh Raz na bitwę w Command sub-phase postać zdaje test na swoje Leadership. Po sukcesie do następnej tury ona, jej wierzchowiec i dołączony oddział orków przerzucają naturalne 1 na trafienie i mają +1 do wyniku walki.
+#finest-warhorses W rzutach na szarżę, ucieczkę i pościg możesz przerzucić kości z naturalną 1, zanim odrzucisz kość.
+#ignores-cover Strzały ignorują kary za częściową i pełną osłonę.
+#warpstone-weapons Zwykła pojedyncza hand weapon ma AP -1 i Magical Attacks. Nie działa przy dwóch broniach ani innej broni.
+#ogre-charge AP trafień Impact Hits jest lepsze o aktualny Rank Bonus oddziału. Nie dotyczy wierzchowca.
+#razor-tusks W turze szarży AP kłów tego zwierzęcia jest lepsze o 1.
+#feigned-flight Po ucieczce wybranej w reakcji na szarżę (Flee albo Fire & Flee) oddział od razu zbiera się na końcu ruchu.
+#da-boyz Zasada budowy armii: na każdy Black Orc Mob musi przypadać jeden Black Orc Warboss albo Big Boss i odwrotnie.
+#quell-impetuosity Oddziały z Impetuous w 6" przerzucają nieudany test, czy muszą szarżować.
+#chariot-runners Własne rydwany widzą przez te modele i mogą przejeżdżać przez oddział w formacji Skirmish. Rydwan w 1" liczy się do spójności oddziału.
+#the-quickening-storm Model ma 5+ Ward save przeciw Magic Missile i Magical Vortex. Trafiony przez Storm Call ma do następnej tury +1 I i +1 A.
+#blood-greed Pod wpływem Frenzy model dostaje +2 Attacks zamiast +1, ale w pościgu rzuca tylko jedną D6.
+#tree-whack Raz na turę model zamienia jeden atak na Tree Whack. Wybrany wróg zdaje test Initiative. Po porażce dostaje D3 trafień z S tego modelu, bez rzutu na pancerz (Ward i Regeneration działają).
+#daemon-of-tzeentch Hatred (Daemons of Nurgle). Czarodziej ma +1 do rzutów na rzucenie czaru, ale naturalna podwójna 1 nadal jest porażką.
+#giant-attacks Zamiast zwykłych ataków gigant wybiera wrogi oddział i rzuca D6: 1 'Eadbutt, 2 Belly Flop, 3–4 Mighty Swing, 5 Thump with Club, 6 Jump Up & Down.
+#pick-up-and Zamiast zwykłych ataków gigant łapie piechura. Oddział piechoty zdaje test Initiative, a po porażce ginie jeden model. Potem na 4+ gigant próbuje znowu, a na 1–3 kończy.
+#drunken Na początku tury, poza walką, rzuć D6. 1: do następnej tury oddział ma Random Movement (D6+2). 2–5: nic. 6: do następnej tury ma Frenzy.
+#murderous Walcząc zwykłą pojedynczą hand weapon, przerzucasz naturalne 1 na zranienie. Nie dotyczy wierzchowca.
+#daemon-of-slaanesh Hatred (Daemons of Khorne), maksymalny zasięg szarży +1" oraz +1 do rzutów na szarżę i pościg.
+#howdah Behemot niesie załogę na grzbiecie: ma osobne profile potwora i załogi, a załoga strzela we wszystkie strony (360°).
+#brayhorn Od 2. rundy w Command sub-phase generał (Beastlord albo Wargor) może zdać test Leadership. Po sukcesie rzucasz jeszcze raz za Ambushers, którzy w tej turze nie weszli.
+#ethereal Cały teren traktuje jak otwarty i przechodzi przez nieprzekraczalny (nie może w nim skończyć ruchu). Ranią go tylko Magical Attacks. Łączy się tylko z modelami Ethereal.
+#herdstones Kamień do 6", nieprzekraczalny, stawiany poza strefą wroga i ponad 6" od środka stołu. Kontroluje go najbliższy oddział w 6" z Unit Strength 5 lub więcej, zyskując Magic Resistance (-1). Gdy to Beastmen, w 12" przerzucają naturalne 1 na zranienie w walce, ich czarodzieje mają +1, a wrodzy -1 do rzucania czarów, a wrogowie -1 Ld w testach Fear, Panic i Terror. Kontrola na koniec daje 200 VP.
+#talismanic-tattoos 6+ Ward save przeciw wszystkim ranom.
+#harmony-of-stone-and-steel Oddział z tą postacią przerzuca nieudane testy Leadership przy przekierowaniu szarży, teście Restraint i reformie po dogonieniu uciekających.
+#tusker-charge W turze szarży kły dzika mają S +1 i AP -1. Nie dotyczy jeźdźca ani rydwanu.
+#monster-handlers Potworowi towarzyszy obsługa, która dodaje w walce swoje ataki. Po niewybronionej ranie rzuć D6: na 1–4 traci ją potwór, na 5+ ginie jeden z obsługi. Gdy potwór zginie, znika też obsługa.
+#daemon-of-nurgle Hatred (Daemons of Tzeentch). Wrogowie atakujący ten model w walce przerzucają naturalne 6 na trafienie.
+#obsidian-blades Zwykła pojedyncza hand weapon ma AP -1. Nie działa przy dwóch broniach, innej broni ani u wierzchowca.
+#mastery-of-the-elemental-winds Raz na turę czarodziej w 6" od innego czarodzieja z tą zasadą dodaje +1 do rzutu na rzucenie czaru.
+#prayers-of-sigmar W Command sub-phase wybierz modlitwę i zdaj test na własne Leadership. Hammer of Sigmar: postać i oddział w Command range przerzucają w walce naturalne 1 na trafienie i zranienie. Shield of Faith: postać i oddział mają 5+ Ward save w fazie strzelania. Soulfire: wrogi oddział w walce z postacią dostaje D6 trafień S 3, AP -2, Flaming i Magical. Efekty trwają do następnej tury.
+#unstable Po przegranej walce oddział traci dodatkowo 1 ranę za każdy punkt różnicy w wyniku walki, przed Break testem i bez Regeneration.
+#bull-gors Trafienia Impact Hits mają AP -1.
+#aura-of-the-lady Oddział z tą postacią ma Magical Attacks.
+#shield-of-the-lady W oddziale rycerzy z Vow i Unit Strength 10 lub więcej postać może wycofać się na tyły. Nie atakuje i nie da się jej atakować, ale nadal czaruje i daje oddziałowi Leadership oraz zasady.
+#my-will-be-done W Command sub-phase zdaj test na własne Leadership. Po sukcesie do następnej tury postać, wierzchowiec i jej oddział dostają do wyboru: +D3 Movement, +1 WS albo +D3 Initiative (najwyżej 10).
+#dark-vitality Śmierć generała nie działa na te modele, a poza oddziałem bez tej zasady mogą normalnie maszerować.
+#daemon-of-khorne Hatred (Daemons of Slaanesh) i +1 S w turze szarży. Nie dotyczy wierzchowca.
+#blackshard-armour 5+ Ward save przeciw ranom od Flaming Attacks. Czarodziej może nosić pancerz bez kary.
+#warp-spawned Brak Regeneration przeciw ranom od Magical Attacks. Łączy się tylko z modelami, które mają tę samą zasadę.
+#backstab Walcząc z wrogiem od boku lub tyłu, oddział przerzuca nieudane trafienia.
+#rune-lore Model rozprasza czary jak czarodziej. Anvil of Doom: zasięg 24", +3 do rzutu. Runelord: 21", +2. Runesmith: 18", +1.
+#slayer Na zranienie zawsze wystarcza 4+, bez względu na T celu.
+#dispersed-formation W formacji Skirmish modele mogą stać do 3" od siebie (zamiast 1"), ale widzą tylko w swoim przednim łuku 90°.
+#the-arrow-of-kurnous Po rozstawieniu, jeśli wrogi generał jest w 36", jeden taki model może strzelić: generał dostaje trafienie S 3 bez rzutu na pancerz i Regeneration. Przeciwnik ma za to +1 do rzutu o pierwszą turę.
+#lion-cloak Pancerz lepszy o 1 (najwyżej 2+) przeciw niemagicznemu ostrzałowi.
+#suffer-not Przy pisaniu listy wybierasz specjalizację łowcy, działającą też na jego oddział. The Witch: Hatred (wrodzy czarodzieje) i Magic Resistance (-2). The Revenant: Hatred (Undead) i Flaming Attacks. The Mutant: Hatred (Warriors of Chaos i Beasts of Chaos) i Magic Resistance (-1). The Daemon: Hatred (Daemonic) i Magical Attacks.
+#prayers-of-ulric W Command sub-phase wybierz modlitwę i zdaj test na własne Leadership. Battle Howl: postać i oddział piechoty lub kawalerii dodają D3 do rzutu na szarżę. Winter's Chill: wrogowie atakujący postać i jej oddział przerzucają naturalne 6 na trafienie. Wrath of Winter: postać i jej oddział mają Multiple Wounds (2). Efekty trwają do następnej tury.
+#mob-rule W oddziale orków z Unit Strength 10 lub więcej postać ma +1 do rzutów na rzucenie czaru.
+#storm-call Bound spell, Power Level 1, Magic Missile, 7+, także w walce. Każdy oddział w 6", swój i wrogi, oraz sam model dostaje D3 trafień S 4, AP -1.
+#arise W Command sub-phase, poza walką, zdaj test na własne Leadership. Po sukcesie jeden oddział Nehekharan Undead w 12" odzyskuje rany: piechota i swarms poziom czarodzieja + D3, kawaleria i war beasts poziom + 1, monstrous infantry i cavalry oraz light chariots tyle co poziom, reszta 1.
+#from-beneath-the-sands W Command sub-phase, poza walką, zdaj test na własne Leadership. Po sukcesie jeden oddział Ambushers z rezerw wchodzi w 12" od postaci i ponad 6" od wrogów. W tej turze nie szarżuje. Po porażce czeka co najmniej do następnej tury.
+#ithilmar-armour-ithilmar-barding Przerzucasz 1 w testach Dangerous Terrain. Czarodziej może nosić pancerz bez kary.
+#hold-the-line Postać i jej oddział automatycznie zdają testy Panic.
+#feel-no-pain Przeciw niemagicznym atakom 6+ Ward save, a gdy atak ma S 5 lub więcej, 5+.
+#grand-master-of-the-knights-panther Harald przerzuca jedną kość z naturalną 1 w rzucie na szarżę. Dołącza tylko do oddziałów Order of the Knights Panther.
+#skilled-duellist Jeśli Harald w turze szarży zabije wroga w wyzwaniu, może od razu rzucić drugie wyzwanie i stoczyć je w tej samej rundzie.
+#ancestral-grudge Hatred (wrogie postacie), także dla Longbeards lub Hammerers, do których dołączy postać.
+#forgefire Oddział z tą postacią ma Armour Bane (2) i Flaming Attacks.
+#dances-of-loec Na początku walki wybierz taniec dla całego oddziału do końca fazy. Whirling Death: AP lepsze o 2. Storm of Blades: +1 atak. The Shadows Coil: 4+ Ward save. Woven Mist: wrogowie mają -1 na trafienie.
+#sworn-protector Trafienie w monarchę Nehekhary w 3" możesz przenieść na ten model.
+#lileaths-blessing Raz na turę model przerzuca nieudany rzut na rzucenie czaru.
+#verminous-valour W oddziale z Unit Strength 10 lub więcej postać może wycofać się na tyły (nie w trakcie wyzwania). Nie atakuje i nie da się jej atakować, ale oddział nadal korzysta z jej Leadership.
+#aquatic Trudny i niebezpieczny teren wodny (rzeki, bagna, stawy) nie zmniejsza Movement. Przed grą uzgodnijcie, co jest wodą.
+#grand-strategist Oddziały w Command range mogą używać Leadership tej postaci, tak jak generała. Raz na turę oddział w tym zasięgu, który wygrał walkę, może zamiast pościgu zrobić Fall Back in Good Order.
+#cathayan-cataphracts Po ruchu follow up oddział liczy się w następnej turze jako szarżujący.
+#slayer-of-dragons Na zranienie zawsze wystarcza 4+, a każda niewybroniona rana zadana behemotowi ma Multiple Wounds (D3).
+#breath-of-change Raz na bitwę zamiast innego zionięcia Galrauch kładzie szablon płomienia. Każdy trafiony model, także twój, zdaje test Toughness, a po porażce od razu ginie.
+#mark-of-tzeentch Flaming Attacks i Magic Resistance (-1). Czarodziej w oddziale z tym znakiem i Unit Strength 10 lub więcej ma +1 do rzucania czarów.
+#spirit-of-galrauch Na początku swojej tury zdaj test Leadership. Po porażce Galrauch ma poziom czarów 1 i jeden czar na turę, Random Movement (2D6), a w walce D3 ataków kieruje na siebie.
+#two-headed-dragon W jednej fazie strzelania smok używa Dark Fire of Chaos albo Fumes of Contagion, nigdy obu.
+#slaughterers-call Gdy model ma Frenzy, dostaje ją też jego oddział.
+#bestial-charge +1 S w turze szarży na co najmniej 3".
+#the-grail-vow Immune to Psychology, Magical Attacks, Stubborn i stałe Blessings of the Lady bez modlitwy. Model nie może odmówić wyzwania. Do oddziału dołączają tylko postacie z tym samym Vow i Handmaiden of the Lady.
+#the-questing-vow Stubborn oraz przerzut nieudanych testów Fear, Panic i Terror. Model nie zdaje Panic z powodu Peasantry. Nie może mieć lancy. Nie łączy się z Peasantry, a do oddziału nie dołącza postać z Knight's Vow.
+#stony-stare Na początku fazy walki wrogowie w kontakcie z modelem zdają test Initiative. Po porażce dostają D3 trafień S 2 bez rzutu na pancerz (Ward i Regeneration działają).
+#spectral-hounds Ogary ranią tylko Magical Attacks, a dopóki żyje choć jeden, do Oriona nie można strzelać.
+#blessings-of-asuryan 5+ Ward save przeciw ranom od Flaming Attacks.
+#naval-discipline Oddział może zrobić Stand & Shoot bez względu na odległość wroga, a potem za darmo zmienić liczbę szeregów. Nie działa, gdy jest w nim postać bez tej zasady.
+#grinding-wheels Stomp Attacks mają AP -2 (nie działają na behemoty). Niskie przeszkody liniowe są dla modelu otwartym terenem.
+#release-the-fanatics Fanatycy są ukryci w Night Goblins. Na początku dowolnej tury oddział może ich wypuścić w 3". W Compulsory Moves poruszają się 2D6" (najpierw w wybranym, potem w losowym kierunku) i przechodzą przez oddziały. Nie można ich zaszarżować, ale można do nich strzelać. Giną przy dublecie ruchu, w kontakcie z terenem i ze sobą nawzajem.
+#immovable-object Po rozstawieniu załoga nie przesunie tego modelu w Remaining Moves. Może się on jednak obracać i robić follow up.
+#slayer-of-daemons Na zranienie zawsze wystarcza 4+, a każda niewybroniona rana zadana behemotowi albo modelowi z Warp-spawned ma Multiple Wounds (D3).
+#stand-back-chief W 3" od własnej machiny wojennej postaci nie można ostrzelać ani wskazać na cel czaru.
+#fight-me Model rzuca i przyjmuje wyzwania tak jak postać.
+#ghostsight W walce Cygor przerzuca nieudane trafienia przeciw czarodziejom oraz wrogom z magicznymi przedmiotami, Ward save albo Regeneration.
+#soul-eater Wrogi czarodziej w 12" przed rzuceniem czaru zdaje test Leadership. Jeśli go nie zda, a potem czar się nie uda, liczy się to jak miscast.
+#swallow-whole W Command sub-phase walczący Ghorgon wybiera wrogi oddział piechoty, który zdaje test Initiative. Po porażce ginie jeden model, a Ghorgon odzyskuje 1 W.
+#peasants-duty Postać i jej oddział mogą robić Give Ground zamiast Fall Back in Good Order i nie zdają Panic, gdy Levies uciekną z walki. Oddziały Levies w Command range przerzucają nieudany test Panic.
+#aura-of-the-fay Po utracie ostatniej rany Green Knight znika, ale można go znowu przebudzić, za każdym razem z karą -1 do rzutu i -1 W (minimum 1). Wróg dostaje za niego VP tylko raz.
+#blessed-knight 5+ Ward save przeciw wszystkim ranom.
+#guardian-of-the-sacred-sites Green Knight nie stoi na stole od początku. Na początku swojej tury rzuć D6: na 3+ (a w 5. rundzie automatycznie) pojawia się w naturalnym terenie, np. w lesie. Później może w Remaining Moves przenosić się z jednego naturalnego terenu do innego.
+#the-wyrm-slayer Jeśli Sir Cecil zabije w walce monstrous infantry, monstrous cavalry, monstrous creature albo behemota, ma Terror do końca bitwy.
+#the-exiles-vow Stubborn i Veteran. Model nie zdaje testów Panic z powodu oddziałów z Levies lub Peasantry.
+#father-of-beasts Centigor Herds w Command range mogą przerzucić kość w tabeli Drunken.
+#the-sons-of-ghorros Jeden oddział Centigorów w armii z Ghorrosem można ulepszyć za +2 pkt za model: +1 WS, +1 Ld i Armour Bane (1).
+#troubadour-of-loec Shadowdancer w oddziale Wardancers też korzysta z Dances of Loec.
+#guardians-of-the-wildwood W kontakcie z wrogiem, który wywołuje Fear lub Terror, model ma +1 A i Multiple Wounds (2).

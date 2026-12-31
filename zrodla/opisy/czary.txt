@@ -1,0 +1,139 @@
+#storm-call Do następnej tury cel ma -1 M i -1 I. Zdejmuje z celu inne Hex.
+#ere-we-go W tej turze własne oddziały w Command range mają maksymalny zasięg szarży +3" i +D3 do rzutu na szarżę.
+#neath-the-shaden-wodespan Zostaje w grze. Szablon 5" to nieruchomy, niebezpieczny teren, który zasłania widok. Wrogowie w 6" mają -2 BS. Wróg, który skończy ruch w 3", testuje Panic, a po porażce ucieka.
+#accursed-mirror Do następnej tury każda naturalna 1 celu na trafienie (strzelanie i walka) rani jego samego: trafienie S 3, AP -1. Można rzucić w walce.
+#acidic-bile Szablon 3" na środku celu z rozrzutem D3+1": trafienia S 3, AP -2.
+#acquiescence Tylko Mark of Slaanesh. Do końca fazy walki cel ma Strike Last.
+#ancestral-warriors 7+: wróg w walce z rzucającym dostaje 2D3 trafień S 2 bez AP. 11+: 2D6 trafień S 4, AP -1. Oba z Armour Bane (2).
+#apotheosis Własna postać (piechota lub kawaleria, także w walce) odzyskuje D3 W, a na 12+ D3+1 W. Zyskuje też Fear, a jeśli już miała Fear, to Terror.
+#arcane-urgency Nieuciekający własny oddział, który już się ruszył w tej fazie, rusza się jeszcze raz.
+#ariels-blessing Do następnej tury własny oddział ma Regeneration (5+).
+#bad-moon-rizin Do końca tury cel ma -D3 WS i I (minimum 1).
+#battle-lust Do końca tury własny oddział ma Frenzy i Hatred (all enemies).
+#big-smartz Zostaje w grze. Własne oddziały w Command range przerzucają nieudane testy Stupidity. Jeśli któryś nie zdał go w tej turze, może spróbować od razu jeszcze raz.
+#black-horror Zostaje w grze. Szablon 5" to niebezpieczny teren, który co turę rusza się o 2D6" w losowym kierunku. Wróg, którego dotknie, robi D6 testów Strength i traci 1 W za każdą porażkę.
+#blackened-bolts 2D6 trafień S 3, AP -1. Niewybroniona rana wymusza test Panic jak po ciężkich stratach.
+#blue-fire Tylko Mark of Tzeentch. D6+3 trafień S 4, AP -2, Flaming.
+#brain-bursta Jeden wrogi model w walce z rzucającym dostaje trafienie S 6 z Multiple Wounds (D3), bez pancerza i Regeneration.
+#burning-gaze Linia o długości 5D6" od rzucającego. Każdy wróg na linii dostaje trafienie S 4 bez pancerza.
+#cacophonic-hymn Tylko Daemons of Slaanesh. Zostaje w grze. Zdejmuje z celu Enchantments i daje mu Stupidity.
+#call-of-the-wild Do końca tury własna piechota lub kawaleria ma Reserve Move.
+#chains-of-darkness Do następnej tury cel ma -1 M i -1 Ld.
+#cloud-of-corruption Zostaje w grze. Szablon 3" to niebezpieczny teren, który zasłania widok. Wrogowie w 3" mają -1 T.
+#column-of-crystal Zostaje w grze. Szablon 5" to nieruchomy teren nie do przejścia, który zasłania widok.
+#confounding-convocation Zostaje w grze. Cel ma Stupidity.
+#constellation-of-the-dragon 7+: D6+1 trafień S 4 bez AP. 11+: 2D6+2 trafień S 4, AP -1.
+#corporeal-unmaking Wróg w walce z rzucającym dostaje D3 trafień S 5 bez pancerza i Regeneration.
+#courage-of-aenarion Zostaje w grze. Własny oddział, także w walce, jest Unbreakable. Zdejmuje z niego inne Enchantments.
+#crawling-mists Do końca tury jeden własny oddział w 6" ma Reserve Move, a na 9+ wszystkie w 6".
+#curse-of-arrow-attraction Do następnej tury przerzucasz naturalne 1 na trafienie, strzelając do celu.
+#curse-of-cowardly-flight Cel od razu testuje Panic. Oddział, który zwykle zdaje automatycznie, też rzuca, ale po porażce robi tylko Give Ground.
+#curse-of-hashut Celem może być każda widoczna wroga postać, także w oddziale i w walce. Testuje Toughness: po sukcesie dostaje D3 trafień S 2, po porażce D3+2 trafień S 5 bez pancerza i Regeneration.
+#curse-of-years Do następnej tury cel ma -1 M, WS i T. Zdejmuje z celu inne Hex.
+#cursing-word Zostaje w grze. Cel ma -1 WS albo -1 BS (wybierasz). Zdejmuje z celu inne Hex.
+#daemonic-familiars Wróg w walce z rzucającym dostaje 2D6 trafień S 2 bez pancerza.
+#daemonic-vessel Do końca tury rzucający, wierzchowiec i jego oddział mają +1 S, +1 A i AP lepsze o 1.
+#daemonic-vigour Do końca tury własny oddział ma +1 M, T i I.
+#deathly-cabal Do następnej tury rzucający i jego oddział mają 6+ Ward save przeciw niemagicznym atakom oraz Fear (albo Terror, jeśli już mieli Fear).
+#devolve Cel testuje Leadership. Po porażce traci tyle ran, o ile nie zdał.
+#djafs-incantation-of-cursed-blades Do następnej tury Nehekharan Undead w Command range przerzucają naturalne 1 na trafienie.
+#doombolt Szablon 3" na środku celu: trafienia S 3, AP -2.
+#drain-magic Zostaje w grze. Wrodzy czarodzieje w 24" rzucają czary z wartością wyższą o 2.
+#durthus-wrath Każdy model w szeregu walczącym wrogiego oddziału testuje Initiative. Po porażce dostaje D3 trafień S 4 bez pancerza.
+#earthen-ramparts Do następnej tury własny oddział ma 5+ Ward save i broni niskiej przeszkody, ale nie może maszerować ani szarżować.
+#evil-sun-shinin Do następnej tury własne oddziały w Command range przerzucają naturalne 1 na trafienie i mają AP lepsze o 1.
+#fiery-convocation Szablon 5" na środku celu z rozrzutem D3+1": trafienia S 4, AP -2, Flaming.
+#fireball 2D6 trafień S 4 bez AP, Flaming.
+#fist-of-gork-or-mork Szablon 5" na wrogu w walce z rzucającym, rozrzut D3+1": trafienia S 4, AP -1, także we własnych.
+#flames-of-hashut Wróg w walce z rzucającym dostaje D3+1 trafień S 4, AP -1, Flaming.
+#flaming-sword Wróg w walce z rzucającym dostaje D6+1 trafień S 3 bez AP, Flaming.
+#fleshy-abundance Tylko Mark of Nurgle. Zostaje w grze. Rzucający i jego oddział mają +1 T (najwyżej 7).
+#flock-of-doom-beastmen Szablon 3" na wrogu w walce z rzucającym, rozrzut D3+1": trafienia S 3 bez AP z Multiple Wounds (2).
+#flock-of-doom-wood-elves Szablon 3" na środku celu: trafienia S 3, AP -1.
+#foetid-whirlpool Zostaje w grze. Szablon 3" to trudny teren z rozrzutem D6" co turę. Wróg, który przez niego przejdzie lub na którego najedzie, dostaje D3+3 trafień S 4, AP -3.
+#foot-of-gork-or-mork Zostaje w grze. Szablon 5" to trudny teren z rozrzutem 2D6" co turę. Każdy oddział, także własny, który przez niego przejdzie lub na który najedzie, dostaje D3+3 trafień S 5, AP -1.
+#forest-walker Nieuciekająca postać Wood Elves stojąca cała w lesie przenosi się do innego lasu, ponad 6" od wrogów. W tej fazie już się nie rusza.
+#fury-of-athel-loren D3+1 trafień S 6, AP -2, Multiple Wounds (2).
+#fury-of-khaine Do końca tury własny oddział, także w walce, ma +1 atak.
+#fury-of-the-beast Do końca tury rzucający i jego oddział walczą z dodatkowego szeregu (Fight in Extra Rank).
+#gathering-darkness Do następnej tury cel, także w walce, ma -2 I i -2 Ld oraz nie korzysta z Leadership generała.
+#gaze-of-gork Linia o długości 5D6" od rzucającego. Każdy model na linii, także własny, dostaje trafienie S 5, AP -3.
+#gift-of-mutation Tylko Daemons of Tzeentch. Do następnej tury cel ma -D3 do WS, S lub T (wybierasz), a na 12+ do dwóch z nich.
+#glittering-robe Do następnej tury wrogowie mają -1 na trafienie rzucającego i jego oddziału. Zdejmuje z nich inne Enchantments.
+#great-bastion Zostaje w grze. Własny oddział, także w walce, ma 6+ Ward save. Pierwszy szereg szarżującego na niego wroga zdaje test Dangerous Terrain, a te rany liczą się do wyniku walki. Oddział nie może maszerować ani szarżować.
+#hammerhand Wróg w walce z rzucającym dostaje 2D3 trafień S 4, AP -2.
+#hand-of-khaine Jeden wrogi model w walce z rzucającym dostaje trafienie S 4 bez pancerza.
+#hand-of-mork-or-gork Własna postać, także z walki, przenosi się do 2D6" od swojego miejsca, ponad 3" od wrogów. Przy podwójnej 1 traci 1 W.
+#hellish-vigour Do końca tury jeden oddział Necromantic Undead w Command range ma Reserve Move, a na 10+ wszystkie takie oddziały.
+#hidden-pathways Do następnej tury własny oddział ma Reserve Move i może zrobić Quick Turn.
+#in-the-gloaming-wildwood Zostaje w grze. Dla celu cała twoja armia ma Fear, a modele z Fear mają Terror. Zdejmuje z celu inne Hex.
+#infernal-gateway Nieuciekająca własna postać, także z walki, przenosi się do 12" dalej, ponad 6" od wrogów.
+#itchy-nuisance Do następnej tury cel ma -D3 T i I (minimum 1).
+#khsars-incantation-of-the-desert-wind Do końca tury jeden oddział Nehekharan Undead w Command range ma Reserve Move, a na 10+ wszystkie takie oddziały.
+#light-of-death Cel testuje Leadership. Po sukcesie dostaje D3 trafień S 3, AP -1. Po porażce D6+3 trafień S 6 z Multiple Wounds (2), bez pancerza i Regeneration.
+#light-of-protection Zostaje w grze. Model i własne oddziały w 18" mają 6+ Ward save, a wrogowie -1 na trafienie ich. Kończy się, gdy model rzuci Light of Death.
+#maelstrom-of-chaos Szablon 3" na środku celu z rozrzutem D3+1": trafienia S 4, AP -3.
+#mantle-of-ghorok Do końca tury rzucający ma +D6 S i A (najwyżej 10). Przy wyniku 6 nie dostaje nic i traci 1 W.
+#miasmic-mirage Do następnej tury cel ma -2 M i nie może maszerować ani szarżować. Zdejmuje z celu inne Hex.
+#might-of-heaven-and-earth Do końca tury rzucający, wierzchowiec i jego oddział mają +1 WS, +1 S i Flaming Attacks. Na 12+ działa na wszystkie własne oddziały w Command range.
+#mind-razor Cel testuje Leadership. Po sukcesie dostaje D3 trafień S 3 bez AP, po porażce D3+3 trafień S 4, AP -3.
+#monsoon Zostaje w grze. Szablon 5" to niebezpieczny teren, który zasłania widok i rusza się o D6" co turę. Wróg, którego dotknie, ma do końca bitwy -1 na trafienie w strzelaniu, a machina wojenna na 1 na D6 nie strzela.
+#morks-curse Zostaje w grze. Cel musi przerzucać naturalne 6 na pancerz.
+#oaken-shield Do następnej tury rzucający i jego oddział mają 5+ Ward save.
+#phantasmagoria Zostaje w grze. Szablon 3" to nieruchomy, niebezpieczny teren. Wróg, który skończy ruch w 12", testuje Panic; jeśli zda, ma w tym zasięgu Impetuous.
+#pillar-of-fire Zostaje w grze. Szablon 3" to trudny teren z rozrzutem D6" co turę. Wróg, który przez niego przejdzie lub na którego najedzie, dostaje D3+3 trafień S 3, AP -2, Flaming.
+#pink-fire Tylko Daemons of Tzeentch. D3+3 trafień S 3 bez AP, Flaming.
+#plague-of-rust Do następnej tury cel, także w walce, ma pancerz gorszy o 2.
+#plague-wind Tylko Daemons of Nurgle. Zostaje w grze. Szablon 3" to niebezpieczny teren, który rusza się o D6" co turę. Oddział, którego dotknie (poza demonami Nurgle'a), ma do końca tury -1 T.
+#primordial-gloom Zostaje w grze. Szablon 3" to nieruchomy, niebezpieczny teren. Wrogowie w 6" mają -1 Ld, a otwarty teren jest dla nich trudny.
+#raise-dead Stawiasz w 12" nowy oddział 2D3 Risen Zombies, ponad 1" od wrogów. W tej turze nie szarżuje. Nie daje VP.
+#rapid-regeneration Do końca twojej następnej Start of Turn sub-phase własny oddział ma Regeneration (5+) i Flammable.
+#ravenous-recourse Do końca tury własne oddziały ze Stupidity w 12" mają +2 M.
+#rune-of-haste-and-urgency Nieuciekający własny oddział, który już się ruszył w tej fazie, rusza się jeszcze raz.
+#rune-of-hearth-and-home Do następnej tury krasnoludy w 21" od Anvil of Doom mają Immune to Psychology.
+#rune-of-oath-and-steel Do następnej tury własny oddział przerzuca nieudany pancerz. Na 11+ ma też pancerz lepszy o 1 (najwyżej 2+).
+#rune-of-wrath-and-ruin 2D6 trafień S 4, AP -2.
+#sapping-blight Do następnej tury cel, także w walce, ma -D3 S (minimum 1). Zdejmuje z celu inne Hex.
+#shadowed-assailants Wróg w walce z rzucającym dostaje 3D6 trafień S 1 bez pancerza i Regeneration.
+#shield-of-saphery Do końca tury własny oddział ma 5+ Ward save. Zdejmuje z niego inne Enchantments.
+#shimmering-dragon Własna postać, która jeszcze się nie ruszyła i nie ucieka, ma do końca tury Fly (10).
+#skitterleap Własna piesza postać, także z walki, przenosi się do 24" dalej, ponad 6" od wrogów. W tej fazie już się nie rusza.
+#soul-eater Jeden wrogi model w walce z rzucającym dostaje trafienie S 3 z Multiple Wounds (3), bez pancerza.
+#spectral-doppelganger Wróg w walce z rzucającym dostaje 2D6 trafień z cechami, zasadami i bronią rzucającego.
+#spectral-steed Zostaje w grze. Własna piesza postać ma Ethereal i Fly (10).
+#spirit-leech Do końca tury cel, także w walce, ma -2 Ld i nie korzysta z Leadership generała.
+#spirits-of-wind-and-shadow Do następnej tury cel ma Random Movement (D6).
+#spiritual-vortex Zostaje w grze. Szablon 5" to nieruchomy, niebezpieczny teren. Wrogowie w 8" mają -1 Ld i nie korzystają z Leadership generała.
+#spiteful-torrent Zostaje w grze. Szablon 3" to trudny teren z rozrzutem D6" co turę. Wróg, który przez niego przejdzie lub na którego najedzie, dostaje 3D6 trafień S 2, AP -1.
+#steed-of-shadows Własna piechota, która jeszcze się nie ruszyła i nie ucieka, ma do następnej tury Fly (12).
+#storm-of-ash Do następnej tury wrogowie w 9" od rzucającego mają -1 na trafienie. Naturalna 6 trafia normalnie.
+#strangleroot Linia o długości 4D6" od rzucającego. Każdy wróg na linii dostaje D3 trafień S 3, AP -2.
+#stream-of-corruption Szablon płomienia na wrogu w walce z rzucającym: trafienia S 3, AP -1, także we własnych.
+#summon-elemental-spirit Zostaje w grze. Szablon 3" to trudny teren, który zasłania widok, z rozrzutem D6" co turę. Wróg, który przez niego przejdzie lub na którego najedzie, dostaje D3+3 trafień S 4, AP -1.
+#swirling-mists Do następnej tury strzelający do rzucającego i jego oddziału przerzucają naturalne 6 na trafienie.
+#tempest Zostaje w grze. Szablon 3" to nieruchomy, niebezpieczny teren. Dla wrogów w 6" otwarty teren jest trudny, a trudny niebezpieczny.
+#the-dwellers-below Szablon 3" na wrogu w walce z rzucającym, rozrzut D3+1": trafienia S 3 bez AP.
+#the-ladys-gift Zostaje w grze. Własny oddział, także w walce, ma Regeneration (6+), a na 10+ Regeneration (5+).
+#the-ladys-wrath Zostaje w grze. Rzucający, wierzchowiec i jego oddział mają +1 S i AP lepsze o 1.
+#the-storm-dragons-fury 2D3 trafień S 5, AP -3, Flaming. Potem cel musi zrobić Give Ground.
+#the-summoning 2D6 trafień S 4, AP -1.
+#toothcracker Do końca tury własny oddział ma +1 T, a na 10+ zamiast tego +2 T.
+#torrent-of-filth Szablon płomienia na wrogu w walce z rzucającym: trafienia S 3, AP -2, także we własnych.
+#travel-mystical-pathway Własny oddział, który jeszcze się nie ruszył i nie ucieka, przenosi się do 12" dalej, ponad 6" od wrogów. W tej fazie już się nie rusza.
+#tree-singing Zostaje w grze. Stawiasz las wielkości szablonu 3", a na 9+ szablonu 5". Dla wrogów to niebezpieczny teren.
+#troll-brainz Zostaje w grze. Cel ma Stupidity i -1 Ld.
+#trollguts Do następnej tury własny oddział ma Regeneration (6+), a na 11+ Regeneration (5+).
+#unquiet-spirits 3D6 trafień S 2 bez pancerza.
+#usekhps-incantation-of-desiccation Do końca tury cel ma -1 S i T. Zdejmuje z celu inne Hex.
+#vanhals-danse-macabre Do następnej tury własny oddział ma +D3 do M, WS lub I (wybierasz), a na 12+ do dwóch z nich.
+#vauls-unmaking Celem może być każda widoczna wroga postać, także w oddziale i w walce. Wybrany magiczny przedmiot celu przestaje działać do końca bitwy.
+#veil-of-gloom Do następnej tury własny oddział ma 4+ Ward save przeciw ranom od szablonów i 5+ przeciw innym ranom w fazie strzelania.
+#viletide 5D6 trafień S 1, AP -2.
+#vindictive-glare Jedno trafienie S 7 z Multiple Wounds (D3), bez pancerza. Można rzucić we wroga w walce.
+#vortex-of-chaos Zostaje w grze. Szablon 3" to trudny teren z rozrzutem D6" co turę. Każdy oddział, także własny, który przez niego przejdzie lub na który najedzie, dostaje D6+1 trafień S 3 bez AP.
+#vortex-of-darkness Zostaje w grze. Szablon 3" to trudny teren z rozrzutem D6" co turę. Każdy oddział, także własny, który przez niego przejdzie lub na który najedzie, dostaje 3D6 trafień S 2 bez pancerza.
+#walk-between-worlds Do następnej tury rzucający i jego oddział mają Ethereal i Reserve Move.
+#warp-lightning D3+1 trafień S 5, AP -3.
+#wind-blast D3+3 trafień S 5, AP -1. Potem cel musi zrobić Give Ground.
+#winds-of-chaos Tylko Mark of Chaos Undivided. Do następnej tury cel ma -1 M, a na 9+ -2 M.
+#word-of-pain Do następnej tury cel, także w walce, ma -1 S i T.

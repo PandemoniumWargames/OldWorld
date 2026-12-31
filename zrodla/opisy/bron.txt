@@ -1,0 +1,134 @@
+#blessed-triptych Oddział z Blessed Triptych ma Stubborn.
+#grisly-totem Działa jak Braystaff. Do tego wrogowie w 6" mają -1 Ld.
+#braystaff Na początku walki wybierz: ofensywnie działa jak great weapon, defensywnie jak hand weapon i daje pancerz 5+.
+#warplock-musket Przy naturalnej 1 na trafienie rzuć D6: na 1 strzelec traci 1 W.
+#bloodflail Premia do siły działa tylko w pierwszej rundzie walki.
+#blunderbuss Bez kar za daleki zasięg, za Multiple Shots i przy Stand & Shoot.
+#fanatic-ball-and-chain Oddział, przez który przejdzie Fanatic (albo który sam przejdzie przez Fanatica), swój i wrogi, dostaje D6 trafień S 5, AP -3.
+#wolf-hammer W turze szarży na co najmniej 3" daje +2 S zamiast +1.
+#spectral-scythe-cairn-wraith Pancerz nie działa (Ward i Regeneration tak).
+#steam-cannon Strzela jak armata (Cannon Fire), tylko w przód. Misfire: model traci 1 W.
+#steam-cannonade Strzela tylko w przód. Liczba strzałów: patrz Cannonade.
+#swamp-breath Niewybroniona rana wymusza test Panic jak po ciężkich stratach.
+#swarming-mass Na zranienie zawsze wystarcza 4+, bez względu na T celu.
+#dread-halberd W turze szarży bez supporting attacks.
+#long-spear Tylko piechota. W turze szarży bez supporting attacks. Strike First działa tylko przeciw wrogom, którzy szarżują.
+#furnace-hammer Przed atakami rzuć Artillery dice: wynik to siła broni. Misfire: Burlok traci 1 W i nie atakuje.
+#warplock-pistol Przy naturalnej 1 na trafienie rzuć D6: na 1 strzelec traci 1 W.
+#polearm Na początku walki wybierasz profil: jedną ręką (można użyć tarczy) albo oburącz. W turze szarży bez supporting attacks.
+#brace-of-drakefire-pistols Osobny profil do strzelania i do walki.
+#steam-gun-empire Pancerz nie działa (Ward i Regeneration tak).
+#handmaidens-spear W turze, w której model został zaszarżowany, ma +1 I przeciw szarżującym.
+#serpentine-tail Model musi wykonać tą bronią jeden ze swoich ataków.
+#light-cannon Trafienie zadaje D3 trafień zamiast jednego.
+#fumes-of-contagion Pancerz nie działa (Ward i Regeneration tak).
+#rivet-gun Trafienie zadaje D3 trafień zamiast jednego.
+#bonegrinder-giants-club Siła i AP zależą od wylosowanego ataku olbrzyma.
+#root-eruption Strzela jak katapulta (Bombardment), szablon 3" (Gargantuan Treeman Ancient 5"). Misfire: model traci 1 W. Siła w nawiasie i Multiple Wounds (D3+1) dotyczą modelu pod środkiem szablonu.
+#bombard Strzela jak armata (Cannon Fire). Misfire D6. 1: zniszczona. 2–3: obsługa traci 1 W, brak strzału. 4–5: brak strzału. 6: strzał z wynikiem 2, ale w następnej rundzie nie strzela.
+#serrated-maw Model musi wykonać tą bronią jeden ze swoich ataków (z Two Heads dwa).
+#writhing-tail Dodatkowe D3 ataki na model, zawsze tą bronią.
+#lash-and-buckler Pancerz modelu jest lepszy o 1.
+#spectral-scythe-black-coach Pancerz nie działa (Ward i Regeneration tak).
+#petrifying-gaze Rani przeciw Initiative celu zamiast Toughness. Pancerz nie działa (Ward i Regeneration tak).
+#plague-censer Premia do siły tylko w pierwszej rundzie walki. W walce model przerzuca naturalne 1 na zranienie.
+#sky-lantern-bombs Raz na bitwę, po ruchu w 6" od wroga, który nie walczy, rzuć D6. 1: model traci 1 W. 2: wróg traci 1 W. 3–4: szablon 5", rozrzut D6", S 5, AP -2. 5–6: dwa szablony 3", rozrzut D6", S 5, AP -2.
+#goring-horns Model może wykonać tą bronią jeden ze swoich ataków.
+#long-rifle Można celować w konkretny model w oddziale, np. championa lub postać.
+#burning-braziers Longbows oddziału mają Flaming Attacks.
+#troll-vomit Jeden dodatkowy atak na trolla w kontakcie z wrogiem. Trafia automatycznie, na samym końcu walki.
+#briny-breath Niewybroniona rana daje wrogowi -1 I do twojej następnej tury.
+#ravager-harpoon Jeden z załogi strzela z niej zamiast z repeater crossbow.
+#iron-hail-gun Bez kar za daleki zasięg, za Multiple Shots i przy Stand & Shoot.
+#gnashing-maws Model może wykonać tą bronią jeden atak. Za każdą zadaną nią ranę odzyskuje 1 W.
+#mace-tail Jeden dodatkowy atak w turze, tą bronią.
+#doom-flayer Impact Hits tej broni mają AP -2.
+#cinderblast-bombs Trafienie zadaje D6+1 trafień zamiast jednego.
+#fiend-tail Dodatkowe D3 ataki, zawsze tą bronią.
+#hand-weapon Zwykła broń ręczna. Ma ją każdy model, jeśli nie napisano inaczej. Z tarczą piechota może korzystać z Parry.
+#defensive-stakes Pale stoją przed frontem, dopóki oddział się nie ruszy. Szarża na front jest nieuporządkowana i robi szarżujących Disrupted, a kawaleria i rydwany zdają test Dangerous Terrain.
+#venomous-tail Model musi wykonać tą bronią jeden ze swoich ataków.
+#two-hand-weapons-additional-hand-weapon Dwie bronie ręczne: +1 atak, ale bez tarczy.
+#noxious-breath Pancerz nie działa. Niewybroniona rana daje wrogowi -1 WS do twojej następnej tury.
+#envenomed-sting Model może wykonać tą bronią jeden ze swoich ataków.
+#hurl-attack Strzela jak katapulta (Bombardment), szablon 3". Misfire: model traci 1 W. Wartości w nawiasie i Multiple Wounds (D3+1) dotyczą modelu pod środkiem szablonu.
+#poisoned-wind-mortar Strzela jak katapulta (Bombardment), szablon 3", tabela Black Powder Misfire. Siła w nawiasie dotyczy modelu pod środkiem szablonu.
+#doomfire Strzela jak katapulta (Bombardment), szablon 3", tabela Hellcannon Misfire. Niewybroniona rana wymusza test Panic.
+#slashing-talons-lizardmen Multiple Wounds (D3) działa tylko przeciw potworom.
+#cannon-of-khorne Kula działa jak armata (Cannon Fire), a scatter shot jak Breath Weapon. Misfire: model traci 1 W.
+#ceremonial-halberd W turze szarży bez supporting attacks.
+#great-blade Profil wybierasz na początku każdej rundy walki.
+#ratling-gun Liczba strzałów to suma dwóch Artillery dice. Tabela Black Powder Misfire.
+#rancid-maw Model musi wykonać tą bronią jeden ze swoich ataków.
+#serrated-maws Wszystkie ataki z Extra Attacks (+remaining Wounds) wykonuje tą bronią.
+#flail Premia do siły i Armour Bane (1) działają tylko przeciw wrogom, których model w tej turze zaszarżował.
+#leadbelcher-gun Dwa tryby strzału. Scatter shot zadaje D3 trafień zamiast jednego.
+#grenade-launching-blunderbuss Trafienie zadaje D3+1 trafień zamiast jednego.
+#venom-surge Model może wykonać tą bronią jeden ze swoich ataków.
+#bilesword Regeneration nie działa (pancerz i Ward tak).
+#demolition-rockets Strzela jak katapulta (Bombardment), szablon 3", tabela Black Powder Misfire. Wartości w nawiasie i Multiple Wounds (D6) dotyczą modelu pod środkiem szablonu.
+#asrai-spear W turze szarży bez supporting attacks. Zaszarżowany od frontu ma +1 I przeciw szarżującym.
+#cathayan-lance Tylko kawaleria, potwory i rydwany. Premie do siły i AP działają tylko przeciw wrogom, których model w tej turze zaszarżował.
+#spidersilk-lobber Strzela jak katapulta (Bombardment), szablon 5". Misfire: model traci 1 W. Wartości w nawiasie dotyczą modelu pod środkiem szablonu.
+#hochland-long-rifle Można celować w konkretny model w oddziale, np. championa lub postać.
+#fiery-breath-dark-elves Siła równa liczbie pozostałych Wounds modelu.
+#steam-drill Miners z rezerw przerzucają rzut na wejście, jeśli Prospector ma tę broń.
+#grand-cannon Strzela przez Cannon Fire, bez BS. Tabela Black Powder Misfire.
+#infernal-incendiaries Strzela jak katapulta (Bombardment), szablon 5", tabela Black Powder Misfire. Niewybroniona rana wymusza test Panic.
+#plagueflail Premia do siły działa tylko w pierwszej rundzie walki.
+#poisonous-tail Model może wykonać tą bronią jeden ze swoich ataków.
+#warpfire-thrower Strzela jak miotacz ognia (Column of Fire), tabela Black Powder Misfire. Niewybroniona rana wymusza test Panic.
+#fire-rain-rocket Co turę wybierasz jeden typ rakiet. Oba strzelają jak katapulta (Bombardment), z tabelą Black Powder Misfire: Bastion Rockets szablonem 3", Rocket Battery szablonem 5".
+#pigeon-bombs Zamiast strzelać wskaż wroga w 24" i rzuć D6. 1: szablon 3" na własnym modelu, S 4, AP -1. 2–3: nic. 4–5: jedno trafienie S 5, AP -2. 6: szablon 3" na celu, S 4, AP -1.
+#cavernous-maw Model musi wykonać tą bronią jeden ze swoich ataków.
+#warp-grinder Weapon Team i jego oddział mają Ambushers.
+#halberd W turze szarży AP -2 przeciw zaszarżowanym wrogom.
+#giants-club Siła i AP zależą od wylosowanego ataku olbrzyma.
+#doom-diver Strzela jak katapulta (Bombardment). Po rozrzucie możesz przesunąć szablon 3" o D3". Przy strzale bez widoczności i wyniku „Hit!” rozrzut to Artillery dice minus D3.
+#warplock-jezzail Przy naturalnej 1 na trafienie rzuć D6: na 1 strzelec ginie.
+#blood-of-hashut Jednorazowe. Zamiast zwykłych ataków jeden atak: po trafieniu D6 trafień w oddział lub model. Na zranienie trzeba wyrzucić wartość pancerza celu (np. 5+ przy heavy armour). Pancerz nie działa. Flaming i Magical Attacks.
+#cannon-of-the-sky-titans Kula działa jak armata (Cannon Fire), a scatter shot jak Breath Weapon. Misfire D6. 1: model zniszczony. 2–3: działo nie strzela do końca bitwy. 4–6: brak strzału w tej i następnej rundzie.
+#hunting-spear Tylko w turze szarży. Poza nią model używa hand weapon.
+#morning-star Premia do siły i Armour Bane (1) działają tylko przeciw wrogom, których model w tej turze zaszarżował.
+#scraplauncher-catapult Strzela jak katapulta (Bombardment), szablon 5". Wartości w nawiasie i Multiple Wounds (2) dotyczą modelu pod środkiem szablonu. Misfire D6. 1: model zniszczony. 2–3: nie strzela do końca bitwy. 4–6: brak strzału w tej i następnej rundzie.
+#gunpowder-bombs Trafienie zadaje D3 trafień zamiast jednego.
+#decapitating-strike Jeden dodatkowy atak w turze, tą bronią.
+#soporific-breath Pancerz nie działa (Ward i Regeneration tak).
+#venom-sting Rot Fly wykonuje tą bronią jeden ze swoich ataków.
+#poisoned-wind-globes Trafienie zadaje D3 trafień zamiast jednego. Przy naturalnej 1 na trafienie rzuć D6: na 1 własny oddział dostaje D3 trafień.
+#darkforged-weapon Hand weapon z cechą losowaną przed bitwą (D6): 1 Flaming Attacks, 2 Hatred (all enemies), 3 Multiple Wounds (D3), 4 Magic Resistance (-1), 5 S+1, 6 czarodziej ma +1 do rzucania, a kto inny AP lepsze o 1.
+#dragon-fire-bombs Trafienie zadaje D3+1 trafień zamiast jednego.
+#fireglaive Osobny profil do strzelania i do walki.
+#venom-spray Na zranienie zawsze wystarcza 5+, bez względu na T celu.
+#hailshot-blunderbuss Bez kar za daleki zasięg, za Multiple Shots i przy Stand & Shoot. Gdy strzela co najmniej 20 modeli w ten sam cel, przerzucają naturalne 1 na zranienie.
+#enchanted-arrows Oddział wybiera jeden typ strzał do Asrai longbow. Arcane Bodkins: AP -2. Hagbane Tips: Poisoned Attacks. Moonfire Shot: Flaming i Magical Attacks. Swiftshiver Shards: Multiple Shots (2). Trueflight Arrows: Ignores Cover i Quick Shot.
+#lance Tylko kawaleria i potwory. Można jej użyć tylko w turze szarży, a premie do siły i AP działają tylko przeciw zaszarżowanym wrogom. Poza tym model bije hand weapon.
+#billowing-death Na zranienie naturalna 6 zawsze wystarcza. Pancerz nie działa (Ward i Regeneration tak).
+#naptha-bombs Trafienie zadaje D3+1 trafień zamiast jednego.
+#distensible-jaw Model musi wykonać tą bronią jeden ze swoich ataków.
+#arcane-bodkins Asrai longbow ma AP -2.
+#cavalry-spear Tylko kawaleria, potwory i rydwany. Premie do siły i AP działają tylko w turze szarży. W tej turze bez supporting attacks.
+#hagbane-tips Asrai longbow ma Poisoned Attacks.
+#throwing-spear Tylko w turze szarży. Poza nią model używa hand weapon.
+#moonfire-shot Asrai longbow ma Flaming Attacks i Magical Attacks.
+#thrusting-spear Tylko piechota. Biją dwa szeregi, ale w turze szarży bez supporting attacks. Zaszarżowany od frontu oddział ma +1 I przeciw szarżującym.
+#ironfist Liczy się jako dodatkowa hand weapon i poprawia pancerz o 1. Nie działa razem z magiczną bronią.
+#swiftshiver-shards Asrai longbow ma Multiple Shots (2).
+#brace-of-ogre-pistols Osobny profil do strzelania i do walki.
+#trueflight-arrows Asrai longbow ma Ignores Cover i Quick Shot.
+#harvester-cannon Strzela jak armata kartaczami (Needs More Nails). Misfire: model traci 1 W.
+#baleful-torrent Strzela jak miotacz ognia (Column of Fire). Misfire: model traci 1 W.
+#plaguesword Regeneration nie działa (pancerz i Ward tak).
+#lampreys-bite Multiple Wounds (D3) działa tylko przeciw potworom.
+#brace-of-pistols Osobny profil do strzelania i do walki.
+#warpfire-blast Strzela jak katapulta (Bombardment), szablon 3". Misfire: model traci 1 W. Wartości w nawiasie i Multiple Wounds (D3+1) dotyczą modelu pod środkiem szablonu.
+#light-armour Pancerz 6+: na 6 na D6 rana jest wybroniona. AP broni pogarsza ten rzut.
+#heavy-armour Pancerz 5+. AP broni pogarsza ten rzut.
+#full-plate-armour Pancerz 4+. AP broni pogarsza ten rzut.
+#shield Pancerz lepszy o 1 (np. z 6+ na 5+). Z bronią Requires Two Hands tarcza nie działa w walce.
+#barding Zbroja wierzchowca: pancerz lepszy o 1.
+#spears Włócznie: różne rodzaje mają osobne profile (thrusting, throwing, cavalry). Zwykle pozwalają bić z drugiego szeregu.
+#helblaster-volley-gun Liczba strzałów: patrz Helblaster. Tabela Black Powder Misfire.
+#helstorm-rocket-battery Kilka szablonów 3": patrz Helstorm. Tabela Black Powder Misfire.
+#screaming-skull-catapult Strzela jak katapulta (Bombardment), szablon 3", tabela Stone Thrower Misfire. Wartości w nawiasie i Multiple Wounds (D3+1) dotyczą modelu pod środkiem szablonu.
+#dreadquake-mortar Strzela jak katapulta (Bombardment), szablon 5", tabela Black Powder Misfire. Wartości w nawiasie i Multiple Wounds (D6) dotyczą modelu pod środkiem szablonu.

@@ -1,0 +1,171 @@
+#daughters-of-eternity 4+ Ward save przeciw wszystkim ranom.
+#deepwood-coven Sisters of the Thorn znają jeden losowy czar z Battle Magic lub Elementalism (można go zamienić na signature spell). Rzucają go jako Bound spell z Power Level 0, 1 z Handmaiden, a 2 z Handmaiden i sztandarem.
+#scarab-prince Gdy Apophas straci ostatnią ranę, wrogie oddziały w 2D6" dostają po 2D6 trafień S 2, AP -1.
+#usirians-reaper Po rozstawieniu wskaż wrogą postać. Apophas przerzuca przeciw niej nieudane trafienia i zranienia, a jego trafienia są magiczne.
+#unstoppable-assault W turze szarży każdy atak, który zada niewybronioną ranę, daje od razu kolejny atak. Nie działa ze Stomp Attacks.
+#soul-reaper Po rozstawieniu wskaż wrogą postać. Model przerzuca przeciw niej naturalne 1 na trafienie.
+#arrows-of-isha Łuki tego modelu mają AP -1 i Armour Bane (1).
+#sea-dragon-cloak Pancerz lepszy o 1 (najwyżej 2+) przeciw niemagicznemu ostrzałowi.
+#extra-attacks Model ma dodatkowe ataki: +X do Attacks. Jeśli X to rzut kością, rzucasz na początku walki.
+#sorcerers-curse Po miscaście zdaj test Toughness. Porażka zabiera 1 W, ale daje +1 T zamiast rzutu w tabeli Miscast. Po sukcesie rzucasz w tabeli normalnie.
+#stampede Trafienia Impact Hits mają AP -2.
+#quell-panic Oddziały Levies w 6" mogą przerzucić nieudany test Panic, dopóki ten oddział nie ucieka.
+#defensive-stance W walce oddział przerzuca naturalne 1 na pancerz, chyba że w tej turze szarżował.
+#implacable Raz na bitwę, w turze, w której został zaszarżowany, model może nie robić Give Ground po przegranej. Raz na bitwę może też przerzucić rzut na szarżę.
+#disengage Zamiast Give Ground model może zrobić Fall Back in Good Order, a wróg może tylko podejść 2", nie ścigać. Po wygranej i zdanym teście Restraint też może się tak wycofać.
+#eye-of-the-dragon Własna broń z zasadą Bombardment może korzystać z pola widzenia tego modelu.
+#heavenly-beacon Oddziały w 12" przerzucają nieudane testy Panic i Rally. Rzut na wejście Ambushers możesz zmienić o +1 lub -1. Lord Magistrate lub Strategist na Sky Lantern ma Command range 12".
+#untutored-arcanist W tabeli Miscast rzucasz dodatkową D6 i odrzucasz najwyższą kość.
+#prayer-of-the-damned W Command sub-phase zdaj test na własne Leadership. Po sukcesie do następnej tury postać i jej oddział mają 6+ Ward save, a w walce z wrogiem z Fear lub Terror 5+.
+#zealot Postać dołącza tylko do oddziałów z Fanatical Zeal.
+#fanatical-zeal Do oddziału dołącza tylko Lector albo Priest of Sigmar, który zyskuje wtedy Unbreakable.
+#all-sneaky-like Jeden Goblin Wolf Rider Mob w armii Kiknika dostaje Ambushers za darmo. Rzuty na wejście takich oddziałów możesz zmienić o +1 lub -1.
+#it-and-run Po wygranej walce Kiknik i jego Wolf Riders mogą zrobić Fall Back in Good Order zamiast pościgu.
+#grudgelore Po użyciu Grudgestone Thorgrim i jego oddział mają Hatred (all enemies).
+#king-of-the-slayer-hold Ungrim może dołączyć do Hammerers lub Slayers. Hammerers z nim mają Immune to Psychology i Unbreakable. Gdy jest generałem Royal Clan, armia może brać Slayers jako Core, Doomseekers jako Special i postacie Slayerów.
+#venerable Oddziały w 6" przerzucają nieudane testy Panic, dopóki ten nie ucieka.
+#royal-guard Jeden oddział Hammerers na każdego Kinga lub Thane'a. Z nim w oddziale każdy Hammerer może rzucać i przyjmować wyzwania.
+#stoic-defenders W turze, w której wróg zaszarżował oddział, model ma +1 I i +1 A.
+#runes-of-protection 6+ Ward save przeciw niemagicznym atakom.
+#runes-of-warding 5+ Ward save przeciw ranom od Flaming Attacks.
+#first-to-the-fray Maksymalny zasięg szarży +3", a do rzutu na szarżę możesz dodać D3.
+#chainmaker Sztandar zdobyty przez Frydaal lub jej oddział daje 100 VP.
+#commander-and-captain Chaos Marauders i pozostałe oddziały plemienne w Command range Frydaal mają +1 Ld (najwyżej 10).
+#peerless-raider Jeden oddział Chaos Marauders lub Marauder Horsemen dostaje Ambushers za darmo. Gdy Frydaal jest generałem, rzuty na wejście jej i tych oddziałów możesz zmienić o +1 lub -1.
+#caged-fury Na początku swojej tury zdaj test Leadership. Po porażce rzuć w tabeli Hellcannon Misfire.
+#arcane-backlash Lady Élisse ma +1 do rozpraszania czarów. Dublet w tym rzucie (poza podwójną 1) rozprasza czar i zadaje rzucającemu 1 ranę.
+#beguiling-aura Wróg, który chce w walce trafić ten model, zdaje test Leadership. Po porażce trafia tylko naturalną 6.
+#living-saints Każdy Grail Knight w oddziale może rzucać i przyjmować wyzwania.
+#maddening-aura W Command sub-phase każdy wrogi oddział w 8" zdaje test Leadership. Po porażce dostaje D3 trafień S 3 bez pancerza i Regeneration (Ward działa).
+#spurting-bile-blood Za każdą ranę straconą przez model w walce atakujący oddział dostaje trafienie S 4, AP -1.
+#crown-of-antlers Trafienia Impact Hits mają AP -1 i Armour Bane (1).
+#endless-malice Gdy model wygra walkę i zdany test Restraint pozwoli mu zostać, wrogie oddziały w 6" zdają test Panic.
+#boldest-of-the-bold Araloth ignoruje wszystkie ujemne modyfikatory Leadership.
+#favour-of-the-goddess 5+ Ward save przeciw wszystkim ranom.
+#skaryn-the-eye-thief W Command sub-phase rzuć D6. Na 3+ wybrany wróg w 18" dostaje trafienie S 4, AP -1. Niewybroniona rana obniża jego WS i I o D3 do końca bitwy.
+#banner-of-the-king Sztandar armii działa inaczej: oddziały w Command range przerzucają każdy nieudany test Leadership i tracą o D3 mniej ran z powodu Unstable.
+#banner-of-the-count Sztandar armii działa inaczej: oddziały w Command range przerzucają każdy nieudany test Leadership i tracą o D3 mniej ran z powodu Unstable.
+#wight-banner Sztandar armii działa inaczej: oddziały w Command range przerzucają każdy nieudany test Leadership i tracą o D3 mniej ran z powodu Unstable.
+#eternal-taskmaster W Command sub-phase zdaj test na własne Leadership. Po sukcesie do następnej tury postać i jej oddział mają +1 atak i Hatred (all enemies).
+#commander-of-legions Settra ma zasadę Arise! i może jej używać także w walce.
+#settra-does-not-kneel Settra zawsze przyjmuje wyzwanie, chyba że w tej samej walce jest Nekaph. Wtedy przyjmuje je Nekaph.
+#settra-the-great Settra musi być generałem i Hierophantem armii. Ma Command range 18".
+#herald-of-despair Wrogowie w kontakcie z Nekaphem lub jego oddziałem w testach Fear i Terror rzucają dodatkową D6 i odrzucają najniższą kość.
+#settras-champion Nekaph zawsze rzuca i przyjmuje wyzwania, a jego wyzwania nie można odmówić. W wyzwaniu jego Killing Blow działa na 5 i 6.
+#dragon-armour 6+ Ward save przeciw wszystkim ranom. Czarodziej może nosić pancerz bez kary.
+#chracian-warriors Do oddziału dołącza tylko generał albo postać z honorem Chracian Hunter.
+#kings-guard Gdy w White Lions jest generał, każdy ich model może rzucać i przyjmować wyzwania.
+#warriors-of-nagarythe Do oddziału dołącza tylko postać z honorem Shadow Stalker.
+#abyssal-cloak Wrogowie strzelający do tego modelu z dalekiego zasięgu mają -2 na trafienie zamiast -1.
+#enfeebling-cold Wrogowie w kontakcie z modelem mają -1 S (minimum 1).
+#wailing-dirge W swojej fazie strzelania, jeśli nie maszerował, model atakuje widoczny wrogi oddział w 8", także walczący. Cel testuje Leadership z karą -2 i dostaje tyle ran, o ile nie zdał, bez pancerza i Regeneration (Ward działa). Można wskazać postać.
+#martial-pride Każdy Blood Knight może rzucać i przyjmować wyzwania, ale oddział nie może wyzwania odmówić.
+#attention-seeker Każda Beast of Nurgle w oddziale może rzucać i przyjmować wyzwania.
+#slime-trail Wróg nie dostaje punktów do wyniku walki za atak z boku lub z tyłu.
+#slashing-attack Przelatując w Remaining Moves nad wrogiem, który nie walczy, oddział zadaje mu D3 trafień S 4 bez AP za każdy model, który nad nim przeleciał.
+#thunderous-charge Trafienia Impact Hits mają AP -2.
+#skirmish-screen Oddział widzi i przechodzi przez własne Skink Skirmishers w formacji Skirmish. W 1" liczy się do ich spójności.
+#clouds-of-soot-and-smoke Pieszy model w 3" od własnej machiny wojennej jest w pełnej osłonie.
+#master-of-ballistics Raz na turę machina wojenna Empire w Command range używa BS tej postaci albo przerzuca jedną Artillery dice. Postać nie może uciekać ani walczyć.
+#mercenary-commander Gdy Hans jest generałem, najemnicy korzystają z jego Leadership, może do nich dołączyć i nie obowiązują ich zasady Misbehaving Mercenaries.
+#strategic-mastery Rzut o pierwszą turę możesz zmienić o +1 lub -1.
+#blessings-of-ulric 6+ Ward save przeciw ranom od Flaming Attacks.
+#steam-power Steam Tank nie maszeruje. Zamiast tego możesz rzucić 2D6, odrzucić niższą kość i dodać wynik do Movement.
+#temperamental Naturalna 1 na jednej kości rzutu na Steam Power lub szarżę: wybierz utratę 1 W albo natychmiastowe zatrzymanie do końca tury. Dwie 1 oznaczają jedno i drugie.
+#crushing-weight Stomp Attacks mają AP -1. Niskie przeszkody liniowe są dla wozu terenem niebezpiecznym, a nie nieprzekraczalnym.
+#stable-firing-platform Załoga War Wagon może strzelać, nawet jeśli wóz w tej turze maszerował.
+#nuln-state-troops Regiment to State Troops (albo Veteran State Troops) z halberds i 1–2 detachmenty: State Missile Troops z handguns lub Swordsmen z hand weapon i shield. Detachment może za darmo mieć sierżanta.
+#da-troll-calla Troll Mobs w Command range mogą używać Leadership Ogdruza, dopóki nie ucieka.
+#protect-da-boss W 3" od własnego Troll Mob nie można do niego strzelać ani rzucać na niego czarów, chyba że jest najbliższym celem.
+#syphoned-strength W 3" od własnego, nieuciekającego Troll Mob z Unit Strength 6 lub więcej Ogdruz ma +1 do rzucania czarów.
+#indiscriminate-hunger W Command sub-phase walcząca Troll Hag wskazuje wrogi oddział, który zdaje test Initiative. Po porażce traci on 1 W, a ona 1 W odzyskuje.
+#motherly-love Zamiast ataków rzuć D6. 1–2: szablon 5" na środku wrogiego oddziału, trafienia z S modelu, AP -2. 3–4: jeden model w szeregu walczącym dostaje D3+1 ran bez pancerza i Regeneration. 5–6: D6+1 trafień z S modelu bez pancerza i -1 Ld do końca tury.
+#slimy-shanks Wrogowie atakujący model w walce mają -1 na trafienie.
+#ancestral-shield 5+ Ward save przeciw wszystkim ranom.
+#artillery-master Raz na turę w fazie strzelania Quarrellers, Thunderers albo krasnoludzka machina w Command range przerzuca naturalne 1 na trafienie lub jedną Artillery dice.
+#entrenchment Przy rozstawieniu każda taka postać okopuje jedną machinę wojenną. Liczy się ona jak w częściowej osłonie i broniąca niskiej przeszkody, dopóki się nie ruszy.
+#prepared-positions Przy rozstawieniu okopujesz jedną machinę wojenną i jeden oddział Quarrellers lub Thunderers. Są w częściowej osłonie i bronią niskiej przeszkody, dopóki się nie ruszą.
+#range-finding-optics Raz na turę Quarrellers, Thunderers albo machina w Command range przerzuca naturalne 1 na trafienie lub jedną Artillery dice. Burlok i jego oddział nie mają kary za daleki zasięg.
+#dive-bomb Raz na bitwę, przelatując w Remaining Moves nad wrogiem, który nie walczy, oddział zadaje D6 trafień S 3, AP -1 za każdy model. Każda 1 przy rzucie na liczbę trafień zabiera zamiast tego 1 W temu oddziałowi.
+#bombing-run Po przelocie w Remaining Moves nad wrogiem, który nie walczy, rzuć D6. 1: model traci 1 W. 2: wróg traci 1 W. 3–4: szablon 5", rozrzut D6", trafienia S 4, AP -1. 5–6: dwa szablony 3", rozrzut D6", trafienia S 4, AP -1.
+#doomseeker Zabity Doomseeker nie daje VP. Jeśli przeżyje bitwę, przeciwnik dostaje VP równe jego kosztowi.
+#doomseeker-dwarfs Zabity Doomseeker nie daje VP. Jeśli przeżyje bitwę, przeciwnik dostaje VP równe jego kosztowi.
+#whirlwind-of-death Impact Hits używają profilu wirujących ostrzy, a na zranienie zawsze wystarcza 4+, bez względu na T celu.
+#hit-and-run Po wygranej walce oddział może zrobić Fall Back in Good Order zamiast follow up lub pościgu.
+#explosive-demise Gdy Warpfire Dragon straci ostatnią ranę, każdy oddział w 6", swój i wrogi, dostaje D6 trafień S 5, AP -2.
+#fire-and-chaos 5+ Ward save przeciw ranom od Magical Attacks i Flaming Attacks.
+#warpfire-aura Inne modele w 3", własne i wrogie, nie mają Ward save.
+#relentless-warriors 6+ Ward save przeciw niemagicznym atakom.
+#future-sight 4+ Ward save przeciw wszystkim ranom.
+#leering-spirit Przy rozstawieniu Kralmawa kładziesz znacznik ponad 8" od wrogów. W jego fazie strzelania znacznik rzuca czar Devolve jako Bound spell z Power Level 3. Nie można go atakować, znika razem z Kralmawem.
+#hawk-eyed-archer Model może strzelać do każdej widocznej postaci oraz wybrać konkretny model w oddziale, np. championa.
+#covenant-of-power Liche Priests w 12" od Casket of Souls mają +1 do rzucania czarów. Każdy, kto rzuca w tym zasięgu Bound spell, też ma +1 (poza samym Casket).
+#unbound-spirits Gdy załoga Casket of Souls zginie, rzuć D6 za każdy oddział w 12", swój i wrogi. Na 4+ dostaje on D6 trafień S 3 bez pancerza i Regeneration.
+#steadfast-discipline Oddział może używać Volley Fire także po ruchu i przy Stand & Shoot.
+#honour-thy-king W Battle March, gdy generałem jest Royal Herald: w Command sub-phase zdaj test na własne Leadership. Po sukcesie do następnej tury on i jego oddział mają do wyboru +1 Movement, przerzut naturalnych 1 na trafienie w walce albo +D3 Initiative.
+#mighty-constitution Korhil ma +1 S w turze szarży na co najmniej 3". Poisoned Attacks na niego nie działają.
+#commanding-voice Command range Ishayi wynosi 12", a gdy jest generałem 15".
+#precision-strikes Oddział Lothern Sea Guard z Ishayą ma AP broni lepsze o 1.
+#from-the-ashes Gdy Flamespyre Phoenix straci ostatnią ranę, rzuć D6. 1–2: ginie. 3–5: wrogowie w kontakcie dostają D6 trafień S 3, AP -1, Flaming, a model ginie. 6: odradza się i odzyskuje D3 W.
+#wake-of-fire Po przelocie w Remaining Moves nad wrogiem, który nie walczy, zadaje mu D6 trafień S 4, AP -1, Flaming.
+#blizzard-aura Wrogowie w kontakcie z modelem mają Strike Last.
+#hekartis-blessing Raz na bitwę model przerzuca nieudany rzut na rzucenie czaru.
+#goad-beast W Command sub-phase postać popędza jednego własnego potwora w Command range (może to być jej wierzchowiec). Do końca tury ma on +D3 A (najwyżej 10).
+#abyssal-howl Wrogie oddziały w 6" mają -1 Ld (minimum 2). Nie sumuje się.
+#hidden-skaven Master Assassin zaczyna bitwę ukryty w oddziale piechoty Skavenów z Unit Strength 10 lub więcej. Ujawniasz go na początku dowolnej tury albo fazy walki. Ginie, jeśli jego oddział zostanie wcześniej zniszczony. Nie może być generałem.
+#cloud-of-flies Wrogowie atakujący tę postać w walce mają -1 na trafienie.
+#fight-in-extra-rank Model może wykonywać supporting attacks, czyli walczyć z drugiego szeregu.
+#too-horrible-to-die Gdy model pierwszy raz straci ostatnią ranę, rzuć D6. 1–3: ginie. 4–5: ginie, ale w 3" stawiasz jeden Rat Swarm. 6: wstaje i odzyskuje D3 W.
+#invocation-of-nehek W Command sub-phase, poza walką, zdaj test na własne Leadership. Po sukcesie jeden oddział Necromantic Undead w 12" odzyskuje rany: piechota poziom czarodzieja + D3, swarms, light cavalry i war beasts poziom + 1, monstrous infantry, pozostała kawaleria i light chariots tyle co poziom, reszta 1.
+#slavering-charge +1 S w turze szarży.
+#bound-spirits Ten rój, inaczej niż inne, korzysta z Leadership generała i przerzutów sztandaru armii.
+#infested Gdy model straci ostatnią ranę, każdy stykający się oddział, swój i wrogi, dostaje D6 trafień S 2, AP -1.
+#spectral-coach W Command sub-phase karoca może do następnej tury stać się bezcielesna: traci Impact Hits, a zyskuje Ethereal i Fly (10).
+#bestial-fury Wróg nie dostaje punktów do wyniku walki za atak na ten model z boku lub z tyłu.
+#impervious-defence Wróg nie dostaje punktów do wyniku walki za atak na ten model z boku lub z tyłu.
+#spectral-reapers Po przelocie w Remaining Moves nad wrogiem, który nie walczy, zadaje mu za każdy model trafienie S 4 bez pancerza, Flaming i Magical (Ward i Regeneration działają).
+#chaos-armour-daemons-of-chaos 4+ Ward save przeciw wszystkim ranom. Czarodziej może nosić pancerz bez kary.
+#scintillating-sorcery Pink Horrors znają jeden wybrany czar swojego bóstwa i rzucają go jako Bound spell z Power Level równym Rank Bonus oddziału.
+#brazen-wheels Stomp Attacks mają AP -3. Nie działają na behemoty.
+#bull-charge Trafienia Impact Hits mają AP -1. Nie dotyczy wierzchowca.
+#largely-insignificant Oddział nigdy nie wywołuje u swoich testów Panic. Dołączają do niego tylko postacie z tą samą zasadą.
+#numbing-chill Wrogowie w kontakcie z modelem mają -1 WS i -1 I (minimum 1).
+#stone-skeleton Atak z Multiple Wounds zabiera modelowi o 1 W mniej (minimum 1).
+#arcane-shield 5+ Ward save przeciw wszystkim ranom.
+#arcane-vassal Raz na turę Slann w 12" może rzucić czar przez ten model: zasięg, widoczność i efekty mierzysz od niego. Nie działa z czarami o zasięgu Self ani gdy model walczy lub ucieka.
+#beast-handlers Za każde trafienie z ostrzału rzuć D6: na 1–4 obrywa bestia, na 5+ Skink Handler. W walce wróg wybiera cel spośród modeli, z którymi się styka.
+#infernal-engineer Raz na turę machina wojenna w Command range przerzuca jedną Scatter dice albo Artillery dice. Postać nie może walczyć ani uciekać.
+#lumbering-destruction Iron Daemon nie maszeruje. Zamiast tego możesz dodać do Movement wynik D6, ale naturalna 1 zatrzymuje go do końca tury.
+#disdain-of-the-dragons Wróg w Command range Miao Ying, który chce rzucić wyzwanie, zdaje najpierw test Leadership (w jej walce z karą 1, a wobec formy smoka 2). Jej wyzwań nie można odmówić.
+#supreme-matriarch-of-nan-gau Miao Ying musi być generałem. Jeden oddział Jade Warriors lub Jade Lancers można ulepszyć na Celestial Dragon Guard za +2 pkt za model: +1 WS, +1 Ld i Celestial Armour (6+).
+#transformation-of-the-dragon Przy rozstawieniu wybierasz, czy smok zaczyna w formie człowieka, czy smoka. Każda forma ma swój profil.
+#wrath-of-the-storm W armii Miao Ying wszystkie Jade Warriors i Jade Lancers mają Hatred (Warriors of Chaos i Daemonic).
+#squigs-go-wild Gdy Squig Herd z co najmniej 5 squigami ucieknie z walki, każdy oddział w 2D6", swój i wrogi, dostaje D3 trafień S 5, AP -1 (+1 za każde kolejne 5 squigów). Potem oddział znika.
+#ker-splat Trudny teren jest dla Mangler Squigs niebezpieczny.
+#spiked-ball-and-chains Trafienia Impact Hits mają AP -3.
+#dig-in W Command sub-phase, poza walką, zdaj test na własne Leadership. Po sukcesie postać i jej oddział są okopani: częściowa osłona i obrona niskiej przeszkody, dopóki się nie ruszą.
+#hostile-terrain Wrogi model, który skończy ruch w Command range tej postaci, zdaje test Dangerous Terrain.
+#blessings-of-grimnir Shrine Keeper rozprasza czary jak czarodziej: zasięg 21", +1 do rzutu.
+#rampant-mutation Na początku walki rzuć D6, efekt trwa do końca fazy. 1–2: Poisoned Attacks. 3–4: ataki mają AP -2. 5–6: Killing Blow.
+#warped-form Na początku walki wybierz do następnej tury: AP lepsze o 1 i Armour Bane (2), albo +1 atak, albo +1 T i pancerz lepszy o 2.
+#sacrifice Przed rzuceniem czaru Cult Magister może zabić model ze swojego oddziału i dodać jego W do wyniku rzutu.
+#thralls-of-chaos Cult Magister nie może być generałem i dołącza tylko do oddziałów z Dark Pawns.
+#dark-pawns Własne oddziały nie zdają testów Panic z powodu tego oddziału.
+#unseen-threat Rzut na wejście z rezerw możesz zmienić o +1 lub -1, a oddział wchodzi ponad 4" od wrogów zamiast 8".
+#mixed-unit Trafienia z ostrzału dzielisz po równo między Gors i Ungors. W walce wróg wybiera, kogo atakuje.
+#courage-beyond-compare Guardians of Talsyn z tą postacią mają Immune to Psychology.
+#immortal-overseer W Command sub-phase zdaj test na własne Leadership. Po sukcesie jeden oddział w Command range ma do następnej tury +D3 I (najwyżej 10).
+#stone-shaper W Command sub-phase, poza walką, jeden Necrolith Colossus, Necrosphinx albo oddział Ushabti w Command range ma do końca tury Regeneration lepsze o 1.
+#sons-of-caledor Do oddziału dołącza tylko generał albo postać z honorem Blood of Caledor.
+#deflect-shots 6+ Ward save przeciw niemagicznemu ostrzałowi.
+#warriors-of-the-white-tower Do oddziału dołącza tylko High Elf Mage albo postać z honorem Warden of Saphery lub Loremaster.
+#witness-to-destiny 6+ Ward save przeciw niemagicznym atakom.
+#quick-shot Bez kary -1 za strzelanie po ruchu. Stand & Shoot można zrobić bez względu na odległość wroga.
+#champions-of-chrace Każdy Lion Guard może przyjmować wyzwania. Raz na turę postać w oddziale przerzuca rzut „Look Out, Sir!”.
+#accomplished-archers Pieszy Garrison Commander i jego oddział Lothern Sea Guard mają Evasive oraz Fire & Flee.
+#hidden-dark-elves Assassin zaczyna bitwę ukryty w oddziale piechoty Dark Elves z Unit Strength 10 lub więcej (nie w Harpies). Ujawniasz go na początku dowolnej tury albo fazy walki. Ginie, jeśli jego oddział zostanie wcześniej zniszczony. Nie może być generałem.
+#dance-of-death Po udanej szarży maksymalny Rank Bonus celu jest do końca fazy walki mniejszy o 1.
+#dragged-along Model zaczynający ruch w 1" od własnej piechoty (co najmniej 10 modeli, nieuciekającej) może użyć jej Movement.
+#cursed-coven Doomfire Warlocks znają jeden wybrany czar z Dark Magic lub Daemonology i rzucają go jako Bound spell. Power Level 0, z Masterem 1, a z Masterem i Unit Strength 10 lub więcej 2.
+#dark-runes 5+ Ward save przeciw niemagicznym atakom.
+#eshin-infiltration Gutter Runners z Ambushers mogą wejść w 12" od ujawnionego Master Assassina, ponad 6" od wrogów. W tej turze nie szarżują.

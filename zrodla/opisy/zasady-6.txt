@@ -1,0 +1,32 @@
+#whirling-doom Liczba strzałów to Artillery dice plus D3 za każdy szereg celu (a strzelając w bok: za każdą kolumnę). Misfire: brak strzału i tabela Misfire.
+#sea-born-raiders Chaos Marauders i Marauder Horsemen mogą mieć Ambushers za +1 pkt za model, a Aspiring Champions na piechotę lub konno za 10 pkt.
+#lance-formations-and-skirmishers Skirmishers w walce z klinem nie formują szeregów, tylko dostawiają się do niego pojedynczo. Nie mogą rozbić klina.
+#warpstone-sentinel Magical Attacks. Wrogowie w kontakcie mają -1 T (minimum 1).
+#warriors-duel Zamiast rzutu o pierwszą turę możesz zaproponować pojedynek championów z W 1. Zwycięzca zaczyna bitwę. Odmowa oznacza, że armia Wolves of the Sea wygrywa rzut.
+#wallop Jeden atak w oddział z S+3, AP -4 i Multiple Wounds (2D3).
+#wailing-spirits Oddział, który dostał od tej broni niewybronioną ranę, zdaje test Panic jak po ciężkich stratach.
+#nehekharan-phalanx Oddział z tarczami w Close Order może po przegranej nie robić Give Ground, chyba że zwycięzca ma ponad dwa razy większe Unit Strength.
+#characters-joining-a-lance Postać staje na zewnątrz klina w dowolnym szeregu i wypycha zwykłe modele do tyłu. Może zająć miejsce modelu z dowodzenia.
+#thunderous-impact Oddziały w 2D6" od punktu uderzenia, także własne, mają do następnej tury -1 M i nie używają Swiftstride.
+#mounted-host Wszystkie postacie muszą być na wierzchowcach albo mieć Fly.
+#steeds-of-darkness Kawaleria i rydwany w szarży, ucieczce i pościgu przerzucają kości z naturalną 1, zanim odrzucisz zbędne.
+#enough-for-everyone Jeśli Ogre Loader ma gunpowder bombs, ma je też obsługa jego machiny.
+#resurrecting-the-fallen Leczenie idzie po kolei: postacie, modele wieloranowe, champion, chorąży i muzyk, potem zwykłe modele. Oddziału zniszczonego do końca nie da się wskrzesić i nie rośnie on ponad stan początkowy.
+#the-shadow-grows Za każdą postać z Mark konkretnego boga musisz mieć oddział z tym samym Mark i odwrotnie.
+#mercenary-crew Ogre Loader dołącza na stałe do machiny Cathay: +1 M i Stubborn. Raz na bitwę rocket battery lub grand cannon strzela dwa razy albo przerzuca jedną Artillery dice.
+#the-elemental-winds Na początku swojej tury rzuć D6. 1–2: nic. 3–4 Yang: Lore of Yang ma +3" do rozpraszania i Enchantment, a oddziały z Will of the Dragons +1 M lub +1 I. 5–6 Yin: Lore of Yin ma +3" do Hex i Magic Missile, a oddziały +1 WS lub +1 Ld.
+#cursed-by-the-gods Gigantic Spawn może należeć do jednego z bogów i dostaje wtedy jego zasady.
+#gigantic-spawn-of-khorne Impact Hits (D3) i Killing Blow.
+#gigantic-spawn-of-nurgle Poisoned Attacks i Regeneration (5+).
+#gigantic-spawn-of-slaanesh Counter Charge i Strike First.
+#gigantic-spawn-of-tzeentch Flaming Attacks, Magical Attacks i Magic Resistance (-2).
+#mercenaries Najemnicy z innej listy. Nie korzystają z Leadership generała ani z przerzutów sztandaru armii i nie dołączają do nich postacie z innej listy.
+#monster-slayer Naturalna 6 na zranienie w walce z potworem: bez pancerza i Regeneration, a niewybroniona rana zabiera mu wszystkie Wounds.
+#move-and-shoot Z tej broni można strzelać także po marszu.
+#move-or-shoot Z tej broni nie można strzelać, jeśli model w tej turze się ruszył (także po rally i reform).
+#multiple-shots Możesz oddać jeden strzał albo X strzałów z karą -1 na trafienie. Cały oddział strzela tak samo.
+#multiple-wounds Każda niewybroniona rana zabiera X Wounds zamiast 1. Nadmiar nie przechodzi na inne modele.
+#ponderous Kara za strzelanie po ruchu wynosi -2 zamiast -1.
+#requires-two-hands Z tą bronią model nie używa tarczy w walce (przeciw ostrzałowi i magii nadal może).
+#strike-last Model bije w walce z Initiative 1. Strike Last i Strike First znoszą się nawzajem.
+#volley-fire Oprócz pierwszego szeregu strzela połowa modeli z każdego dalszego (w górę). Nie działa po ruchu ani przy Stand & Shoot.

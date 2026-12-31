@@ -1,0 +1,81 @@
+#characters/the-general-characters Dowódca armii i obowiązkowy wybór na liście. Dopóki nie ucieka, przyjazne oddziały w jego Command range mogą używać jego Ld zamiast swojej (Inspiring Presence). Za jego zabicie przeciwnik dostaje na koniec bitwy dodatkowe 100 VP.
+#characters/the-battle-standard Postać ze sztandarem armii. Dopóki nie ucieka, przyjazne oddziały w jego Command range mogą przerzucić nieudany test Panic lub Rally oraz rzut 2D6 na Break test. Drugi wynik obowiązuje. W walce daje +1 do wyniku starcia.
+#command-groups/champions Dowódca oddziału, zwykle z nieco lepszym profilem. Strzela do tego samego celu co oddział, ale ze swoją BS. Może wydać i przyjąć wyzwanie. W walce ginie tylko od ataków skierowanych prosto w niego albo jako ostatni model. Nadmiarowe rany nie przechodzą na oddział.
+#command-groups/musicians +1 do Ld (najwyżej 10) przy teście Rally oraz przy teście marszu w 8" od wroga. Gdy starcie kończy się remisem, strona z muzykiem w pierwszym szeregu dostaje +1 do wyniku, chyba że obie strony mają muzyka. Zabitego muzyka zastępuje inny model.
+#command-groups/standard-bearers +1 do wyniku starcia. Zabitego chorążego zastępuje inny model. Sztandar przepada, gdy oddział zostanie zniszczony w walce albo dogoniony w ucieczce. Przeciwnik dostaje wtedy dodatkowe 50 VP.
+#magic/wizards Model, który rzuca czary i może rozpraszać czary wroga. Przed rozstawieniem losuje tyle czarów, ile ma poziomów, z jednej szkoły magii (D6 na każdy, powtórzenia przerzuca). Jeden wylosowany czar może wymienić na signature spell swojej szkoły.
+#magic/levels-of-wizardry Poziom od 1 do 4. Określa liczbę losowanych czarów, a połowę poziomu (w górę) dodaje się do rzutów na rzucanie i rozpraszanie. Zasięg rozpraszania to 18" na poziomach 1 i 2 oraz 24" na poziomach 3 i 4.
+#the-shooting-phase/armour-piercing Liczba odejmowana od rzutu na pancerz celu. Przykład: przeciw AP -1 pancerz 5+ zadziała dopiero na 6. AP nie wpływa na Ward save ani Regeneration.
+#troop-types-in-detail/heavy-infantry Ciężka piechota. Co najmniej 4 modele w szeregu, Rank Bonus do +2, Unit Strength 1 za model. Ma zasady Steady in the Ranks, Press of Battle, Massed Infantry i Parry.
+#matched-play/open-war Skład armii tylko według zasad z podręcznika i listy armii, bez dodatkowych ograniczeń turniejowych.
+#matched-play/grand-melee Dodatkowe ograniczenia składu: najwyżej 25% punktów na jedną postać lub oddział, 0-1 czarodziej poziomu 3 na każde 1000 pkt i 0-1 poziomu 4 na każde 2000 pkt. Żaden oddział nie może mieć ponad połowy modeli armii.
+#matched-play/combined-arms Ogranicza powtarzanie tego samego wyboru: każda postać 0-3, Core 0-4, Special 0-3, Rare i Mercenary 0-2. Za każde pełne 1000 pkt powyżej 2000 limit rośnie o 1.
+#warhammer-armies/army-composition-lists Skład armii mówi, jakie oddziały wolno wziąć i jaki procent punktów na nie przeznaczyć. Grand Army to skład podstawowy, a pozostałe (Armies of Infamy) zmieniają dostępne oddziały i dodają własne zasady.
+#warhammer-armies/battle-march Tryb małych bitew z własnymi limitami składu armii.
+#battle-march/the-arch-hierophant Battle March: armia Tomb Kings nie potrzebuje Liche Priesta. W Command wybierz jeden oddział piechoty lub kawalerii z Nehekharan Undead i rzuć D6 (+1, jeśli jest z nim generał): 1 oddział traci 1 Wound, 2 nic, 3-5 odzyskuje 1, 6+ odzyskuje D3. Po śmierci generała Regeneration oddziałów z Nehekharan Undead słabnie o 1, a na koniec tej fazy każdy z nich testuje Ld i traci tyle Wounds, o ile nie zdał.
+#special-rules/engine-of-the-gods-renegade Ancient Stegadon z tą machiną ma Arcane Configuration (przy dwóch lub więcej machinach czarodzieje w 6" mają +1 do rzucania) i Burning Alignment (Bound spell z Power Level 3, 8+, 15": 2D6 trafień S 4 bez AP, Flaming).
+#the-lores-of-magic/battle-magic Szkoła bitewna: ogniste trafienia, klątwy i osłona własnych oddziałów. Dobra na pierwsze gry.
+#the-lores-of-magic/daemonology Szkoła demonów: zadaje trafienia, daje piechocie Fly, obniża wrogowi I oraz Ld, wzmacnia własne oddziały.
+#the-lores-of-magic/dark-magic Szkoła niszczenia: zadaje trafienia, osłabia wroga, przenosi postacie i daje Frenzy oraz Hatred.
+#the-lores-of-magic/elementalism Szkoła żywiołów: spowalnia i spycha wroga, osłania własne oddziały.
+#the-lores-of-magic/high-magic Szkoła wysokiej magii: utrudnia wrogom rzucanie czarów, daje Ward save i dodatkowe ataki.
+#the-lores-of-magic/illusion Szkoła iluzji: utrudnia trafienie rzucającego, spowalnia i ogłupia wroga, daje postaciom Fly.
+#the-lores-of-magic/necromancy Szkoła śmierci: osłabia i zastrasza wroga, obniża mu Ld, zadaje trafienia bez pancerza.
+#the-lores-of-magic/waaagh-magic Szkoła goblinoidów: wydłuża szarże, poprawia ataki własnych oddziałów i zadaje mocne trafienia.
+#the-lores-of-magic/lore-of-troll-magic Szkoła dla czarodziejów związanych z trollami. Wybiera się ją zamiast innej szkoły przy układaniu listy.
+#the-lores-of-magic/lore-of-the-wilds Szkoła leśnych czarodziejów. Wybiera się ją zamiast innej szkoły przy układaniu listy.
+#the-lores-of-magic/lore-of-primal-magic Szkoła dzikich czarodziejów. Wybiera się ją zamiast innej szkoły przy układaniu listy.
+#the-lores-of-magic/lore-of-the-shadowlands Szkoła dla Sorcerers of Chaos. Wybiera się ją zamiast innej szkoły przy układaniu listy.
+#the-lores-of-magic/lore-of-chaos Czarodziej może odrzucić jeden wylosowany czar i wziąć zamiast niego signature spell swojej szkoły albo czar odpowiadający jego Mark of Chaos.
+#the-lores-of-magic/lore-of-daemons Czarodziej może odrzucić jeden wylosowany czar i wziąć zamiast niego signature spell swojej szkoły albo czar odpowiadający jego Daemonic Alignment.
+#the-lores-of-magic/lore-of-hashut Czarodziej może odrzucić jeden wylosowany czar i wziąć zamiast niego signature spell swojej szkoły albo jeden z czarów poniżej.
+#the-lores-of-magic/lore-of-naggaroth Czarodziej może odrzucić jeden wylosowany czar i wziąć zamiast niego signature spell swojej szkoły albo jeden z czarów poniżej.
+#the-lores-of-magic/lore-of-the-horned-rat Czarodziej może odrzucić jeden wylosowany czar i wziąć zamiast niego signature spell swojej szkoły albo jeden z czarów poniżej.
+#the-lores-of-magic/lore-of-yang Czarodziej może odrzucić jeden wylosowany czar i wziąć zamiast niego signature spell swojej szkoły albo jeden z czarów poniżej.
+#the-lores-of-magic/lore-of-nehekhara Czarodziej może odrzucić jeden wylosowany czar i wziąć zamiast niego signature spell swojej szkoły albo jeden z czarów poniżej.
+#the-lores-of-magic/lore-of-beasts Czarodziej może odrzucić jeden wylosowany czar i wziąć zamiast niego signature spell swojej szkoły albo jeden z czarów poniżej.
+#the-lores-of-magic/lore-of-saphery Czarodziej może odrzucić jeden wylosowany czar i wziąć zamiast niego signature spell swojej szkoły albo jeden z czarów poniżej.
+#the-lores-of-magic/lore-of-the-great-maw Czarodziej może odrzucić jeden wylosowany czar i wziąć zamiast niego signature spell swojej szkoły albo jeden z czarów poniżej.
+#the-lores-of-magic/lore-of-lustria Czarodziej może odrzucić jeden wylosowany czar i wziąć zamiast niego signature spell swojej szkoły albo jeden z czarów poniżej.
+#the-lores-of-magic/lore-of-the-lady Czarodziej może odrzucić jeden wylosowany czar i wziąć zamiast niego signature spell swojej szkoły albo jeden z czarów poniżej.
+#the-lores-of-magic/lore-of-gork Czarodziej może odrzucić jeden wylosowany czar i wziąć zamiast niego signature spell swojej szkoły albo jeden z czarów poniżej.
+#the-lores-of-magic/lore-of-undeath Czarodziej może odrzucić jeden wylosowany czar i wziąć zamiast niego signature spell swojej szkoły albo jeden z czarów poniżej.
+#the-lores-of-magic/lore-of-athel-loren Czarodziej może odrzucić jeden wylosowany czar i wziąć zamiast niego signature spell swojej szkoły albo jeden z czarów poniżej.
+#the-lores-of-magic/lore-of-yin Czarodziej może odrzucić jeden wylosowany czar i wziąć zamiast niego signature spell swojej szkoły albo jeden z czarów poniżej.
+#the-lores-of-magic/lore-of-mork Czarodziej może odrzucić jeden wylosowany czar i wziąć zamiast niego signature spell swojej szkoły albo jeden z czarów poniżej.
+#typ/RI Regular Infantry. Szereg od 5 modeli, Rank Bonus do +2, Unit Strength 1 za model.
+#typ/HI Heavy Infantry. Szereg od 4 modeli, Rank Bonus do +2, Unit Strength 1 za model.
+#typ/MI Monstrous Infantry. Szereg od 3 modeli, Rank Bonus do +2, Unit Strength 3 za model.
+#typ/Sw Swarms. Bez Rank Bonus, Unit Strength 3 za model.
+#typ/LCa Light Cavalry. Szereg od 5 modeli, Rank Bonus do +1, Unit Strength 2 za model.
+#typ/HCa Heavy Cavalry. Szereg od 4 modeli, Rank Bonus do +1, Unit Strength 2 za model.
+#typ/MCa Monstrous Cavalry. Szereg od 3 modeli, Rank Bonus do +1, Unit Strength 3 za model.
+#typ/WB War Beasts. Szereg od 5 modeli, Rank Bonus do +1, Unit Strength 1 za model.
+#typ/LCh Light Chariots. Szereg od 3 modeli, Rank Bonus do +1, Unit Strength 3 za model.
+#typ/HCh Heavy Chariots. Bez Rank Bonus, Unit Strength 5 za model.
+#typ/MCr Monstrous Creatures. Bez Rank Bonus, Unit Strength równa początkowej liczbie Wounds.
+#typ/Be Behemoths. Bez Rank Bonus, Unit Strength równa początkowej liczbie Wounds.
+#typ/WM War Machines. Bez Rank Bonus, Unit Strength równa początkowej liczbie Wounds. Złamana w walce machina zostaje zniszczona.
+#typ/NChar Named Character. Postać o stałym profilu i wyposażeniu. Typ zależy od wierzchowca.
+#troop-types-in-detail/press-of-battle W combat order walczą dwa pierwsze szeregi zamiast jednego. Nie działa w turze, w której oddział szarżował.
+#troop-types-in-detail/massed-infantry Strona z większą łączną Unit Strength i co najmniej jednym takim oddziałem dostaje +1 do wyniku starcia.
+#troop-types-in-detail/parry Model walczący hand weapon z tarczą ma w walce pancerz lepszy o 1, najwyżej 3+.
+#troop-types-in-detail/steady-in-the-ranks W Close Order lub Open Order oddział jest Disrupted od ataku z boku lub tyłu dopiero wtedy, gdy wróg ma Unit Strength 10 lub więcej.
+#troop-types-in-detail/clumsy Do oddziału może dołączyć tylko postać, która też ma Clumsy.
+#troop-types-in-detail/insignificant Przez rój można rysować linię widzenia. Rój nie osłania też postaci przed wyborem na cel.
+#troop-types-in-detail/no-one-cares Rój nigdy nie wywołuje Panic we własnych oddziałach.
+#troop-types-in-detail/undisciplined Oddział nie korzysta z Leadership generała ani z przerzutów od Battle Standard Bearera.
+#troop-types-in-detail/cavalry-support Przy supporting attack atakuje tylko jeździec, bez wierzchowca.
+#troop-types-in-detail/split-profile-cavalry Jeździec i wierzchowiec atakują osobno, każdy swoim profilem i bronią. Wróg trafia według WS jeźdźca. Pancerz i Wounds liczy się od jeźdźca, a Impact Hits i Stomp Attacks mają S wierzchowca.
+#troop-types-in-detail/split-profile-chariots Załoga i zwierzęta atakują osobno, każde swoim profilem. M bierze się od zwierząt, wróg trafia według WS załogi, a Impact Hits i Stomp Attacks mają S rydwanu. Rydwan ginie, gdy straci wszystkie swoje Wounds.
+#troop-types-in-detail/split-profile-war-machine W walce używa się T i W załogi, a poza walką T i W machiny. Każda utracona Wound załogi daje jej -1 A. Pancerz jest zawsze załogi. Model ginie, gdy załoga albo machina spadnie do 0 W.
+#troop-types-in-detail/iron-shod-wheels Trudny teren jest dla rydwanu niebezpieczny, a przeszkody liniowe są nieprzekraczalne. Przy 1 w teście Dangerous Terrain traci D3 Wounds.
+#troop-types-in-detail/churning-wheels Do oddziału może dołączyć tylko postać, która też ma tę zasadę.
+#troop-types-in-detail/firing-platform Do strzelania i rzucania czarów model widzi w promieniu 360°.
+#troop-types-in-detail/scythed-wheels Impact Hits tego rydwanu mają AP -2.
+#troop-types-in-detail/lumbering Pojedynczy model porusza się według zasad Close Order. Po ruchu może obrócić się w miejscu o najwyżej 90°, chyba że szarżował, maszerował lub uciekał. Nie dołącza do oddziałów i nie może do niego dołączyć postać.
+#troop-types-in-detail/thunderstomp Stomp Attacks tego modelu mają AP -2. Nie można ich użyć przeciw Monstrous Creatures ani Behemoths.
+#characters/characters-and-ridden-monsters Postać na potworze liczy się w całości jako typ swojego wierzchowca, czyli Monstrous Creature albo Behemoth.
+#troop-types-in-detail/weapon-of-war Machina nie maszeruje, nie szarżuje i nie ściga. Do rzutu na ucieczkę ma -1. Tuż przed strzałem może się dowolnie obrócić i nie liczy się to jako ruch.
+#troop-types-in-detail/were-not-paid-to-fight Gdy machina złamie się w walce, zostaje zniszczona. Może za to normalnie wykonać Fall Back in Good Order albo Give Ground.
+#spell/the-storm-dragons-fury Tylko Miao Ying. 2D3 trafień S 5, AP -3, Flaming, a cel musi zrobić Give Ground.
