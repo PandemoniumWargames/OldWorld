@@ -420,3 +420,9 @@ Paleta „Nocna twierdza” ⇒ The "Night Fortress" palette
 Pierwsza wersja: listy armii, punkty i sprawdzanie zasad składu ⇒ The first version: army lists, points and checking the composition rules
 Obrazy armii na liście i w jednostkach, na początek Dwarfen Mountain Holds ⇒ Army artwork on lists and unit pages, starting with Dwarfen Mountain Holds
 Poprawka: paleta „Piaskowiec” zmienia teraz kolory całej aplikacji ⇒ Fix: the "Sandstone" palette now changes the colours of the whole app
+Układ na tablet i komputer: karty w kolumnach, menu z boku i większe litery na dużym ekranie ⇒ A layout for tablets and computers: cards in columns, a side menu and larger text on big screens
+Na tablecie zainstalowana aplikacja działa także w poziomie ⇒ On a tablet, the installed app also works in landscape
+Lista przeciwnika otwarta z kodu QR nie znika, gdy aplikacja jest otwarta także w drugiej karcie ⇒ An opponent's list opened from a QR code no longer disappears when the app is also open in another tab
+Rozpoczęcie tego samego scenariusza nie kasuje po cichu punktów trwającej bitwy: można to cofnąć ⇒ Starting the same scenario no longer silently erases the points of the current battle: you can undo it
+Przycisk „Wstecz” przy liczeniu punktów jest widoczny w palecie Kronika ⇒ The “Back” button in point counting is visible in the Chronicle palette
+Usunięty detachment można przywrócić, a okna nie zamykają się od dotknięcia ich marginesu ⇒ A deleted detachment can be restored, and dialogs no longer close when you tap their margin

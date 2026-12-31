@@ -7,14 +7,18 @@ import {akcjeSciagi,ekranyBitwy,akcjeBitwy,sciaga} from './bitwa.js';
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const M=stworz(async n=>{const r=await fetch('dane/'+n);if(!r.ok)throw Error(n+' '+r.status);return r.json()});
 const PAL={twierdza:['Nocna twierdza','ciemne tło i żar pochodni'],piasek:['Piaskowiec','jasny piasek i karmazyn'],kronika:['Kronika','lazur, pergamin i cynober']};
-const P={get:k=>{try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v);return true}catch{return false}}};
+// gdy przeglądarka nie pozwala zapisywać, dane żyją w pamięci do zamknięcia strony
+const MEM=new Map,P={get:k=>{if(MEM.has(k))return MEM.get(k);try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v);MEM.delete(k);return true}catch{MEM.set(k,String(v));return false}}};
 const IK={wstecz:'<path d="M15 5l-7 7 7 7"/>',dalej:'<path d="M9 5l7 7-7 7"/>',wiecej:'<path d="M12 5h.01M12 12h.01M12 19h.01" stroke-width="4"/>',plus:'<path d="M12 4v16M4 12h16"/>',lista:'<path d="M6 3h9l4 4v14H6zM9 11h7M9 15h7"/>',tarcza:'<path d="M4 4h16v8c0 5-4 7-8 9-4-2-8-4-8-9z"/>',tryb:'<path d="M4 7h16M4 12h16M4 17h16"/>',bitwa:'<path d="M4 4l11 11M20 4L9 15M4 15l5 5M20 15l-5 5M6 18l-2 2M18 18l2 2"/>',sciaga:'<path d="M12 6c-2-2-5-2-9-2v14c4 0 7 0 9 2 2-2 5-2 9-2V4c-4 0-7 0-9 2zM12 6v14"/>',oko:'<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>'};
 const ik=n=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${IK[n]}</svg>`;
 const NASZA=/github\.io$|^localhost$/.test(location.hostname);let INST=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();INST=e;if(E().e=='wiecej')rys()});addEventListener('appinstalled',()=>{INST=null;if(E().e=='wiecej')rys()});
 const KUZNIA='https://pandemoniumwargames.github.io/Kuznia/',REPO='https://github.com/PandemoniumWargames/OldWorld';let ZMI=[{w:'',l:[]}];
 let OP={},L=[],ek=[{e:'listy'}],nowaL,szukaj='';
 const E=()=>ek.at(-1),lista=()=>L.find(l=>l.id==E().l),oddz=()=>lista()[E().k].find(u=>u.id==E().u);
-const zapisz=()=>P.set('pow.listy',JSON.stringify(L))||tost('Nie udało się zapisać. Pamięć przeglądarki jest pełna albo wyłączona.');
+let zapis;const zapisz=()=>P.set('pow.listy',zapis=JSON.stringify(L))||tost('Nie udało się zapisać. Pamięć przeglądarki jest pełna albo wyłączona.');
+// link z kodu QR otwiera się w osobnej karcie: przed dalszą pracą bierzemy to, co zapisała tamta, żeby jej nie nadpisać
+const zInnejKarty=()=>{const z=P.get('pow.listy');if(!C||!z||z==zapis)return;try{L=JSON.parse(z).filter(l=>M.armia(l.army));zapis=z;rys()}catch{}};
+addEventListener('storage',e=>{if(e.key=='pow.listy')zInnejKarty();else if(e.key=='pow.bitwa'&&C&&['bitwy','punkty','licz'].includes(E().e))rys()});document.addEventListener('visibilitychange',()=>{if(!document.hidden)zInnejKarty()});
 /* ---------- nawigacja: własny stos i przycisk wstecz telefonu ---------- */
 let hist=true;const push=()=>{try{history.pushState({n:ek.length},'')}catch{hist=false}};
 function idz(s){E().y=$('main')?.scrollTop;ek.push(s);push();szukaj='';rys(true)}
@@ -73,15 +77,15 @@ oddz(){const l=lista(),k=E().k,u=oddz(),r=M.rozmiar(l,u),uwg=M.uwagiJ(l,u),post=
  const magia=(m,t)=>{const p=M.pula(l,u,k,m);return`<button class="op" ${at('magia',m)}><span>${esc(t)}<small>${p.wybrane.length?esc(p.wybrane.map(x=>(x.amount>1?x.amount+'× ':'')+bez(x.name_en)).join(', ')):'nic nie wybrano'}</small></span><b>${p.uz}${p.max?' / '+p.max:''} pkt</b>${ik('dalej')}</button>`};
  const od=E().od;if(u.regimentalUnit&&!od)M.wyborOdd(l,u).then(w=>{const e=ek.find(x=>x.u==u.id&&x.e=='oddz');if(e){e.od=w;if(E()==e)rys()}});
  return gora(naz(u),{w:`<button class="ib" ${at('menuU',k,u.id)} aria-label="Opcje jednostki">${ik('wiecej')}</button>`})+`<main><div class="pad">
- ${uwg?`<div class="k uw">${esc(bez(uwg))}</div>`:''}${b.map(x=>`<div class="k ok zle">${esc(x.t)}</div>`).join('')}${tab(M.staty(l,u))}${typ(u)}
+ ${uwg?`<div class="k uw">${esc(bez(uwg))}</div>`:''}${b.map(x=>`<div class="k ok zle">${esc(x.t)}</div>`).join('')}${tab(M.staty(l,u))}${typ(u)}<div class="k2"><div>
  ${u.minimum?`<div class="k gr"><div class="op"><span><b style="color:var(--ink);font-weight:700;font-size:18px">Liczba modeli</b><small>${r.max?`${r.min}–${r.max}`:`od ${r.min}`}, ${S_ppm(l,u,k)} pkt za model</small></span>${krok(u.strength,r.min,r.max,'ile')}</div></div>`:''}
  ${sek(post?'Rola w armii':'Command group',grupa('command'))}${sek('Broń',grupa('equipment'))}${sek('Pancerz',grupa('armor'))}${sek('Opcje',grupa('options'))}${sek('Wierzchowiec',grupa('mounts'))}
  ${sek('Magia i przedmioty',M.grupyMagii(l,u).map(({z,m})=>magia(m,bez(z.name_en))+uwagi(z.notes).map(t=>`<div class="op"><small>${esc(bez(t))}</small></div>`).join('')).join(''))}
  ${cs&&(cs.sz.length>1||cs.Z.szkoly.length>1)?'':sek('Lore of magic',lo.map((x,i)=>wiersz({r:1,on:u.arcaneFamiliar||(lo.includes(u.activeLore)?u.activeLore:lo[0])==x,t:M.nazwaId(x),a:at('lore',x),bl:u.arcaneFamiliar,o:x=='primal-magic'?'Lore of Primal Magic':M.nazwaId(x),sk})).join(''))}
  ${C.stan(l,u)?`<h2>Czary na bitwę</h2>${CE.panel(l,k,u)}`:''}
  ${u.regimentalUnit?`<h2>Detachments</h2>${(u.detachments||[]).map((d,i)=>{const z=M.rozmiarOdd(u,d);return`<div class="k gr"><div class="op"><span><b style="color:var(--ink);font-weight:700;font-size:18px">${esc(naz(d))}</b><small>${z.min==z.max?z.min:z.min+'–'+z.max} mod., ${d.points} pkt za model</small></span>${krok(d.strength,z.min,z.max,'ileOdd',i)}</div>${['equipment','armor','options'].flatMap(kk=>(d[kk]||[]).filter(o=>o.name_en!='Detachment'&&M.dost(l,u,o)).map(o=>o.stackable?`<div class="op"><span>${esc(bez(o.name_en))}<small>${cena(o)}</small></span>${krok(o.stackableCount??o.minimum??0,o.minimum||0,o.maximum||d.strength,'stosOdd',i,kk,o.id)}</div>`:wiersz({r:kk=='equipment'||kk=='armor'&&!!o.activeDefault,on:!!o.active,t:bez(o.name_en),c:cena(o),n:o.notes,a:at('opcjaOdd',i,kk,o.id),o:o.name_en,sk}))).join('')}<button class="op zn" ${at('usunOdd',i)}>Usuń detachment</button></div>`}).join('')}
-  ${(od||[]).map(d=>`<button class="pus" style="margin-bottom:8px" ${at('dodajOdd',d.id)} ${u.detachments?.length>=u.maxDetachments?'disabled':''}>+ ${esc(bez(d.name_en))} (${d.points} pkt za model)</button>`).join('')}`:''}
- ${reg(l,u)}<label for="un">Notatka</label><textarea id="un" rows="2" data-un maxlength="400">${esc(u.customNote||'')}</textarea></div></main>
+  ${(od||[]).map(d=>`<button class="pus" style="margin-bottom:8px" ${at('dodajOdd',d.id)} ${u.detachments?.length>=u.maxDetachments?'disabled':''}>+ ${esc(bez(d.name_en))} (${d.points} pkt za model)</button>`).join('')}`:''}</div><div>
+ ${reg(l,u)}<label for="un">Notatka</label><textarea id="un" rows="2" data-un maxlength="400">${esc(u.customNote||'')}</textarea></div></div></div></main>
  <div class="kam sto"><strong>${M.pkt(l,u,k)} pkt</strong><span>armia ${M.suma(l)} / ${l.points}</span></div>`},
 magia(){const l=lista(),k=E().k,u=oddz(),m=E().m,p=M.pula(l,u,k,m),post=M.postac(u,k),q=szukaj.toLowerCase(),g=M.przedmioty(l,u,k,m).map(g=>({...g,p:g.p.filter(x=>bez(x.i.name_en).toLowerCase().includes(q))})).filter(g=>g.p.length);let typ;
  return gora('Przedmioty magiczne')+`<main><div class="kam sz"><input type="search" id="sz" placeholder="Szukaj przedmiotu" aria-label="Szukaj przedmiotu" value="${esc(szukaj)}" autocomplete="off"></div><div class="pad">${g.map(g=>{typ=null;return`<h2>${esc(g.n)}</h2><div class="k gr">${g.p.map(x=>{const i=x.i,t=i.type!=typ?`<div class="op" style="min-height:40px"><b style="color:var(--zl);font-weight:700">${esc(M.nazwaId(typ=i.type))}${p.naKat?`, maks. ${p.naKat}`:''}</b></div>`:'';const pk=!post&&(i.perUnitPoints||i.perModelPoints)||i.points;
@@ -113,7 +117,7 @@ async function doDodania(l,k,e){try{let w;
  e.w=w;if(E()==e)rys()}catch(x){blad(x)}}
 function rys(nowy){const m=$('main'),y=nowy?E().y||0:m?.scrollTop||0,f=document.activeElement,kf=f?.dataset?.a?f.dataset.a+f.dataset.x:null,fid=f?.id,sel=fid=='sz'?f.selectionStart:null;
  const e=E();if(e.l&&!lista()||e.u&&!oddz()){ek.pop();return rys(true)}
- $('#app').innerHTML=EK[e.e]();tlumacz($('#app'));$('main').scrollTop=y;
+ const h=EK[e.e]();$('#app').dataset.e=e.e;$('#app').innerHTML=h.includes('<nav')?h:h+dol(ek[0].e).replace('<nav','<nav class="szer"');tlumacz($('#app'));$('main').scrollTop=y;
  if(nowy)return;if(fid=='sz'){$('#sz')?.focus();$('#sz')?.setSelectionRange(sel,sel)}else if(kf)[...document.querySelectorAll('#app [data-a]')].find(b=>b.dataset.a+b.dataset.x==kf)?.focus({preventScroll:true})}
 let tt;function tost(t,cofnij){clearTimeout(tt);const o=$('#tost');o.innerHTML=`<span>${esc(t)}</span>${cofnij?'<button>Cofnij</button>':''}`;tlumacz(o);o.style.display='flex';if(cofnij)o.querySelector('button').onclick=()=>{cofnij();o.style.display='none'};tt=setTimeout(()=>o.style.display='none',cofnij?7000:3500)}
 const dlg=h=>{const d=$('#dlg');d.innerHTML=h;tlumacz(d);if(!d.open)d.showModal();d.scrollTop=0};
@@ -130,7 +134,7 @@ function opisz(w,s){const d=$('#dlg');if(d.open)dst.push(d.innerHTML);else dst=[
 /* ---------- akcje ---------- */
 const A={
  wroc,zamknij(){$('#dlg').close()},odswiez(){location.reload()},
- zakl(e){ek=[{e}];rys(true)},lista(l){idz({e:'lista',l})},bitwa(l){idz({e:'bitwa',l})},
+ zakl(e){const n=history.state?.n;ek=[{e}];if(hist&&n>1)history.go(1-n);szukaj='';rys(true)},lista(l){idz({e:'lista',l})},bitwa(l){idz({e:'bitwa',l})},
  nowa(){nowaL={name:'',points:2000,compositionRule:'open-war'};idz({e:'nowa'})},
  armia(a){Object.assign(nowaL,{army:a,armyComposition:a});idz({e:'nowa'})},
  sklad(s){nowaL.armyComposition=s;delete nowaL.dynasty;if(/-bm$/.test(s)){nowaL.compositionRule='battle-march';if(nowaL.points>750)nowaL.points=750}rys()},
@@ -156,7 +160,7 @@ const A={
  opcja(kk,id,i){zm(()=>M.przelacz(lista(),oddz(),E().k,kk,id,i))},
  ile(d){const u=oddz(),r=M.rozmiar(lista(),u);zm(()=>{u.strength=liczba(+u.strength,d,r.min,r.max);M.przytnij(lista(),u)})},
  stos(kk,id,d){const o=oddz()[kk].find(o=>o.id==id);zm(()=>o.stackableCount=liczba(+(o.stackableCount??o.minimum??0),d,o.minimum||0,o.maximum))},
- dodajOdd(id){zm(()=>M.dodajOdd(oddz(),E().od.find(d=>d.id==id)))},usunOdd(i){zm(()=>oddz().detachments.splice(i,1))},
+ dodajOdd(id){zm(()=>M.dodajOdd(oddz(),E().od.find(d=>d.id==id)))},usunOdd(i){const w=oddz().detachments,[x]=w.splice(i,1);zapisz();rys();tost('Usunięto: '+naz(x),()=>zm(()=>w.splice(i,0,x)))},
  ileOdd(i,d){const u=oddz(),x=u.detachments[i],r=M.rozmiarOdd(u,x);zm(()=>x.strength=liczba(+x.strength,d,r.min,r.max))},
  opcjaOdd(i,k,id){zm(()=>M.przelaczOdd(oddz().detachments[i],k,id))},
  stosOdd(i,k,id,d){const x=oddz().detachments[i],o=x[k].find(o=>o.id==id);zm(()=>o.stackableCount=liczba(+(o.stackableCount??o.minimum??0),d,o.minimum||0,o.maximum||x.strength))},
@@ -173,10 +177,12 @@ const A={
  import(){dlg(`<h2 id="dt">Wczytaj listy</h2><label for="ip">Plik z tej aplikacji albo z Old World Buildera</label><input type="file" id="ip" accept=".json,application/json"><label for="it">Albo wklej tekst</label><textarea id="it" rows="5"></textarea><p class="zn" id="ib" role="alert"></p><button class="go" ${at('wczytaj')}>Wczytaj</button>`)},
  async wczytaj(){try{const f=$('#ip').files[0],n=M.wczytaj(f?await f.text():$('#it').value);n.forEach(l=>{M.suma(l);M.bledy(l)});L.unshift(...n);zapisz();$('#dlg').close();A.zakl('listy');tost(`Wczytano listy: ${n.length}`)}catch(e){$('#ib').textContent=tl('Nie udało się wczytać. Sprawdź, czy to cały tekst lub plik listy The Old World.')}}
 };
-document.addEventListener('click',e=>{if(e.target==$('#dlg')){$('#dlg').close();return}const b=e.target.closest('[data-a]');if(b&&!b.disabled)A[b.dataset.a](...JSON.parse(b.dataset.x))});
+document.addEventListener('click',e=>{if(e.target==$('#dlg')){const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.target.close();return}const b=e.target.closest('[data-a]');if(b&&!b.disabled)A[b.dataset.a](...JSON.parse(b.dataset.x))});
 document.addEventListener('input',e=>{const t=e.target;if(t.id=='sz'){szukaj=t.value;rys()}else if(t.dataset.n){nowaL[t.dataset.n]=t.value}else if('un'in t.dataset){oddz().customNote=t.value;zapisz()}});
 // liczba wpisana ręcznie: ta sama akcja co przyciski, z różnicą jako krokiem
 document.addEventListener('change',e=>{const t=e.target;if('qrf'in t.dataset){const f=t.files[0];t.value='';if(f)A.qrPlik(f);return}if(t.dataset.czs){A.czSzk(...JSON.parse(t.dataset.czs),t.value);return}if(t.dataset.i=='listaL'){A.lLista(...JSON.parse(t.dataset.x),t.value);return}if(t.dataset.i=='listaT'){P.set('pow.turaL',t.value);rys();return}if(t.dataset.i){const d=Math.round(+t.value)-+t.defaultValue;if(Number.isFinite(d)&&t.value!=='')A[t.dataset.i](...JSON.parse(t.dataset.x),d);else rys()}else if(t.dataset.n=='points')rys()});
+// Enter albo „Gotowe” na klawiaturze telefonu
+document.addEventListener('keydown',e=>{const a={uz:'nazwij',nn:'utworz',lk:'lDopisz'}[e.target.id];if(e.key=='Enter'&&a){e.preventDefault();$(`[data-a=${a}]`).click()}});
 document.addEventListener('toggle',e=>{if('zw'in(e.target.dataset||{}))E().zw=!e.target.open},true);
 const paleta=p=>{document.documentElement.dataset.p=PAL[p]?p:'twierdza'};
 /* ---------- język: angielskie teksty wczytują się dopiero, gdy są potrzebne ---------- */
@@ -195,6 +201,6 @@ async function przyklad(){const l=M.nowa({army:'empire-of-man',name:'Straż Reik
 try{paleta(P.get('pow.paleta'));if(P.get('pow.jezyk')=='en')$('main p').textContent='Loading armies…';const[,op,sc,sg,szk,zmi]=await Promise.all([M.start(),tx('opisy.json'),tx('scenariusze.json'),tx('sciaga.json'),tx('szkoly.json'),tx('zmiany.json')]);ZMI=zmi;OP=op;zrodlo=[sc,sg,zmi].map(x=>[x,structuredClone(x)]);zrodlo.op=Object.fromEntries(Object.entries(op).filter(([,o])=>o.o).map(([k,o])=>[k,o.o]));if(P.get('pow.jezyk')=='en')await mow('en').catch(console.error);
  C=stworzCzary(M,()=>OP,szk);const B={M,C,KI:()=>KIEDY,naz,rys,zapisz,zm,OP:()=>OP,szuk:()=>szukaj,at,esc,gora,dol,ik,P,rys,idz,tost,wroc,E,SC:sc,SG:sg,listy:()=>L,moje:()=>L.filter(l=>!l.wrog),ek:e=>{ek=e;rys(true)},skopiuj,suma:l=>M.suma(l),herb,zakl:e=>A.zakl(e),dlg,krok};CE=B.CE=ekranCzarow(B);EK.czary=CE.ekran;Object.assign(A,CE.akcje);Object.assign(EK,ekranyBitwy(B),sciaga(B));Object.assign(A,akcjeBitwy(B),akcjeSciagi(B));KIEDY=sg.czary;const WY=wymiana(B);Object.assign(EK,WY.EK);Object.assign(A,WY.A);
  const z=P.get('pow.listy');
- if(z==null){L=[await przyklad()];zapisz()}else try{L=JSON.parse(z).filter(l=>M.armia(l.army))}catch{P.set('pow.listy.uszkodzone',z);L=[]}
- rys(true);await WY.zHasza();addEventListener('hashchange',WY.zHasza)}catch(e){blad(e)}
+ if(z==null){L=[await przyklad()];zapisz()}else try{L=JSON.parse(z).filter(l=>M.armia(l.army))}catch{P.set('pow.listy.uszkodzone',z);L=[];setTimeout(()=>tost('Nie udało się odczytać zapisanych list.'))}
+ zapis=P.get('pow.listy');rys(true);await WY.zHasza();addEventListener('hashchange',WY.zHasza)}catch(e){blad(e)}
 if('serviceWorker'in navigator&&NASZA)navigator.serviceWorker.register('sw.js').catch(()=>{});

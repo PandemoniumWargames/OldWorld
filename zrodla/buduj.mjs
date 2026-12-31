@@ -59,7 +59,7 @@ mkdirSync(join(A,'grafiki'),{recursive:true});const GR=readdirSync(join(A,'grafi
 for(const f of GR)if(!readdirSync(join(A,'dane')).includes(f.replace('.webp','.json')))console.warn('Grafika nieznanej armii:',f);
 wr(join(A,'grafiki/spis.js'),'// Plik tworzy zrodla/buduj.mjs\nexport default '+JSON.stringify(GR.map(f=>f.slice(0,-5)))+';\n');
 // 5. pliki do pracy bez internetu; skrót treści daje nową wersję pamięci
-const PLIKI=['index.html','styl.css','czcionki.css','app.js','model.js','herby.js','bitwa.js','czary.js','wymiana.js','jezyk.js','qr.js','teksty/szkoly.json','teksty/opisy.json','teksty/scenariusze.json','teksty/sciaga.json','teksty/zmiany.json','teksty/en.json','teksty/opisy-en.json','silnik.js','manifest.webmanifest','ikony/ikona.svg','ikony/ikona-192.png','ikony/ikona-512.png','ikony/apple-180.png','grafiki/spis.js',...GR.map(f=>'grafiki/'+f),...readdirSync(join(A,'dane')).map(f=>'dane/'+f)];
+const PLIKI=['index.html','styl.css','czcionki.css','app.js','model.js','herby.js','bitwa.js','czary.js','wymiana.js','jezyk.js','qr.js','teksty/szkoly.json','teksty/opisy.json','teksty/scenariusze.json','teksty/sciaga.json','teksty/zmiany.json','teksty/en.json','teksty/opisy-en.json','silnik.js','manifest.webmanifest','manifest-duzy.webmanifest','ikony/ikona.svg','ikony/ikona-192.png','ikony/ikona-512.png','ikony/apple-180.png','grafiki/spis.js',...GR.map(f=>'grafiki/'+f),...readdirSync(join(A,'dane')).map(f=>'dane/'+f)];
 const h=createHash('sha256');for(const f of PLIKI)h.update(rd(join(A,f)));
 wr(join(A,'sw.js'),`// Plik tworzy zrodla/buduj.mjs
 const W='pow-${h.digest('hex').slice(0,12)}',P=${JSON.stringify(PLIKI)};

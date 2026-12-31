@@ -1,1 +1,1 @@
-{"name":"pandemonium-old-world","version":"0.10.0","private":true,"type":"module","scripts":{"buduj":"node zrodla/buduj.mjs","test":"node --test testy/*.test.mjs"},"devDependencies":{"esbuild":"0.28.2","jsqr":"^1.4.0","qrcode-generator":"^2.0.4"}}
+{"name":"pandemonium-old-world","version":"0.11.0","private":true,"type":"module","scripts":{"buduj":"node zrodla/buduj.mjs","test":"node --test testy/*.test.mjs"},"devDependencies":{"esbuild":"0.28.2","jsqr":"^1.4.0","qrcode-generator":"^2.0.4"}}

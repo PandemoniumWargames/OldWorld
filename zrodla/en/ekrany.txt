@@ -525,3 +525,4 @@ Aplikacja jest teraz po angielsku. ⇒ The app is now in English.
 Angielska wersja całej aplikacji: przełącznik PL/EN obok numeru wersji ⇒ An English version of the whole app: the PL/EN switch next to the version number
 ~^(.+), (\d+) pkt$ ⇒ {1}, $2 pts
 Nie udało się wczytać angielskiej wersji. Sprawdź połączenie. ⇒ Could not load the English version. Check your connection.
+Nie udało się odczytać zapisanych list. ⇒ Could not read your saved lists.
