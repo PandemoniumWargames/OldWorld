@@ -1,0 +1,6 @@
+#bolt-throwers Shoots using the crew's BS, like an ordinary weapon.
+#stone-throwers Shoots using Bombardment, without BS: place a 3" template and roll for scatter. Uses the Stone Thrower Misfire table. The values in brackets and Multiple Wounds (D3+1) apply to the model under the centre of the template.
+#cannon Shoots using Cannon Fire, without BS: pick a point, and the ball flies and bounces the distance shown by the Artillery dice. Uses the Black Powder Misfire table.
+#mortars Shoots like a stone thrower (Bombardment) with a 5" template, using the Black Powder Misfire table. The values in brackets and Multiple Wounds (D3) apply to the model under the centre of the template.
+#fire-throwers Shoots using Column of Fire, without BS. Uses the Black Powder Misfire table.
+#organ-guns The number of shots is the total of two Artillery dice (Multi-Barrelled). Uses the Black Powder Misfire table.

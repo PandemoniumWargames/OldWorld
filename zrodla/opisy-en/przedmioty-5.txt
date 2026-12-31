@@ -1,0 +1,115 @@
+#standard-of-slaughter +D3 to the combat result on a turn it charged.
+#standard-of-the-cursing-word After a phase in which an enemy killed models from the unit, that enemy takes a Leadership test. If it fails, it takes D3 hits at S 2 with no AP for each model killed.
+#standard-of-the-fell-warrior One use. In Remaining Moves, a free redress the ranks just before moving. The unit then moves as normal but cannot turn.
+#standard-of-wei-jin The unit has Fear. Enemies within 12" have -1 Ld for Fear, Panic and Terror tests.
+#star-lance A lance; it only works on a turn it charged.
+#stone-of-spite One use. In the Command sub-phase, out of combat: until your next turn all wizards, yours included, have -2 to cast.
+#storm-banner One use. In the Command sub-phase: until your next turn enemies cannot use Fly and have -1 to hit when shooting.
+#storm-daemon A Bound spell with Power Level 1, Magic Missile, 8+, 18": D3+1 hits at S 5, AP -2.
+#storms-wrath The Strength bonus only works against enemies charged this turn.
+#stream-of-contagion A Breath Weapon with Magical Attacks.
+#strollaz-rune The unit has Vanguard.
+#sun-and-moon-blades A Killing Blow against the bearer is parried on a 4+ and does not work.
+#sun-standard-of-chotec An enemy cannot Stand & Shoot at the unit, and anyone shooting at it has -1 to hit.
+#supernatural-horror The vampire has Terror.
+#sword-of-battle A sword: +1 S and +1 attack.
+#sword-of-heroes Always wounds on a 5+, whatever the target's T.
+#sword-of-justice Re-rolls failed rolls to wound.
+#sword-of-kings Killing Blow works on a natural 5 or 6.
+#sword-of-might A simple sword: +1 S.
+#sword-of-reaving If its attacks caused no wounds, the bearer takes D3 hits at S 4, AP -1.
+#sword-of-ruin Armour, Ward saves and Regeneration do not work against this weapon.
+#sword-of-sorrow A weapon for shooting only. Ward saves and Regeneration do not work against it.
+#sword-of-striking +1 to hit in combat.
+#sword-of-swiftness A sword with Strike First.
+#sword-of-the-quest Choose the profile at the start of the round of combat: one-handed it strikes first, two-handed it strikes last but harder.
+#sword-of-the-stout-hearted A two-handed sword that gives the bearer Immune to Psychology.
+#tablets-of-tahoth One use, up to three per character. Each tablet used gives +1 to cast a spell.
+#talisman-of-authority One use. In one Combat phase, an enemy that wants to attack the character takes a Leadership test. It does not attack if it fails.
+#talisman-of-protection 5+ Ward save.
+#talisman-of-the-carrion-crow Regeneration (5+) and Poisoned Attacks.
+#talisman-of-the-soaring-eagle Magic Resistance (-2) and a 5+ Ward save against Magical Attacks.
+#talons-of-the-storm A magic weapon with AP -2.
+#tapestry-of-conquered-lands A banner captured by the unit is worth 100 VP.
+#tapestry-of-sigmars-triumph In the first round of combat the unit re-rolls natural 1s to wound.
+#tapestry-of-talsyn The standard bearer has an 18" Command range, and friendly units within it have +1 Ld (maximum 10). Host of Talsyn only.
+#taskmasters-scourge In the Command sub-phase pass a test on the character's own Leadership: until your next turn they and their unit have +D3 M.
+#tenderiser A heavy weapon: strikes last, +1 attack, and each wound takes D3 W.
+#the-accursed-armour Full plate armour and +1 T, but -1 WS and -1 I.
+#the-all-seeing-eye-of-numas Ignores cover when shooting, and woods do not block line of sight.
+#the-armour-of-dust Full plate armour that nothing changes (AP included). Each natural 1 for armour costs 1 T for the rest of the battle.
+#the-armour-of-fate Heavy armour that re-rolls failed armour rolls. A natural 1 on the re-roll: a hit at S 5 with no armour allowed.
+#the-armour-of-jet Heavy armour that a wizard can cast spells in. -1 to rolls on the Miscast table.
+#the-armour-of-skaldour Heavy armour and a 4+ Ward save against Killing Blow and Multiple Wounds.
+#the-armour-of-the-warbird Heavy armour, Counter Charge, Fly (9) and Swiftstride, but the character cannot join a unit.
+#the-axe-of-abandon Extra Attacks (+D3). On a 3 the bearer has -1 to hit until the end of this Combat phase.
+#the-axe-of-dargo A mighty axe: +2 S and AP -3.
+#the-axes-of-khorgor Re-rolls natural 1s to wound in combat.
+#the-banner-of-lothern With thrusting spears, half of the models in the third rank also fight (rounding up).
+#the-banner-of-the-bold The unit has Veteran.
+#the-banner-of-the-dark-heart For Fear, Panic and Terror tests the unit rolls an extra D6 and discards the highest, but cannot use its general's Leadership.
+#the-banner-of-the-free-state-of-nuln The unit is Stubborn. City-state of Nuln only.
+#the-banner-of-the-resolute-dead For Leadership and Break tests the unit rolls an extra D6 and discards the highest, but has -1 M.
+#the-banner-of-xen-wun An enemy charged by the unit must pass a Leadership test to Stand & Shoot or Fire & Flee. If it fails, it Holds.
+#the-beast-banner Maximum charge range +3" and +D3 to the charge roll.
+#the-big-red-raggedy-flag The unit has +1 WS and +1 to its combat result.
+#the-black-maul Extra Attacks (+D6). Each 6 rolled costs the bearer 1 WS for the rest of the battle.
+#the-blackened-plate Full plate armour and a 3+ Ward save against Flaming Attacks.
+#the-blade-of-leaping-gold A blade with D3 extra attacks and Armour Bane (2).
+#the-blazing-banner The unit has Flaming Attacks.
+#the-blessed-blade-of-ptra A wounded enemy has -1 to hit for the rest of the battle, both shooting and in combat.
+#the-brass-cleaver On a natural 6 to wound, armour, Ward saves and Regeneration do not work.
+#the-brazen-blade On a natural 6 to wound, Ward saves and Regeneration do not work.
+#the-briar-bow A hit causes as many hits as the Artillery dice shows. Misfire: one hit on the shooter, and the bow is destroyed.
+#the-bronze-shield Shield. When an Assailment, Magic Missile or Vortex wounds the character, the caster takes D3 hits at S 4, AP -2. Works once.
+#the-chariot-of-the-gods Its Impact Hits have Flaming and Magical Attacks. In a Nehekharan Royal Host it can join Tomb Guard Chariots.
+#the-cloak-of-beards The character has Terror, but other models cannot use their Leadership.
+#the-collar-of-zorga In combat, enemy mounts and draught animals have -1 to hit the character and their unit.
+#the-conquerors-blade In a challenge Killing Blow works on a 5 or 6. Killing the enemy general in a challenge gives 100 VP.
+#the-crown-of-fury Furious Charge and Impetuous (not for the mount).
+#the-crown-of-nehekhara Settra's My Will Be Done affects all Nehekharan Undead within 6".
+#the-dolorous-blade Choose the profile at the start of the round of combat: Rapid Strikes (many attacks) or Deadly Blows (heavy ones).
+#the-fellblade Armour, Ward saves and Regeneration do not work against it. Roll a D3 in your Command sub-phase: on a 1 the bearer loses 1 W.
+#the-fires-of-nan-gau A Breath Weapon with one use.
+#the-flail-of-conquered-kings The Strength bonus only works against enemies charged this turn.
+#the-flaming-sword Always wounds Flammable targets on a 4+. The bearer cannot join a unit with Regeneration.
+#the-flayed-hauberk Heavy armour that a wizard can cast spells in, and a 6+ Ward save.
+#the-fur-of-sharggu Improves armour by 2 (to 2+ at best) against non-magical shooting.
+#the-gleaming-pennant One use. Re-roll one failed Leadership test (not a Break test).
+#the-golden-shield Shield. In combat, enemies re-roll natural 6s to hit the character.
+#the-gore-banner An enemy that wants to charge the unit takes a Leadership test. If it fails, it does not move and this counts as a failed charge.
+#the-graven-sceptre Always wounds on a 4+, whatever the target's T.
+#the-griffon-helm 5+ Ward save. Killing Blow only takes 1 W from Hans, and armour and Regeneration work against it.
+#the-guiding-eye One use. In one Shooting phase the character and their unit re-roll failed rolls to hit.
+#the-jade-banner +2 to the combat result.
+#the-kinbands-of-argwylon The unit has Magic Resistance (-1).
+#the-kinbands-of-atylwyth The unit re-rolls natural 1s to hit. The army can then have at most one Tree Spirit unit per 1000 pts.
+#the-kinbands-of-cavaroc The unit has Vanguard and +1 M (mounts included).
+#the-kinbands-of-cythral The unit automatically passes Dangerous Terrain tests and has a 5+ Ward save against wounds from monsters.
+#the-kinbands-of-modryn The unit re-rolls natural 1s to wound in the Shooting phase.
+#the-kinbands-of-torgovann One non-magical combat weapon of your choice improves its AP by 1. Write it on your list.
+#the-lammasus-beard The unit has a 6+ Ward save and Magic Resistance (-2). Friendly units within 6" have a 5+ Ward save in the Shooting phase and Magic Resistance (-1).
+#the-loremasters-cloak The character and their unit have a 4+ Ward save against Magic Missiles.
+#the-mantle-of-heaven Improves armour by 2 (to 2+ at best) against non-magical shooting.
+#the-mask-of-the-furnace Improves armour by 1 (to 2+ at best) and gives a 3+ Ward save against Flaming Attacks.
+#the-might-of-miragliano +1 Ld, Stubborn and Tilean Stoicism.
+#the-monkey-kings-wisdom A weapon with a fixed Strength of 10 and AP -4.
+#the-mouldering-banner Anyone shooting at the unit has -1 to hit, but friendly units within 6" also have -1 when shooting.
+#the-noble-outlaw +1 BS, +1 Ld and Hold the Line. Can buy Empire of Man items, a missile weapon, and Ambushers or Scouts (10 pts each).
+#the-obsidian-pendant 4+ Ward save against Magic Missiles. The item is destroyed after the first failed roll.
+#the-pariah-stone Anyone who wants to cast a spell at the character must first take a Leadership test. If they fail, they must choose another target.
+#the-pelt-of-charandis Regeneration (5+). Improves armour by 1 in combat and by 2 (to 2+ at best) against non-magical shooting.
+#the-plague-chalice Any natural double when casting (except a double 1) is a perfect invocation, but the character then takes a hit at S 4 with no armour allowed.
+#the-rangers-glass +1 to the roll for the first turn when carried by the general. If both generals have one, roll to see whose works.
+#the-renegade-knight +1 WS, +1 S, Noble Disdain and Veteran. Can buy Kingdom of Bretonnia items.
+#the-scarab-brooch-of-usirian 5+ Ward save.
+#the-screaming-banner An enemy taking a Fear test because of this unit rolls an extra D6 and discards the lowest.
+#the-seal-of-parravon The character always hits on a 3+, whatever the target's WS.
+#the-shroud-of-shiyama The unit has Fear, or Terror if it already had Fear.
+#the-silver-horn The character and their unit re-roll the D6 from Swiftstride.
+#the-skull-of-the-unicorn-lord 6+ Ward save against non-magical attacks and 5+ against magical ones.
+#the-slayer-crown Improves armour by 2 and gives a 5+ Ward save.
+#the-soiled-tapestry The unit has Hatred (all enemies), but all enemies have Hatred against it.
+#the-spear-of-kurnous Has separate profiles for throwing and for combat. When thrown it works like a bolt thrower (Through & Through).
+#the-staff-of-the-elements Lady Élisse may swap two of the spells rolled for two signature spells from Elementalism or the Lore of the Lady.
+#the-sword-of-nan-gau A magic sword with AP -3.

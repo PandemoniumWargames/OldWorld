@@ -1,0 +1,87 @@
+#the-death-of-a-general A Vampire Counts general must be a wizard. When they die, Necromantic Undead lose Regeneration, and at the end of that phase and at the start of each of your turns they take a Leadership test: as many wounds as they failed by.
+#champions-of-slaughter When the general gains Frenzy through Blood Rage, friendly units within their Command range gain it too.
+#the-spirit-of-kurnous One unit of Glade Riders, Warhawk Riders or Beast Packs per 1000 pts can have Furious Charge and Impetuous for 10 pts.
+#cry-of-war Enemies within a Death Hag's Command range have -1 Ld while she is not fleeing.
+#rune-of-khaine The character has +D3 attacks.
+#witchbrew The character, their mount and their unit cannot lose Frenzy.
+#unity-and-harmony Jade Warriors and Jade Lancers within 3" of friendly mercenaries re-roll 1s to hit in combat.
+#gun-limbers One war machine per 1000 pts can have Vanguard and Veteran: Great Cannon or Mortar +5 pts, Helstorm +10, Helblaster +15.
+#worthy-of-kurnous After deployment pick an enemy character or monster. Your models re-roll natural 1s to hit against it. +100 VP if it dies, flees off the table or is fleeing at the end.
+#pious-fury Free Company Militia and Empire Road Wardens have Hatred (all enemies) and Magic Resistance (-1).
+#warriors-of-chrace Elven Spearmen and Archers can have a Lion Cloak for 10 pts per unit.
+#rasetra-the-second-dynasty Tomb Kings and Princes have 25 pts more for magic items. Once per battle a priest recovers 1 more wound with Arise!.
+#totem-of-endless-bloodletting Daemons of Khorne within the model's Command range that charged this turn re-roll natural 1s to hit.
+#the-eyes-of-chaos The champion of Marauders or Marauder Horsemen with an Exalted Sorcerer in the unit has Gaze of the Gods.
+#holy-weapons Non-magical great weapons of models with the Questing Vow have Armour Bane (2) and Magical Attacks.
+#noble-cavalry Up to two Skeleton Horsemen units can be upgraded for +3 pts per model: WS 3, Regeneration (5+) and Khopesh.
+#untrusting-allies Chaos and Beastmen characters do not join the other side's units or Chaos Cultists, and units do not use the Leadership of characters from the other list.
+#borne-aloft The character and three shieldbearers are one model on one base with a split profile, like cavalry. Otherwise it counts as heavy infantry.
+#warriors-of-the-land When they Fall Back in Good Order, Peasant Levy choose which dice to discard.
+#skulking-menace Nasty Skulkers start the battle hidden in a Goblin Mob. Write down where they are. You reveal them at the start of that unit's first round of combat. They cannot leave it and die if the unit is lost before then.
+#cult-of-the-bloodied-hound Models of this cult have +1 WS.
+#phalanx A unit in Close Order counts as being in Combat Order even when it is deeper than it is wide: it has a Rank Bonus and can charge, but does not march ×3. A charge by an enemy with First Charge does not make it Disrupted.
+#troll-hunters One character per 1000 pts (not Ungrim) can have Scouts for 10 pts.
+#spawn-of-khorne A Spawn of Khorne has Killing Blow.
+#butchers-cauldron Impact Hits (D3+1) instead of (2). In the Command sub-phase, out of combat, take a test on the character's own Leadership: if passed, the character and their unit have Regeneration (5+) until your next turn; if failed, the character loses 1 W.
+#reclaimed-glory The army does not pray before the battle. A unit gains Blessings of the Lady after an overrun, after catching a fleeing enemy or when its character kills an enemy character in a challenge. Once lost, it does not come back.
+#hunting-packs A Goblin Wolf Rider Mob can swap Open Order and Skirmishers for Close Order and Horde.
+#lay-in-wait One Skeleton Skirmishers unit per 1000 pts has Ambushers for free.
+#striking-a-grudge After deployment pick an enemy character. The whole army has Hatred against them. +75 VP if they die, flee off the table or are fleeing at the end.
+#guardians-of-the-herdstones Doombulls and Gorebulls can spend up to 50 pts on Chaos Mutations and Gifts of Chaos.
+#servants-of-loec A Shadowdancer can use the Dances of Loec even without a unit of Wardancers.
+#forbidden-poisons An Assassin chooses one poison. Black Lotus: each unsaved wound gives an enemy character -1 Ld for the rest of the battle. Dark Venom: Killing Blow. Manbane: always wounds on a 4+.
+#war-balloons One Sky Lantern per 1000 pts can have Ambushers for 15 pts. Once per battle it re-rolls the roll to arrive.
+#warriors-of-the-wilderness After the terrain is set up, you add one piece of difficult terrain (3" to 9"), outside the opponent's zone and more than 6" from a special feature.
+#ancient-enemies All units have Hatred (Beastmen Brayherds).
+#spawn-of-nurgle A Spawn of Nurgle has Poisoned Attacks.
+#shades-of-death Up to two Skeleton Skirmishers units can be upgraded for +3 pts per model: Ethereal and Magical Attacks.
+#magics-of-the-dark-gods The general must be a Doombull or Gorebull. For 35 pts it can be a level 1 wizard, for 65 pts level 2 (Battle Magic or Dark Magic). It can cast spells in armour.
+#on-da-move All characters must be mounted.
+#questing-heroes Characters with a Chivalrous Vow can make a Noble Pledge, and units a Knightly Pledge. A unit that fulfils its pledge regains Blessings of the Lady.
+#masterful-outriders One Skeleton Horse Archers unit per 1000 pts has Chariot Runners for free.
+#crusading-knights The listed characters and units have Crusader's Zeal. Those with the Knight's Vow can swap it for the Crusader's Vow for free.
+#fury-of-chaos Warhoofs and Centigors can swap Drunken for Furious Charge and Impetuous. One Warhoof and one Centigor Herd can also get Hatred (all enemies).
+#expeditionary-marksmen One Thunderers unit per 1000 pts (+1 pt per model) and engineers (+10 pts) can have no penalty for shooting after moving.
+#zandri-the-third-dynasty Dynasty characters on Skeleton Chariots have First Charge, re-roll 1s for Dangerous Terrain and have Impact Hits with AP -1.
+#cult-of-the-carrion-crow Models of this cult have +1 T.
+#the-outcast-knights For each character with Renegade Knight, one Freeblade Knights unit can have Lance Formation and Noble Disdain for +2 pts per model.
+#handgun-drill Once per battle each State Missile Troops detachment can shoot with one extra rank.
+#wards-of-grimnir A unit with a standard bearer can have a 6+ Ward save against non-magical shooting for +1 pt per model.
+#netters When the unit's combat begins, roll a D6. On a 2+ an enemy of your choice is netted and has -1 S (minimum 1) until the end of the phase. On a 1 the unit itself gets the penalty.
+#warriors-of-the-wind One Peasant Levy unit per 1000 pts can have Reserve Move and Scouts for +2 pts per model.
+#black-lotus Each unsaved wound dealt to an enemy character gives them -1 Ld for the rest of the battle.
+#dark-venom The character has Killing Blow.
+#manbane Always wounds on a 4+, whatever the target's T.
+#tower-shields The shield improves armour by 3 (instead of 1) against attacks from the front. Does not work against the flank and rear.
+#spawn-of-slaanesh A Spawn of Slaanesh has Strike First.
+#blood-frenzy When the mount causes an unsaved wound it gains Frenzy, even if it had lost it earlier. The rider does not get +1 A.
+#function-over-form A Cannon, Organ Gun and Flame Cannon can have their T reduced by 1, but then lose Move or Shoot.
+#armies-of-the-sea-lord Characters can only choose the Shadow Stalker, Pure of Heart or Sea Guard honour.
+#vassals-of-the-great-land All Royal Heralds have Honour Thy King, even when they are not the general. The general can ride a Necrolith Bone Dragon for 195 pts.
+#shimmering-quickness One Wardancers unit can have Reserve Move for +1 pt per model, and one Shadowdancer for 10 pts.
+#crusaders-zeal Maximum charge range +1" and +1 to the charge roll. The unit also has Impetuous.
+#ancient-sorcery Beastmen Shamans can also know spells from the Lore of Primal Magic.
+#primal-magic A Bray-Shaman can know spells from the Lore of Primal Magic.
+#in-tune-with-nature Wood Elf Mages, Treeman Ancients and Branchwraiths can also know spells from the Lore of the Wilds.
+#grail-monk A Grail Monk works like a champion. A unit with him and a Yeoman has two champions.
+#cult-of-the-slithering-serpent Models of this cult have Poisoned Attacks.
+#the-outlaw-and-renegade For each character with Noble Outlaw, one Hireling Outriders unit can have Ambushers for +1 pt per model.
+#solitary-fighters Black Orc Bosses do not have the Da Boyz or Quell Impetuosity rules.
+#lybaras-the-fourth-dynasty Tomb Kings and Princes have Hatred (all enemies) and Poisoned Attacks. After deployment pick an enemy character: +50 VP if they die in a challenge.
+#worst-among-equals The general must be Ungrim or, without him, a Daemon Slayer or Dragon Slayer. A Slayer general has no Inspiring Presence.
+#warriors-of-faith With Blessings of the Lady, models with the Questing Vow have a 5+ Ward save against every wound, whatever the attack's strength.
+#pledges-of-honour Pledges for the battle: Noble Pledges for characters and Knightly Pledges for units. Each has a condition and a reward.
+#the-hierophant The army must have a Liche Priest. The Hierophant is the one with the highest level; name them before deployment. When they die, Nehekharan Undead lose Regeneration, and at the end of that phase and at the start of each of your turns they take a Leadership test: as many wounds as they failed by.
+#quatar-the-fifth-dynasty Necrotects have Ld 8, and Tomb Kings and Princes have the Commander of Constructs rule.
+#noble-pledges-of-honour A character with the Questing Vow (in a Questing Host, with any Chivalrous Vow) can make a pledge: Conquest, Duel, Hunter, Mage-slayer, Victory or Wrath. Write it on your list and show it to your opponent. It works once.
+#the-crusaders-vow The model has Veteran. Takes no Panic tests because of Peasantry units. Does not join up with Peasantry models in one unit.
+#grail-reliquae It stands in the middle of the front and takes the place of six models. While Battle Pilgrims are alive, it does not lose wounds. Counts as a standard bearer and musician. Within 12" of a model with the Grail Vow that is not fleeing, its unit has Immune to Psychology and Unbreakable.
+#veteran-outriders One Outriders unit shoots without the Ponderous rule.
+#cult-of-the-fell-raptor Models of this cult have a 6+ Ward save against non-magical attacks.
+#the-wandering-duelists For each character with Wandering Diestro, one Border Princes Brigands unit can have +1 WS for +2 pts per model. Once per battle an enemy must re-roll its successful hits against it in combat.
+#engine-of-the-gods An Ancient Stegadon with this engine has Arcane Configuration (with two or more engines, wizards within 6" have +1 to cast) and Burning Alignment (a Bound spell with Power Level 3, 8+, 15": 2D6 hits at S 4 with no AP, Flaming).
+#spawn-of-tzeentch A Spawn of Tzeentch has Flaming Attacks and Magical Attacks.
+#human-form In human form a Cathayan Dragon works like a heavy infantry character.
+#dark-coven A Bray-Shaman has +1 to cast and dispel when there is another friendly wizard within their Command range. A natural double 1 means a Miscast for them and every friendly wizard in that range.
+#protectors-of-the-ancient-wood A unit controlling a special feature re-rolls natural 1s to hit and to wound in combat.
+#from-the-mists After deployment, before Scouts and Vanguard, you may move one of your units to another place in your zone.

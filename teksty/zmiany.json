@@ -1,4 +1,5 @@
-[{"w":"0.8.0","d":"31 grudnia 2026","l":["Nazwa aplikacji, wersja i lista zmian u góry głównych ekranów, tak jak w Pandemonium Builderze do Herezji","Osobny ekran „O aplikacji” z kontaktem i źródłami"]},
+[{"w":"0.9.0","d":"31 grudnia 2026","l":["Angielska wersja całej aplikacji: przełącznik PL/EN obok numeru wersji"]},
+{"w":"0.8.0","d":"31 grudnia 2026","l":["Nazwa aplikacji, wersja i lista zmian u góry głównych ekranów, tak jak w Pandemonium Builderze do Herezji","Osobny ekran „O aplikacji” z kontaktem i źródłami"]},
 {"w":"0.7.0","d":"31 grudnia 2026","l":["Własna strona aplikacji, którą można zainstalować na telefonie","Kody QR i linki prowadzą na nową stronę, a dawne linki dalej działają"]},
 {"w":"0.6.0","d":"30 grudnia 2026","l":["Wymiana list z przeciwnikiem: kod QR, link albo zdjęcie kodu","Lista przeciwnika przy liczeniu punktów"]},
 {"w":"0.5.0","d":"30 grudnia 2026","l":["Losowanie czarów przed bitwą dla każdego czarodzieja","Przy każdym czarze w nawiasie, kiedy się go rzuca"]},

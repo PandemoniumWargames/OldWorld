@@ -1,0 +1,116 @@
+#loremaster Cannot have a mount. A level 1 wizard with one spell (Battle Magic, Elementalism, High Magic or Illusion). Sword of Hoeth for free. Has Ithilmar Armour, Lileath's Blessing and Lore of Saphery.
+#luckstone One use. Re-roll one failed armour roll.
+#lucky-heirloom Once per round, re-roll one failed roll to hit, to wound, for armour or for a Ward save. Bretonnian Exiles only.
+#mace-of-helsturm Choose the profile at the start of the round of combat. Two-handed it only makes one attack, but at S 10.
+#manbane-standard Enemies within 6" have -1 Ld.
+#mangelder The bearer has Terror. A wounded unit has -1 Ld until the end of the turn.
+#mansmasher The Strength bonus only works on a turn it charged.
+#mantle-of-drifting-shadow Light armour and +1 M. The character cannot be shot at or targeted by spells from more than 6" away. Has Loner.
+#mantle-of-rebirth Light armour and Regeneration (5+).
+#mantle-of-stone +1 T, but -1 I.
+#mantle-of-the-damsel-elena Poisoned Attacks do not wound the character automatically: the enemy rolls to wound as normal.
+#many-arms The model has +1 A.
+#many-limbed-fiend +1 attack (not for the mount), made with an ordinary hand weapon.
+#martogs-best-basha The bearer has +1 WS and +1 I.
+#master-of-mortals Chaos Marauders and Marauder Horsemen within Command range have +1 Ld (maximum 10).
+#master-of-the-black-arts Increases the vampire's wizard level by 1.
+#master-rune-of-adamant The character has T 10. Cannot be combined with other armour runes.
+#master-rune-of-alaric-the-mad Armour does not work against this weapon (Ward and Regeneration do).
+#master-rune-of-balance Once per turn, when dispelling, roll an extra D6 and discard the lowest.
+#master-rune-of-breaking A wounded enemy's magic weapon is destroyed for the rest of the battle.
+#master-rune-of-bursting-flame A hit causes 2D3 hits instead of one.
+#master-rune-of-calm A Bound spell with Power Level 2, 8+: until your next turn, enemy wizards within 18" need 2 more to cast their spells. On an 11+ the range is 36".
+#master-rune-of-disguise The war machine always counts as being in full cover.
+#master-rune-of-dragon-slaying Always wounds a behemoth on a 2+.
+#master-rune-of-flight A hand weapon that can be thrown 12" once per turn in the Shooting phase.
+#master-rune-of-gromril 2+ armour that cannot be improved.
+#master-rune-of-grungni The unit has a 5+ Ward save, and friendly units within 6" a 6+ Ward save, against shooting.
+#master-rune-of-hesitation An enemy charging from the front does not count as having charged for its weapons and special rules.
+#master-rune-of-immolation One use. A cannon destroyed in combat may explode: every enemy touching it takes D6 hits at S 5, AP -2.
+#master-rune-of-piercing The weapon has +1 S and shoots like a bolt thrower (Through & Through).
+#master-rune-of-skalf-blackhammer Always wounds on a 2+, whatever the target's T.
+#master-rune-of-slaying Always wounds a behemoth on a 3+. The weapon has Multiple Wounds (D3).
+#master-rune-of-smiting The weapon has Multiple Wounds (D6).
+#master-rune-of-spite For each wound lost in combat the attacking unit takes a hit at S 5, AP -2.
+#master-rune-of-stromni-redbeard Friendly units within Command range have +1 to their combat result.
+#master-rune-of-swiftness The bearer has Strike First.
+#mastodon-armour Full plate armour and a 6+ Ward save.
+#mathlanns-ire In combat, enemies re-roll one successful roll to hit the bearer.
+#maw-shard Every natural double an enemy wizard within 18" rolls to cast is a miscast.
+#mawseeker +1 T, but the character has Stupidity.
+#merciws-locus In combat, weapons do not change the Strength of the character or of models attacking them.
+#meteor-hammer Always wounds on a 3+, whatever the target's T.
+#might-of-khorne The model has +1 S.
+#mighty-serpents-scalemail Heavy armour and Strike First. Wolves of the Sea only.
+#mirage-banner Anyone shooting at the unit has -1 to hit.
+#monster-hunters-tapestry Enemies cannot make Stomp Attacks against this unit.
+#moonstone-of-the-hidden-ways One use. Casts Forest Walker as a Bound spell with Power Level 3.
+#moritheins-magnifier Once per turn a spell's range is +3", but its casting value goes up by 1.
+#morning-star-of-fracasse A wounded enemy's magic weapon is destroyed for the rest of the battle.
+#mountaineater A 2 to wound never wounds this character.
+#muscular-monstrosity +1 S (not for the mount).
+#necklace-of-blessed-teef Re-rolls natural 1s for armour, Ward saves and Regeneration.
+#null-stone All wizards within Command range have -1 to cast and dispel. In the Command sub-phase, out of combat, pass a test on the bearer's own Leadership: until your next turn spells do not affect this character.
+#nurgling-infestation D6 extra attacks in combat: I 2, WS 2, S 2 with no AP. When the character dies, place D3 Nurgling Swarms within 3"; they give no VP.
+#oaken-stave Within 3" of a wood: dispel range +3", and when dispelling roll an extra D6 and discard the lowest.
+#obsidian-dread-glaive A magic weapon: +2 S. Heralds of Darkness only.
+#obsidian-lodestone Magic Resistance (-1) for each stone, up to three per model.
+#obsidian-vambraces +1 S and Magic Resistance (-1). A natural 1 to hit in combat destroys the item.
+#ogre-blade A sword: +2 S, and each wound takes D3 W.
+#opal-amulet One use. A 2+ Ward save against one wound.
+#orb-of-midsummer Once per turn, re-roll a casting roll.
+#orb-of-ptra Anyone shooting at the character and their unit has -1 to hit.
+#order-of-the-blazing-sun Evasive and Flaming Attacks. On a turn they charged, masters and Inner Circle Knights have +1 to the combat result (not cumulative).
+#order-of-the-fiery-heart Hatred (enemy Wizards, Orcs & Goblins) and +1 I in the first round of combat. Only masters of the order and priests of Sigmar can join. Masters and the Inner Circle re-roll natural 1s to hit and to wound in combat.
+#order-of-the-knights-of-morr Hatred (Undead) and a 6+ Ward save against non-magical attacks. Masters and the Inner Circle also have Fear and Magical Attacks.
+#order-of-the-knights-panther Must take lances. Re-roll one natural 1 in the charge roll and Hatred (Warriors of Chaos, Beastmen, daemons). Masters and the Inner Circle have Magic Resistance (-1).
+#order-of-the-white-wolf Must take great weapons or halberds (which can be swapped for wolf hammers). Furious Charge. Masters and the Inner Circle have a 5+ Ward save against Flaming Attacks.
+#orions-favour One use. In one Combat phase, re-roll failed rolls to hit and to wound.
+#overseers-sigil Friendly units within 9" do not have the Levies rule.
+#padded-hauberk Heavy armour, improved by 1 against attacks with no AP (to 2+ at best).
+#paymasters-coin One use. In one Combat phase, re-roll failed rolls to hit.
+#pearl-daggers Re-rolls failed rolls to hit in combat.
+#pearl-of-infinite-bleakness The character and their unit have Immune to Psychology.
+#pelt-of-midnight Anyone shooting at the character and their unit has -1 to hit.
+#pelt-of-the-dark-young Improves armour by 1 (to 2+ at best). The character and their unit have Magic Resistance (-2).
+#pendant-of-damnation +1 A for each wound lost.
+#pendant-of-khaeleth Ward save: 5+ against attacks of Strength 4 or less, 4+ against Strength 5 or more.
+#periapt-of-soul-exchange One use. In the Command sub-phase D3 friendly models within Command range die, and the character recovers that many W.
+#phakths-blades-of-justice +1 A for each rank of the enemy unit being fought. Infantry only.
+#phazerakts-kanopi One use. In the Command sub-phase, out of combat, pass a test on the bearer's own Leadership: place a unit of 2D6+3 skeletons with hand weapons and shields within 12". They give no VP.
+#piranha-blade A blade: each wound takes 2 W.
+#poisonous-slime Poisoned Attacks (not for the mount).
+#porkos-pigstikka The Strength and AP bonuses only work on a turn it charged. It then also gives +1 A for each rank of the enemy unit.
+#potion-of-fervour One use. In the Command sub-phase: +D3 A until the end of the turn.
+#potion-of-foolhardiness One use. In the Command sub-phase: Immune to Psychology until the end of the turn.
+#potion-of-speed One use. In the Command sub-phase: +D3 I until the end of the turn.
+#potion-of-strength One use. In the Command sub-phase: +D3 S until the end of the turn.
+#potion-of-toughness One use. In the Command sub-phase: +D3 T until the end of the turn.
+#power-scroll One use. When casting a spell, roll an extra D6 and discard the lowest. Two 1s on any of the dice are a miscast.
+#power-vortex Enemy wizards within dispel range have -1 to cast.
+#prayer-icon-of-quenelles Dispel range +3" and +1 to dispel Hexes.
+#primeval-club Its Strength equals the bearer's current Leadership.
+#prophetic-foresight Enemy Scouts must deploy more than 18" from the unit (instead of 12"), and Ambushers more than 12" (instead of 8").
+#pure-of-heart Friendly units within Command range can use the character's Leadership. The character and their unit automatically pass Panic tests.
+#railarians-mantle Light armour, and a 4+ Ward save within 6" of a wood.
+#rampaging-banner The unit may re-roll its charge roll.
+#rapturous-standard A charge into the unit's front is disordered.
+#razor-standard The unit has Armour Bane (2).
+#reaver-bow Works like the Bow of Avelorn. Makes as many shots as the bearer's Attacks, with no penalty for multiple shots.
+#relic-of-the-desert-sun The character does not have Dry as Dust or Flammable.
+#ring-of-doom Casts Doombolt as a Bound spell with Power Level 2. Each time it is cast, on a 4+ the bearer has -1 T.
+#ring-of-fortune One use. In one Combat phase, re-roll failed rolls to wound.
+#ring-of-fury Casts Hammerhand as a Bound spell with Power Level 1.
+#ring-of-jet Casts Unquiet Spirits as a Bound spell with Power Level 1.
+#ring-of-taal One use. Casts Oaken Shield as a Bound spell with Power Level 3.
+#robes-of-phakth Ethereal, Fly (8) and Loner.
+#rod-of-might +1 to cast, but a double 1 or a double 2 is a miscast.
+#rod-of-the-damned Casts The Summoning as a Bound spell with Power Level 2.
+#rotten-icon An enemy gets no combat result points for attacking the unit in the rear.
+#royal-mantle Improves armour by 1 (to 2+ at best). My Will Be Done affects all Nehekharan Undead units within 6".
+#royal-standard-of-settra The unit has Hatred (enemy characters) and Terror. Only with Settra or Nekaph in the army.
+#ruby-ring-of-ruin Casts Fireball as a Bound spell with Power Level 1.
+#rune-maw When an enemy spell targets the unit, on a 3+ the enemy must choose another target. If there is none, the spell is not cast.
+#rune-of-accuracy The weapon suffers no negative modifiers to hit.
+#rune-of-banishment Warp-spawned enemies have no Ward save against this weapon.
+#rune-of-battle +1 to the combat result.

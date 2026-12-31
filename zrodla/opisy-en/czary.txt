@@ -1,0 +1,139 @@
+#storm-call Until your next turn the target has -1 M and -1 I. Removes other Hexes from the target.
+#ere-we-go This turn, friendly units within Command range add 3" to their maximum charge range and D3 to their charge roll.
+#neath-the-shaden-wodespan Remains in Play. The 5" template is stationary dangerous terrain that blocks line of sight. Enemies within 6" have -2 BS. An enemy that ends its move within 3" takes a Panic test and flees if it fails.
+#accursed-mirror Until your next turn, each natural 1 the target rolls to hit (shooting or combat) hurts the target itself: one hit at S 3, AP -1. Can be cast in combat.
+#acidic-bile A 3" template on the centre of the target that scatters D3+1": hits at S 3, AP -2.
+#acquiescence Mark of Slaanesh only. The target has Strike Last until the end of the Combat phase.
+#ancestral-warriors 7+: an enemy fighting the caster takes 2D3 hits at S 2 with no AP. 11+: 2D6 hits at S 4, AP -1. Both have Armour Bane (2).
+#apotheosis A friendly character (infantry or cavalry, even in combat) recovers D3 W, or D3+1 W on a 12+. It also gains Fear, or Terror if it already had Fear.
+#arcane-urgency A friendly unit that is not fleeing and has already moved this phase moves again.
+#ariels-blessing Until your next turn a friendly unit has Regeneration (5+).
+#bad-moon-rizin Until the end of the turn the target has -D3 WS and I (minimum 1).
+#battle-lust Until the end of the turn a friendly unit has Frenzy and Hatred (all enemies).
+#big-smartz Remains in Play. Friendly units within Command range re-roll failed Stupidity tests. If a unit has failed one this turn, it may try again at once.
+#black-horror Remains in Play. The 5" template is dangerous terrain that moves 2D6" in a random direction each turn. An enemy it touches takes D6 Strength tests and loses 1 W for each one failed.
+#blackened-bolts 2D6 hits at S 3, AP -1. An unsaved wound forces a Panic test, as if from heavy casualties.
+#blue-fire Mark of Tzeentch only. D6+3 hits at S 4, AP -2, Flaming.
+#brain-bursta One enemy model fighting the caster takes a hit at S 6 with Multiple Wounds (D3). No armour or Regeneration.
+#burning-gaze A line 5D6" long, drawn from the caster. Every enemy on the line takes a hit at S 4 with no armour allowed.
+#cacophonic-hymn Daemons of Slaanesh only. Remains in Play. Removes Enchantments from the target and gives it Stupidity.
+#call-of-the-wild Until the end of the turn a friendly infantry or cavalry unit has Reserve Move.
+#chains-of-darkness Until your next turn the target has -1 M and -1 Ld.
+#cloud-of-corruption Remains in Play. The 3" template is dangerous terrain that blocks line of sight. Enemies within 3" have -1 T.
+#column-of-crystal Remains in Play. The 5" template is stationary impassable terrain that blocks line of sight.
+#confounding-convocation Remains in Play. The target has Stupidity.
+#constellation-of-the-dragon 7+: D6+1 hits at S 4 with no AP. 11+: 2D6+2 hits at S 4, AP -1.
+#corporeal-unmaking An enemy fighting the caster takes D3 hits at S 5. No armour or Regeneration.
+#courage-of-aenarion Remains in Play. A friendly unit, even in combat, is Unbreakable. Removes its other Enchantments.
+#crawling-mists Until the end of the turn one friendly unit within 6" has Reserve Move, or all of them within 6" on a 9+.
+#curse-of-arrow-attraction Until your next turn you re-roll natural 1s to hit when shooting at the target.
+#curse-of-cowardly-flight The target takes a Panic test at once. A unit that normally passes automatically must roll too, but only Gives Ground if it fails.
+#curse-of-hashut The target can be any enemy character you can see, even in a unit or in combat. It takes a Toughness test: if passed, D3 hits at S 2; if failed, D3+2 hits at S 5 with no armour or Regeneration.
+#curse-of-years Until your next turn the target has -1 M, WS and T. Removes other Hexes from the target.
+#cursing-word Remains in Play. The target has -1 WS or -1 BS (your choice). Removes other Hexes from the target.
+#daemonic-familiars An enemy fighting the caster takes 2D6 hits at S 2 with no armour allowed.
+#daemonic-vessel Until the end of the turn the caster, their mount and their unit have +1 S, +1 A and AP improved by 1.
+#daemonic-vigour Until the end of the turn a friendly unit has +1 M, T and I.
+#deathly-cabal Until your next turn the caster and their unit have a 6+ Ward save against non-magical attacks and Fear (or Terror if they already had Fear).
+#devolve The target takes a Leadership test. If it fails, it loses as many Wounds as it failed by.
+#djafs-incantation-of-cursed-blades Until your next turn, Nehekharan Undead within Command range re-roll natural 1s to hit.
+#doombolt A 3" template on the centre of the target: hits at S 3, AP -2.
+#drain-magic Remains in Play. Enemy wizards within 24" need 2 more to cast their spells.
+#durthus-wrath Every model in the enemy unit's fighting rank takes an Initiative test. Each one that fails takes D3 hits at S 4 with no armour allowed.
+#earthen-ramparts Until your next turn a friendly unit has a 5+ Ward save and counts as defending a low obstacle, but it cannot march or charge.
+#evil-sun-shinin Until your next turn, friendly units within Command range re-roll natural 1s to hit and improve their AP by 1.
+#fiery-convocation A 5" template on the centre of the target that scatters D3+1": hits at S 4, AP -2, Flaming.
+#fireball 2D6 hits at S 4 with no AP, Flaming.
+#fist-of-gork-or-mork A 5" template on an enemy fighting the caster that scatters D3+1": hits at S 4, AP -1, your own models included.
+#flames-of-hashut An enemy fighting the caster takes D3+1 hits at S 4, AP -1, Flaming.
+#flaming-sword An enemy fighting the caster takes D6+1 hits at S 3 with no AP, Flaming.
+#fleshy-abundance Mark of Nurgle only. Remains in Play. The caster and their unit have +1 T (maximum 7).
+#flock-of-doom-beastmen A 3" template on an enemy fighting the caster that scatters D3+1": hits at S 3 with no AP and Multiple Wounds (2).
+#flock-of-doom-wood-elves A 3" template on the centre of the target: hits at S 3, AP -1.
+#foetid-whirlpool Remains in Play. The 3" template is difficult terrain that scatters D6" each turn. An enemy that moves through it, or that it moves over, takes D3+3 hits at S 4, AP -3.
+#foot-of-gork-or-mork Remains in Play. The 5" template is difficult terrain that scatters 2D6" each turn. Any unit, yours included, that moves through it, or that it moves over, takes D3+3 hits at S 5, AP -1.
+#forest-walker A Wood Elf character that is not fleeing and is entirely inside a wood moves to another wood, more than 6" from enemies. It cannot move again this phase.
+#fury-of-athel-loren D3+1 hits at S 6, AP -2, Multiple Wounds (2).
+#fury-of-khaine Until the end of the turn a friendly unit, even in combat, has +1 attack.
+#fury-of-the-beast Until the end of the turn the caster and their unit fight with one more rank (Fight in Extra Rank).
+#gathering-darkness Until your next turn the target, even in combat, has -2 I and -2 Ld and cannot use its general's Leadership.
+#gaze-of-gork A line 5D6" long, drawn from the caster. Every model on the line, yours included, takes a hit at S 5, AP -3.
+#gift-of-mutation Daemons of Tzeentch only. Until your next turn the target has -D3 to WS, S or T (your choice), or to two of them on a 12+.
+#glittering-robe Until your next turn enemies have -1 to hit the caster and their unit. Removes their other Enchantments.
+#great-bastion Remains in Play. A friendly unit, even in combat, has a 6+ Ward save. The front rank of an enemy that charges it takes a Dangerous Terrain test, and those wounds count towards the combat result. The unit cannot march or charge.
+#hammerhand An enemy fighting the caster takes 2D3 hits at S 4, AP -2.
+#hand-of-khaine One enemy model fighting the caster takes a hit at S 4 with no armour allowed.
+#hand-of-mork-or-gork A friendly character, even from combat, moves up to 2D6" from where it stands, more than 3" from enemies. On a double 1 it loses 1 W.
+#hellish-vigour Until the end of the turn one Necromantic Undead unit within Command range has Reserve Move, or all of them on a 10+.
+#hidden-pathways Until your next turn a friendly unit has Reserve Move and may make a Quick Turn.
+#in-the-gloaming-wildwood Remains in Play. To the target, your whole army causes Fear, and models with Fear cause Terror. Removes other Hexes from the target.
+#infernal-gateway A friendly character that is not fleeing, even from combat, moves up to 12" away, more than 6" from enemies.
+#itchy-nuisance Until your next turn the target has -D3 T and I (minimum 1).
+#khsars-incantation-of-the-desert-wind Until the end of the turn one Nehekharan Undead unit within Command range has Reserve Move, or all of them on a 10+.
+#light-of-death The target takes a Leadership test. If it passes, it takes D3 hits at S 3, AP -1. If it fails, D6+3 hits at S 6 with Multiple Wounds (2) and no armour or Regeneration.
+#light-of-protection Remains in Play. The model and friendly units within 18" have a 6+ Ward save, and enemies have -1 to hit them. Ends when the model casts Light of Death.
+#maelstrom-of-chaos A 3" template on the centre of the target that scatters D3+1": hits at S 4, AP -3.
+#mantle-of-ghorok Until the end of the turn the caster has +D6 S and A (maximum 10). On a 6 they gain nothing and lose 1 W.
+#miasmic-mirage Until your next turn the target has -2 M and cannot march or charge. Removes other Hexes from the target.
+#might-of-heaven-and-earth Until the end of the turn the caster, their mount and their unit have +1 WS, +1 S and Flaming Attacks. On a 12+ it affects all friendly units within Command range.
+#mind-razor The target takes a Leadership test. If it passes, it takes D3 hits at S 3 with no AP; if it fails, D3+3 hits at S 4, AP -3.
+#monsoon Remains in Play. The 5" template is dangerous terrain that blocks line of sight and moves D6" each turn. An enemy it touches has -1 to hit when shooting for the rest of the battle, and a war machine cannot shoot on a D6 roll of 1.
+#morks-curse Remains in Play. The target must re-roll natural 6s for its armour.
+#oaken-shield Until your next turn the caster and their unit have a 5+ Ward save.
+#phantasmagoria Remains in Play. The 3" template is stationary dangerous terrain. An enemy that ends its move within 12" takes a Panic test; if it passes, it has Impetuous while in that range.
+#pillar-of-fire Remains in Play. The 3" template is difficult terrain that scatters D6" each turn. An enemy that moves through it, or that it moves over, takes D3+3 hits at S 3, AP -2, Flaming.
+#pink-fire Daemons of Tzeentch only. D3+3 hits at S 3 with no AP, Flaming.
+#plague-of-rust Until your next turn the target, even in combat, has its armour worsened by 2.
+#plague-wind Daemons of Nurgle only. Remains in Play. The 3" template is dangerous terrain that moves D6" each turn. A unit it touches (except Nurgle daemons) has -1 T until the end of the turn.
+#primordial-gloom Remains in Play. The 3" template is stationary dangerous terrain. Enemies within 6" have -1 Ld and treat open ground as difficult.
+#raise-dead Place a new unit of 2D3 Risen Zombies within 12", more than 1" from enemies. It cannot charge this turn. It gives no VP.
+#rapid-regeneration Until the end of your next Start of Turn sub-phase, a friendly unit has Regeneration (5+) and Flammable.
+#ravenous-recourse Until the end of the turn, friendly units with Stupidity within 12" have +2 M.
+#rune-of-haste-and-urgency A friendly unit that is not fleeing and has already moved this phase moves again.
+#rune-of-hearth-and-home Until your next turn, dwarfs within 21" of the Anvil of Doom have Immune to Psychology.
+#rune-of-oath-and-steel Until your next turn a friendly unit re-rolls failed armour rolls. On an 11+ its armour is also improved by 1 (to 2+ at best).
+#rune-of-wrath-and-ruin 2D6 hits at S 4, AP -2.
+#sapping-blight Until your next turn the target, even in combat, has -D3 S (minimum 1). Removes other Hexes from the target.
+#shadowed-assailants An enemy fighting the caster takes 3D6 hits at S 1 with no armour or Regeneration.
+#shield-of-saphery Until the end of the turn a friendly unit has a 5+ Ward save. Removes its other Enchantments.
+#shimmering-dragon A friendly character that has not moved yet and is not fleeing has Fly (10) until the end of the turn.
+#skitterleap A friendly character on foot, even from combat, moves up to 24" away, more than 6" from enemies. It cannot move again this phase.
+#soul-eater One enemy model fighting the caster takes a hit at S 3 with Multiple Wounds (3) and no armour allowed.
+#spectral-doppelganger An enemy fighting the caster takes 2D6 hits that use the caster's profile, rules and weapon.
+#spectral-steed Remains in Play. A friendly character on foot has Ethereal and Fly (10).
+#spirit-leech Until the end of the turn the target, even in combat, has -2 Ld and cannot use its general's Leadership.
+#spirits-of-wind-and-shadow Until your next turn the target has Random Movement (D6).
+#spiritual-vortex Remains in Play. The 5" template is stationary dangerous terrain. Enemies within 8" have -1 Ld and cannot use their general's Leadership.
+#spiteful-torrent Remains in Play. The 3" template is difficult terrain that scatters D6" each turn. An enemy that moves through it, or that it moves over, takes 3D6 hits at S 2, AP -1.
+#steed-of-shadows Friendly infantry that has not moved yet and is not fleeing has Fly (12) until your next turn.
+#storm-of-ash Until your next turn, enemies within 9" of the caster have -1 to hit. A natural 6 still hits.
+#strangleroot A line 4D6" long, drawn from the caster. Every enemy on the line takes D3 hits at S 3, AP -2.
+#stream-of-corruption The flame template on an enemy fighting the caster: hits at S 3, AP -1, your own models included.
+#summon-elemental-spirit Remains in Play. The 3" template is difficult terrain that blocks line of sight and scatters D6" each turn. An enemy that moves through it, or that it moves over, takes D3+3 hits at S 4, AP -1.
+#swirling-mists Until your next turn, anyone shooting at the caster and their unit re-rolls natural 6s to hit.
+#tempest Remains in Play. The 3" template is stationary dangerous terrain. For enemies within 6", open ground is difficult and difficult terrain is dangerous.
+#the-dwellers-below A 3" template on an enemy fighting the caster that scatters D3+1": hits at S 3 with no AP.
+#the-ladys-gift Remains in Play. A friendly unit, even in combat, has Regeneration (6+), or Regeneration (5+) on a 10+.
+#the-ladys-wrath Remains in Play. The caster, their mount and their unit have +1 S and AP improved by 1.
+#the-summoning 2D6 hits at S 4, AP -1.
+#toothcracker Until the end of the turn a friendly unit has +1 T, or +2 T instead on a 10+.
+#torrent-of-filth The flame template on an enemy fighting the caster: hits at S 3, AP -2, your own models included.
+#travel-mystical-pathway A friendly unit that has not moved yet and is not fleeing moves up to 12" away, more than 6" from enemies. It cannot move again this phase.
+#tree-singing Remains in Play. Place a wood the size of a 3" template, or a 5" template on a 9+. It is dangerous terrain for enemies.
+#troll-brainz Remains in Play. The target has Stupidity and -1 Ld.
+#trollguts Until your next turn a friendly unit has Regeneration (6+), or Regeneration (5+) on an 11+.
+#unquiet-spirits 3D6 hits at S 2 with no armour allowed.
+#usekhps-incantation-of-desiccation Until the end of the turn the target has -1 S and T. Removes other Hexes from the target.
+#vanhals-danse-macabre Until your next turn a friendly unit has +D3 to M, WS or I (your choice), or to two of them on a 12+.
+#vauls-unmaking The target can be any enemy character you can see, even in a unit or in combat. A magic item of your choice carried by the target stops working for the rest of the battle.
+#veil-of-gloom Until your next turn a friendly unit has a 4+ Ward save against wounds from templates and 5+ against other wounds in the Shooting phase.
+#viletide 5D6 hits at S 1, AP -2.
+#vindictive-glare One hit at S 7 with Multiple Wounds (D3) and no armour allowed. Can be cast at an enemy in combat.
+#vortex-of-chaos Remains in Play. The 3" template is difficult terrain that scatters D6" each turn. Any unit, yours included, that moves through it, or that it moves over, takes D6+1 hits at S 3 with no AP.
+#vortex-of-darkness Remains in Play. The 3" template is difficult terrain that scatters D6" each turn. Any unit, yours included, that moves through it, or that it moves over, takes 3D6 hits at S 2 with no armour allowed.
+#walk-between-worlds Until your next turn the caster and their unit have Ethereal and Reserve Move.
+#warp-lightning D3+1 hits at S 5, AP -3.
+#wind-blast D3+3 hits at S 5, AP -1. The target must then Give Ground.
+#winds-of-chaos Mark of Chaos Undivided only. Until your next turn the target has -1 M, or -2 M on a 9+.
+#word-of-pain Until your next turn the target, even in combat, has -1 S and T.
+#the-storm-dragons-fury 2D3 hits at S 5, AP -3, Flaming. Then the target must Give Ground.

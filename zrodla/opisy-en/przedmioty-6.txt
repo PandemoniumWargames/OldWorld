@@ -1,0 +1,80 @@
+#the-sword-of-reason Killing Blow works on a natural 5 or 6.
+#the-tome-of-oppression Once per turn, instead of dispelling: both wizards roll a D6 + Toughness. If the character rolls higher or it is a tie, the spell is dispelled. The loser takes a hit at S 4, AP -1.
+#the-tricksters-pendant One use. When dispelling, roll an extra D6 and discard the lowest. If successful, the caster cannot cast any more spells this turn. Two 1s: Outclassed.
+#the-vortex-shard One use. Automatically dispels a spell and every spell that Remains in Play, yours included.
+#the-wandering-diestro +2 WS and Feint & Dodge. No weapons with Strike Last. An additional hand weapon for 3 pts.
+#the-warding-talisman 6+ Ward save.
+#the-white-cloak 5+ Ward save, or 3+ against Flaming Attacks.
+#the-white-sword A mighty two-handed sword. Infantry and chariots only.
+#the-wrath-of-xen-yang Regeneration does not work against this weapon.
+#thornspitter-stave Has separate profiles for shooting and for combat.
+#thundermace Instead of its normal attacks, one roll to hit: if successful, place a 3" template on the centre of the unit, which takes hits from this weapon.
+#tome-of-furion The wizard knows one more spell.
+#tome-of-midnight +1 to cast Daemonology, Dark Magic and Necromancy, and one more spell. At most as many spells per turn as the character's level. The character has Loner.
+#tome-of-spellcraft Once per turn, re-roll a casting roll (all the dice).
+#tome-of-the-dark-gods You may swap any number of the spells rolled for spells from the Lore of Chaos, as if the wizard had the matching Mark.
+#totem-of-eternal-war Daemons within Command range lose D3 fewer wounds from Daemonic Instability.
+#totem-of-prophecy The unit has Fear.
+#totem-of-rust Everyone within 6", your own models included, has -1 to armour rolls.
+#totem-of-wrath On a turn it charged, the unit improves its AP by 1 and re-rolls natural 1s to wound.
+#trailblazers-hatchet Once per battle, at the start of your turn: until the end of the turn the character and their unit have Move Through Cover.
+#trailblazers-hauberk Heavy armour, Move Through Cover and Scouts.
+#transcendent-healing Regeneration (5+).
+#trappings-of-nurgle 4+ armour that cannot be improved.
+#trollhide-shawl Improves armour by 1, with Regeneration (5+) and Flammable.
+#trollhide-trousers Improves armour by 1 (to 2+ at best) and gives Regeneration (5+).
+#twice-blessed-armour Full plate armour. The character casts Hammerhand as a Bound spell with Power Level 2.
+#twin-heads The wizard knows one more spell.
+#twin-tailed-wand Once per turn you may cast one of the character's spells a second time. On a miscast, instead of using the table, the character suffers D3 wounds with no armour or Regeneration.
+#uncanny-senses +1 I (not for the mount).
+#unnatural-fortitude Models without heavy or full plate armour have +1 T.
+#valorous-standard For a Break test the unit rolls 3D6 and discards the highest.
+#vauls-wrath Once per battle, if the shooter has not moved, it shoots like a bolt thrower (Through & Through).
+#venom-of-the-firefly-frog In combat, attacks with non-magical weapons have Poisoned Attacks and Flaming Attacks (not for the mount).
+#vermilion-quills One use. In one Combat phase, re-roll failed rolls to hit and to wound.
+#vial-of-lammasu-blood One use. Automatically dispels a spell (but not a perfect invocation).
+#virtue-of-audacity Re-rolls failed rolls to hit against enemies with a higher WS.
+#virtue-of-confidence The model always issues and accepts challenges, and in a challenge re-rolls failed rolls to hit.
+#virtue-of-discipline The character and their unit can march within 8" of an enemy without a Leadership test.
+#virtue-of-duty +1 to the combat result while the general is alive. The character cannot be the general or join a unit.
+#virtue-of-empathy The character can join a unit with Peasantry.
+#virtue-of-heroism Without a magic weapon the character has Killing Blow and Monster Slayer.
+#virtue-of-knightly-temper On a turn it charged, Extra Attacks (+D3) and Hatred (all enemies).
+#virtue-of-noble-disdain In the first round of combat, re-rolls failed rolls to hit against enemies with missile weapons.
+#virtue-of-purity The character always has the Blessings of the Lady and a 5+ Ward save, even without praying.
+#virtue-of-stoicism The character and their unit re-roll Break tests.
+#virtue-of-the-ideal +1 WS, I, A and Ld. The character cannot be the general or join a unit.
+#virtue-of-the-impetuous-knight Impetuous. The character and their unit have +3" maximum charge range and +D3 to the charge roll.
+#virtue-of-the-joust Re-rolls failed rolls to wound with a lance.
+#virtue-of-the-penitent The character is Unbreakable but cannot join a unit.
+#vitriolic-totem The unit has Poisoned Attacks.
+#von-carstein-ring One use. When the last wound would be lost, on a 2+ the vampire does not lose it.
+#von-trickschottes-wondrous-arquebus No penalty for long range. City-state of Nuln only.
+#waaagh-banner Maximum charge range +3" and +D3 to the charge roll.
+#wailing-arrow One use. A shot from an Asrai longbow. An unsaved wound forces a Panic test, as if from heavy casualties.
+#wand-of-jet +1 to cast and dispel. Any natural double destroys the item.
+#wand-of-wych-elm Once per turn, within 3" of a wood, re-roll a failed casting roll.
+#wandering-deliberations The Slann knows four signature spells from lores of your choice instead of random spells. One can be swapped for a spell from the Lore of Lustria.
+#war-banner +1 to the combat result.
+#warden-of-saphery Cannot have a mount. Sword of Hoeth for free. Has Deflect Shots, Ithilmar Armour and Killing Blow.
+#warding-splint Heavy armour that a Liche Priest can cast spells in, and a 5+ Ward save.
+#warp-condenser Dispel range +3", +1 to cast Magic Missiles and a re-roll on the Miscast table.
+#warpstone-amulet 4+ Ward save against non-magical attacks.
+#warpstone-armour Heavy armour that a wizard can cast spells in.
+#warpstone-tokens One use, up to three per wizard. Used before casting a spell, a token adds D3 to the result, but a natural 1 costs 1 W.
+#warriors-rune The model has +1 WS.
+#weeping-blade A poisoned blade: each wound takes D3 W.
+#whip-of-agony A wounded enemy has -1 T for the rest of the battle.
+#wild-rider-kindred Must ride an Elven Steed or a Great Stag and can only wear light armour. Has Counter Charge, Frenzy, Furious Charge and Talismanic Tattoos.
+#wilderness-map Re-roll the D6 on the Wilderness Terrain table.
+#will-of-tzeentch Once per round, re-roll any one D6.
+#winged-horror Fly (8) and Swiftstride.
+#witch-hunters-ward Magic Resistance (-2). Once per battle, re-roll one failed armour roll.
+#wizards-familiar +1 to dispel.
+#wizards-staff +1 to cast Assailments and Magic Missiles.
+#wizarding-hat The bearer is a level 1 wizard with one random spell from a lore of your choice, but has Stupidity.
+#wollopas-one-hit-wunda One use. The S 10 profile only works in a single, first round of combat. Otherwise it is a magic hand weapon.
+#woodsmans-axe An axe: +3 S and AP -4. Chracian Warhost only.
+#wraithstone Enemies within 6" have -1 Ld while the character is not fleeing.
+#wyrdstone-shard One use. +1 to one casting or dispel roll.
+#wyrmbreath-vial A Breath Weapon with one use. Bretonnian Exiles only.

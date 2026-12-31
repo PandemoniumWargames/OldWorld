@@ -1,0 +1,235 @@
+#crown-of-antlers Armour Bane (1) and Impact Hits (D3) with AP -2.
+#soporific-musk Enemies fighting the model cannot use Strike First, and all others have Strike Last.
+#favour-of-the-gods One use. Re-roll the D6 on the Gaze of the Gods table.
+#eadbuttin-at Impact Hits (1) with AP -2.
+#a-befuddlement-of-mischiefs In combat, one enemy unit touching the model has -1 WS and -1 I.
+#a-blight-of-terrors The character and their unit have Terror.
+#a-lamentation-of-despairs Enemies within 6" have -1 Ld for Fear, Panic and Terror tests, as long as the character is not fleeing.
+#a-murder-of-spites At the start of combat, one enemy takes D3 hits at S 2, AP -1.
+#a-muster-of-malevolents An enemy hit by this character's Asrai longbow also takes D3 hits at S 2 with no AP and Armour Bane (1).
+#a-resplendence-of-luminescents The character and their unit have Magical Attacks.
+#acid-ichor For each wound lost in a challenge, the opponent takes a hit at S 4, AP -2.
+#aether-blade Armour does not work against wounds from the daemon's hand weapon (Ward and Regeneration do).
+#alchemists-mask Casts Plague of Rust as a Bound spell with Power Level 1.
+#allure-of-slaanesh Before attacking the model in combat, an enemy takes a Leadership test. If it fails, it only hits on a natural 6.
+#amulet-of-spell-attraction Once per turn, when a Magic Missile or Hex targets a unit within Command range, pass a Leadership test to make this character the target instead.
+#amulet-of-the-serpent The character and their unit have Poisoned Attacks.
+#amulet-of-the-tempest Enemy wizards within 9" do not add their level when casting spells.
+#an-annoyance-of-netlings An opponent in a challenge has -1 to hit.
+#annulian-crystal Once per turn, after casting a spell, you may swap it for a new random one.
+#anointed-armour Heavy armour. With the Blessing of the Lady, Killing Blow and Multiple Wounds only take 1 W.
+#anointed-of-asuryan Can only ride a phoenix and may take a ceremonial halberd for free. Has Blessings of Asuryan, Fear and Witness to Destiny, and Veteran instead of Valour of Ages.
+#antlers-of-the-great-hunt On a warhorse, the character and their unit have Move Through Cover.
+#arcane-familiar The wizard knows spells from two lores instead of one. Roll for each lore separately.
+#arch-lightning-rod One use. In the Command sub-phase, out of combat, pass a test on the bearer's own Leadership: until your next turn enemies cannot use Fly.
+#ariels-favour Magic Resistance (-2).
+#armour-of-bazherak-the-cruel Full plate armour, Immune to Psychology and Magic Resistance (-2).
+#armour-of-caledor Full plate armour and a 5+ Ward save.
+#armour-of-dark-faith Light armour that re-rolls failed armour rolls. The re-roll is lost once the first wound is suffered.
+#armour-of-destiny Heavy armour and a 4+ Ward save.
+#armour-of-fortune Heavy armour and a 6+ Ward save. Killing Blow only takes 1 W, and armour and Regeneration work against it.
+#armour-of-khorne Heavy armour and a 5+ Ward save.
+#armour-of-meteoric-iron 5+ armour that nothing can improve or worsen (AP included).
+#armour-of-mork Heavy armour and Magic Resistance (-2).
+#armour-of-silvered-steel 3+ armour that cannot be improved.
+#armour-of-stars Heavy armour. Killing Blow only takes 1 W, and armour and Regeneration work against it.
+#armour-of-tarnus Light armour for a wizard, with no penalty to casting, and a 5+ Ward save.
+#armour-of-the-ages Light armour. Enemies re-roll successful rolls to wound this character.
+#armour-of-the-damned Full plate armour. In combat, enemies re-roll successful rolls to hit this character.
+#ashen-banner Anyone shooting at the unit has -1 to hit.
+#aspect-of-the-bear +1 S and +1 T.
+#aspect-of-the-boar Impact Hits (1), and AP improved by 1 on a turn it charged.
+#aspect-of-the-cat Armour Bane (1) and re-rolls failed rolls to hit in a challenge.
+#aspect-of-the-hound The character and their unit re-roll natural 1s to hit in combat.
+#asyendis-bane Works like an Asrai longbow. Re-roll one failed roll to hit, but if it misses again the shooter takes a hit at S 3 with no AP.
+#aura-of-pain Once per battle, at the start of combat, one enemy takes D6 hits at S 3 with no armour or Regeneration.
+#aura-of-quetzl Enemies attacking the character in combat have -1 to hit.
+#axe-of-khorne A two-handed axe with Killing Blow.
+#axe-of-men After killing an enemy character or champion in a challenge, the bearer has Terror for the rest of the battle.
+#backstabbers-blade When fighting an enemy's flank, re-rolls failed rolls to wound; in the rear, re-rolls failed rolls to hit and to wound.
+#banner-of-acquiescence One enemy fighting the unit has -D3 WS and I (minimum 1).
+#banner-of-arcane-protection The unit has Magic Resistance (-3), and friendly units within 6" have Magic Resistance (-1).
+#banner-of-balance In this combat neither the enemies nor the unit with the banner can re-roll to hit or to wound.
+#banner-of-chalons An enemy charged by the unit cannot Stand & Shoot.
+#banner-of-change At the start of the Combat phase, one enemy in the combat takes 3D6 hits at S 2 with no AP.
+#banner-of-confidence The unit has no -1 to hit penalty when it uses Stand & Shoot.
+#banner-of-discord The unit has Magic Resistance (-3), and friendly units within 6" have Magic Resistance (-1).
+#banner-of-duty Re-rolls failed Rally tests.
+#banner-of-ellyrion The unit has Move Through Cover.
+#banner-of-har-ganeth The unit's combat weapons improve their AP by 1.
+#banner-of-honourable-warfare In the first round of combat against an enemy armed with missile weapons, the unit re-rolls failed rolls to hit.
+#banner-of-iron-resolve The unit is Stubborn.
+#banner-of-midsummers-eve The unit has Ignores Cover.
+#banner-of-nagarythe The unit is Stubborn and has +1 to its combat result.
+#banner-of-outrage Re-rolls its Primal Fury test.
+#banner-of-rage The unit has Frenzy, which it cannot lose.
+#banner-of-renown One use. +1 to the combat result.
+#banner-of-resilience The unit has +1 T.
+#banner-of-springtide The unit has Quick Shot.
+#banner-of-swirling-wind Anyone shooting at the unit has -1 to hit.
+#banner-of-the-barrows In combat the unit always hits on a 3+, whatever the target's WS.
+#banner-of-the-bastion The unit has Shieldwall.
+#banner-of-the-baying-hound The unit has Vanguard. Heralds of Darkness only.
+#banner-of-the-dark-powers The unit has Magic Resistance (-3).
+#banner-of-the-desert-winds An infantry unit has Vanguard and Reserve Move.
+#banner-of-the-dragons-wrath The unit has Flaming Attacks and Impact Hits (1).
+#banner-of-the-eternal-queen +1 to the combat result when within 6" of a wood.
+#banner-of-the-gods The unit ignores all negative Leadership modifiers.
+#banner-of-the-hunter-king The unit has Vanguard.
+#banner-of-the-knights-panther The unit is Unbreakable.
+#banner-of-the-ladys-grace The unit ignores all negative Leadership modifiers.
+#banner-of-the-steadfast After losing, an infantry unit can Fall Back in Good Order even if the winner has more than twice its Unit Strength.
+#banner-of-the-warped-moon One use. In the Command sub-phase, out of combat, pass a test on the bearer's own Leadership: until your next turn enemies cannot use Fly.
+#banner-of-the-wild-hunt +1 to the combat result and re-rolls its pursuit roll.
+#banner-of-the-wildwood The unit has Fear, or Terror if it already had Fear.
+#banner-of-the-wildz The unit has Move Through Cover.
+#banner-of-the-zealous-knight The unit has Vanguard. Bretonnian Exiles only.
+#banner-of-unholy-victory +D3 to the combat result.
+#banner-of-verminous-scurrying The unit has Swiftstride.
+#barrow-dirt A Breath Weapon with one use. After using it the bearer takes an Initiative test; if they fail, they may be hit themselves.
+#battle-banner +D3 to the combat result.
+#battle-hunger Infantry: maximum charge range +2" and +D3 to charge and pursuit rolls.
+#battleaxe-of-the-last-big-waaagh Extra Attacks (+D6). On a 6 the extra attacks are lost for good after this Combat phase.
+#beast-reaver Harald re-rolls failed rolls to wound against Beastmen.
+#beastkiller Once per turn, re-roll one failed roll to wound a Large Target.
+#becalming-cogitation Once per turn the Slann re-rolls one dice when dispelling. Dispel range +3".
+#becalming-orb One use. A Bound spell with Power Level 1, 8+: until your next turn, enemy wizards within 15" need 2 more to cast their spells.
+#bedazzling-helm Improves armour by 1 (to 2+ at best), and enemies have -1 to hit in combat.
+#beguile Before attacking the vampire in combat, an enemy takes a Leadership test. If it fails, it only hits on a natural 6.
+#berserker-blade The bearer has Impetuous.
+#big-boss-at In the Command sub-phase, out of combat, pass a test on the character's own Leadership: until your next turn they and their unit are Unbreakable.
+#black-dragon-egg One use. Eaten in the Command sub-phase, it gives the character T 6 and noxious breath until the end of the turn.
+#black-hammer-of-hashut Also has Killing Blow against Flammable targets.
+#black-staff When casting, roll an extra D6 and discard the lowest. Two 1s on any of the dice are a miscast.
+#blade-of-antarhak For each wound caused with this weapon the bearer recovers 1 W.
+#blade-of-nurglitch A wounded enemy takes a Toughness test. If it fails, it has -1 T for the rest of the battle.
+#blade-of-revered-tzunki Armour and Ward saves do not work (Regeneration does).
+#blade-of-sea-gold A magic hand weapon. Sea Guard Garrison only.
+#blade-of-silvered-steel The Undead have no armour or Regeneration against it. Knightly Order only.
+#blades-of-loec Re-rolls failed rolls to wound.
+#blasted-standard The unit re-rolls natural 1s for its armour against shooting.
+#blessings-of-the-ash Improves Regeneration by 1. Enemies attacking the character re-roll natural 6s to hit.
+#blessings-of-the-oak Armoured Hide (1). Killing Blow, Monster Slayer and Multiple Wounds only take 1 W.
+#blessings-of-the-willow Magic Resistance (-2) and a 5+ Ward save against Magical Attacks.
+#blessings-of-the-yew The first time the character would lose their last wound, roll a D6. 1: they are slain. 2–5: they stay on 1 W. 6: they recover D3 W.
+#blight-tipped-arrows One use. A wounded model takes a Toughness test each turn and suffers a wound if it fails, with no armour or Regeneration.
+#blood-armour 5+ armour, improved by 1 for each unsaved wound caused (to 2+ at best).
+#blood-drinker If it causes an unsaved wound in the Combat phase, the bearer recovers 1 W.
+#blood-of-caledor Must ride a barded steed or a dragon. +1 WS, free full plate armour, Dragon Armour and Impetuous.
+#blood-of-the-shadowgave One use. Instead of rolling, you dispel a spell automatically (but not a perfect invocation).
+#bloodcleaver If it causes an unsaved wound in the Combat phase, the bearer recovers 1 W.
+#bloodskull-pendant Instead of attacking: one hit at S 8, AP -1 with Killing Blow on every enemy it touches.
+#bog-wood-staff For each wound caused with it Ogdruz recovers 1 W.
+#book-of-ashur Dispel range +3" and +1 to cast and dispel, unless a natural double is rolled.
+#bow-of-loren Works like an Asrai longbow. Makes as many shots as the bearer's Attacks, with no penalty for multiple shots.
+#bow-of-the-seafarer Works like the Bow of Avelorn. Shoots like a bolt thrower (Through & Through).
+#brass-orb One use. Thrown instead of attacking at a chosen model in the combat. If hit, it takes an Initiative test and is slain if it fails.
+#brazen-collar Magic Resistance (-2).
+#brazen-will The unit has Magic Resistance (-1).
+#breath-of-hashut A Breath Weapon with one use.
+#bull-standard The unit re-rolls failed rolls to wound from Impact Hits.
+#burning-blade A hand weapon with flaming, magical attacks.
+#buzgobs-knobbly-staff Once per turn, re-roll a casting roll.
+#cackling-blade Extra Attacks (+D6). On a 6 the bearer loses 1 W.
+#cacophonous-dirge Enemy musicians within 18" have no effect.
+#cannibal-totem The unit has Regeneration (5+), but only rolls one D6 when pursuing.
+#cathayan-jet-pendant 6+ Ward save against Magic Missiles, Magical Vortexes and Assailments.
+#cautious-shield Shield. At the start of combat you may hold it in both hands: armour improves by 3, but Attacks drop to 0.
+#chalice-of-brionne Enemy characters within Command range have -2 Ld for tests needed to use rules and items.
+#chalice-of-dark-rain One use. In the Command sub-phase, out of combat: until your next turn enemy missile weapons have half range and enemy war machines cannot shoot.
+#chaos-runesword The bearer has +1 WS and +1 I.
+#charmed-shield Shield. Once per battle, a 5+ Ward save against one wound.
+#chayal Re-rolls natural 1s to hit in combat.
+#chieftains-blade +1 to hit in a challenge. Wolves of the Sea only.
+#chracian-hunter Can only ride a White Lion Chariot and may take a Chracian great blade for free. Has Lion Cloak, Move Through Cover and Stubborn.
+#circlet-of-atrazar +1 W, and also +1 T on foot or on horseback.
+#cloak-of-feathers Fly (10) and Swiftstride.
+#cloak-of-isha 5+ Ward save. At the start of your turn Orion recovers 1 W on a 5+.
+#cloak-of-mist-and-shadows The character has Ethereal.
+#cloak-of-po-mei Besides their own spells they know all three from the Lore of Yin or the Lore of Yang. They can cast at most as many spells per turn as their level.
+#cloak-of-the-dunes Fly (9). An enemy the character flies over in Remaining Moves takes D6 hits at S 2, AP -1.
+#cloak-of-tumbling-leaves Light armour, Fly (10) and Swiftstride, but the character cannot join a unit.
+#clockwork-compass One use. Automatically dispels a spell and every spell that Remains in Play, yours included.
+#cold-blooded-banner One use. For a Leadership test (Break tests included), roll an extra D6 and discard the highest.
+#collar-of-khorne Improves Magic Resistance by 1.
+#collar-of-shapesh One use. When the last wound is lost, on a 4+ a friendly model within Command range dies instead of this character.
+#conquerors-tapestry A banner captured by the unit is worth 100 VP.
+#cornucopia-of-corpulence At the start of combat, enemies touching the model take a Toughness test. They lose 1 W if they fail.
+#crimson-armour-of-dargan Heavy armour. Multiple Wounds only takes 1 W.
+#crook-and-flail-of-radiance A two-handed weapon for a Tomb King or Prince: strikes first and gives extra attacks.
+#crown-of-everlasting-conquest Regeneration (5+).
+#crown-of-horns-beastmen The character and their unit are Stubborn.
+#crown-of-jade 4+ Ward save against Magic Missiles, Magical Vortexes and Assailments.
+#crown-of-kings In the Command sub-phase, out of combat, pass a Leadership test: one skeleton unit (infantry, archers or cavalry) within Command range recovers D3+1 W.
+#crown-of-the-damned 4+ Ward save, but the character has Stupidity.
+#crude-canopics Any natural double when dispelling (except a double 1) dispels the spell. Double 1: roll twice on the Miscast table.
+#crusaders-clarion On a turn they charged, the mounts of the character and their unit have +1 S. Errantry Crusade only.
+#crusaders-lance A lance; it only works on a turn it charged. Errantry Crusade only.
+#crusaders-tapestry The unit has Frenzy. Errantry Crusade only.
+#crystal-ball Once per turn an enemy must re-roll one roll to hit or to wound a friendly character within Command range.
+#crystal-of-kunlan 5+ Ward save. On a natural 6 for this roll, every enemy touching the model takes a hit at S 3 with no AP, Flaming.
+#cube-of-darkness One use. Automatically dispels a spell and every spell that Remains in Play, yours included.
+#cupped-hands-of-the-old-ones On a miscast, roll a D6: on a 2+, instead of using the table, place a 3" template on an enemy character: hits at S 6, AP -2.
+#curse-of-the-revenant The vampire has +1 W.
+#curse-weaver-wand +1 to cast Hexes.
+#da-akrit-axe Re-rolls failed rolls to hit. The Strength bonus only works against enemies charged this turn.
+#da-angry-ladz-flag The unit has Frenzy.
+#da-banner-of-butchery The unit has +1 S on a turn it charged.
+#da-banner-of-da-nomadz When charging, fleeing and pursuing, the unit re-rolls dice showing a natural 1.
+#da-boss-trophy-rack On a turn they charged, Kiknik and his Wolf Riders have Fear and +1 to their combat result.
+#da-hags-brew The shaman can also know spells from the Lore of Troll Magic.
+#da-skull-smasha Two profiles: hammer or pick. Choose at the start of combat.
+#da-spider-banner The unit has Poisoned Attacks; if it already had them, they wound automatically on a natural 5 or 6.
+#da-thinkin-orcs-at +1 I. The character and their unit do not have Impetuous.
+#daemon-flask One use. In the Command sub-phase all enemies within Command range take a Panic test.
+#daemon-heart When dispelling, the character's level counts as 1 higher than the caster's (or than the spell's Power Level).
+#daemon-blooded-steed The mount has +1 M, S and A, but also Impetuous.
+#daemon-flesh A 2 to wound never wounds this character.
+#daemon-forged-barding On a turn they charged, the mounts of the character and their unit have +1 A. Heralds of Darkness only.
+#daemon-slayer-scars The character has Terror.
+#daemonic-familiar Enemies fighting the character have their Ward and Regeneration worsened by 1 (to 6+ at worst).
+#daemonic-platemail Full plate armour, +1 T and +1 I.
+#daemonic-robes A 2 to wound never wounds this character.
+#daemonsword Every natural 1 to hit strikes the bearer's own unit, or the bearer if they are alone.
+#dagger-of-malice Gives Frenzy, which cannot be lost.
+#dagger-of-the-dark-pantheon Each wound caused gives +1 to the next casting or dispel roll.
+#daiths-reaper Enemies re-roll successful armour rolls against this weapon.
+#dark-acolyte The vampire has Invocation of Nehek and uses it as a level 1 wizard.
+#dark-heart One use. Recovers 1 W in the Command sub-phase.
+#dark-hearts When a unit with this rule is on the winning side, the losers have -1 Ld for the Break test. Does not affect Terror or Immune to Psychology.
+#dark-majesty Enemies within Command range have -1 Ld for Fear and Terror tests.
+#dark-maul A wounded enemy takes a Strength test. If it fails, it loses another 1 W.
+#dawnstone Re-rolls natural 1s for armour.
+#dead-ard-armour Full plate armour and +1 T.
+#death-globe One use. Target a specific model. If it hits, place a 3" template: models under it take an Initiative test and lose 1 W if they fail.
+#death-mask-of-kharnutt The character has Terror.
+#deathcheater Once per battle an enemy must re-roll one roll to wound this character.
+#deepwood-sphere When an enemy wizard within 6" of a wood casts a spell, you may choose not to dispel: the spell works, but the wizard takes D3 hits at S 4, AP -1. Not in combat.
+#destroyer-of-eternities Instead of its normal attacks, it can cause D6 automatic hits on a unit with this weapon.
+#diabolic-splendour Anyone shooting at the character and their unit has -1 to hit.
+#diadem-of-power +1 to cast Magical Vortexes, Magic Missiles and Assailments. Errantry Crusade only.
+#diestros-blade The bearer has +1 I.
+#dispel-scroll One use. When dispelling, roll an extra D6 and discard the lowest. Two 1s on any of the dice: Outclassed.
+#doom-totem Enemies that can see this model have -1 Ld.
+#dragon-bow A bow with the strength of a bolt thrower. For Empire commanders only.
+#dragon-helm Improves armour by 1 (to 2+ at best) and gives a 6+ Ward save against Flaming Attacks.
+#dragon-slaying-sword A sword with Monster Slayer.
+#dragons-eye-banner When an enemy spell targets the unit, on a 4+ the enemy must choose another target. If there is none, the spell is not cast.
+#dragonblade Has a Rune of Fury and a Grudge Rune.
+#dragonhide-banner The unit re-rolls natural 1s to hit and has Flaming Attacks.
+#dragonhide-cloak The AP of non-magical weapons is worsened by 2 against Sir Cecil. Killing Blow and Multiple Wounds only take 1 W from him. 3+ Ward save against Flaming Attacks.
+#drakenhof-banner Improves the unit's Regeneration by 1.
+#dreadlance A lance; it only works on a turn it charged. Re-rolls failed rolls to hit.
+#dwarf-hide-banner The unit has Hatred (Dwarfs) and is Stubborn.
+#earthing-rod One use. Re-roll a result on the Miscast table.
+#effigy-of-mork Enemies attacking the character in combat have -1 to hit.
+#elixir-of-power One use. In the Command sub-phase: until your next turn +1 S, A and I, after which the character loses 1 W.
+#enchanted-almanack Re-roll the D6 on the Chaos of War table.
+#enchanted-rune The weapon has Magical Attacks.
+#enchanted-shield Shield and a 6+ Ward save against non-magical attacks.
+#enchanting-aura Enemies fighting the character cannot use Strike First, and all others have Strike Last.
+#enhanced-reflexes In combat with a single hand weapon the unit has +2 I. Does not work with other weapons or on a mount.
+#enkhils-kanopi One use. In the Command sub-phase, out of combat, pass a test on the bearer's own Leadership: all spells that Remain in Play end, yours included.
+#enrapturing-gaze Enemies fighting the model cannot use their general's Leadership.
+#errantry-banner The unit has +1 S on a turn it charged, but also has Impetuous all the time.
+#eternal-kindred The character and their unit re-roll natural 1s to hit in combat, and also failed rolls to wound when within 6" of a special feature.

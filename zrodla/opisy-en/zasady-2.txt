@@ -1,0 +1,77 @@
+#close-order The unit can stand in a tight formation: ranks and files, all facing the same way. When its front is at least as wide as it is deep (Combat Order), it counts its Rank Bonus, and with Unit Strength 10 or more also +1 to the combat result. A deeper formation is a Marching Column.
+#open-order The unit can stand in looser ranks. Difficult and dangerous terrain does not make it Disrupted, and after moving in Remaining Moves, if it has not marched, it can turn by up to 90°. It counts Rank Bonus as normal, but without the +1 for Close Order.
+#skirmishers The unit can stand spread out. It sees, charges and shoots all around (360°), has no flanks or rear, and each model moves freely. Shooting at a unit made up of models with Unit Strength 1 has -1 to hit. No Rank Bonus, and it does not cause Disrupted.
+#lance-formation The unit can stand in a wedge: 1 model in front, 2 in the second rank, 3 in the third and so on. In combat all models on the outside of the wedge fight. +1 Rank Bonus for each rank with enough models and +1 to the combat result with Unit Strength 5 or more. A wedge cannot turn, but can wheel and reform.
+#strike-the-runes The Anvil of Doom casts runes as Bound spells with Power Level 2. Oath & Steel (8+/11+, 24"): re-roll armour, and on 11+ armour is also improved by 1. Hearth & Home (8+): dwarfs within 21" have Immune to Psychology. Haste & Urgency (10+, 24"): a friendly unit moves once more. Wrath & Ruin (9+, 27"): 2D6 hits at S 4, AP -2.
+#vortex-of-souls The Casket of Souls casts Bound spells with Power Level 2. Light of Death (7+, 36"): the target takes a Leadership test and suffers D3 hits at S 3, AP -1, or if it fails D6+3 hits at S 6 with Multiple Wounds (2) and no armour or Regeneration. Light of Protection (8+, Remains in Play): friendly units within 18" have a 6+ Ward save, and enemies have -1 to hit them.
+#gifts-of-khaine A Death Hag chooses one gift. Cry of War: enemies within her Command range have -1 Ld. Rune of Khaine: +D3 attacks. Witchbrew: she and her unit cannot lose Frenzy.
+#abominable-attacks Instead of normal attacks choose one. Feed: one model it is touching, if hit, takes D3 wounds with no armour allowed. Avalanche of Flesh: a 3" template on the centre of an enemy unit, hits at the model's S, AP -2.
+#mastery-of-the-storm-winds Miao Ying can swap up to two rolled spells for spells from the Lore of Yang, the Lore of Yin, a signature spell or The Storm Dragon's Fury (10+, 18": 2D3 hits at S 5, AP -3, Flaming, and the target must Give Ground).
+#deploying-weapon-teams You deploy a Weapon Team together with the unit it was bought for, within 3" of it.
+#weapon-team-leadership Within 3" of its unit, the Weapon Team adds that unit's Rank Bonus to its Leadership (maximum 10).
+#targeting-weapon-teams Within 3" of its unit (at least 5 models, not fleeing) a Weapon Team cannot be the target of shooting or spells, unless it is the closest.
+#safe-from-harm For each hit from shooting roll a D6: on a 1–4 a Rat Ogre is hit, on a 5+ a Packmaster. In combat the enemy chooses a target among the models it touches.
+#crushing-bulk Stomp Attacks have AP -1. A unit that took Impact Hits takes a Leadership test; if it fails, it is Disrupted until the end of the Combat phase.
+#zzzzap At the end of every Shooting phase place up to three 3" templates within 6" of the model, each scattering D6". Hits (friends too) have a strength from the Artillery dice and AP -2. Misfire: the template disappears and the Doom Wheel loses 1 W.
+#the-hunger After a Combat phase in which the character caused an unsaved wound, on a 6 on a D6 they recover 1 W. When pursuing they roll only one D6 (together with their unit).
+#the-newly-dead Raising the dead can take the unit above its starting size, but not above its maximum size.
+#accursed-weapons This model's hand weapon has AP -1 and Magical Attacks.
+#daemonic-charge Impact Hits have AP -2.
+#running-with-the-pack A Hunter in a unit of Sabretusks has Swiftstride, and the Sabretusks lose Impetuous while he is with them.
+#blessings-of-the-volcano-god 4+ Ward save against wounds from Flaming Attacks.
+#traps-and-snares An enemy that ends its charge touching this model takes a Dangerous Terrain test.
+#mournfang-charge Impact Hits have AP -1 and Armour Bane (1).
+#ravenous-hunger A Gorger can re-roll its charge roll.
+#guardians A hit from shooting on a Slann within 3" of the unit can be transferred to the Temple Guard on a 2+. Within the Slann's Command range every Temple Guard can issue and accept challenges.
+#drop-rocks Once per battle, when flying over an enemy that is not in combat in Remaining Moves, the unit deals it D3 hits at S 4 with no AP for each model.
+#toad-rage Before the battle place one toad marker on an enemy unit for each unit of Ripperdactyl Riders. When fighting a marked target, Ripperdactyls have +1 attack and re-roll natural 1s to hit.
+#primeval-roar Once per battle, in the Command sub-phase, pass a test on the model's own Leadership. Then Lizardmen within 7" have Furious Charge until the end of the turn.
+#blazing-body At the start of the Combat phase every model touching it (friend or foe, without this rule) takes a hit at S 3 with no AP, Flaming. These wounds do not count towards the combat result.
+#carriage-hauler Up to two war machines with Steam Carriage standing within 8" behind the model can move together with it. If it did not use Lumbering Destruction or charge, the machines count as not having moved.
+#forsaken-by-khorne The unit has Hatred (all enemies).
+#forsaken-by-nurgle The unit has Fear.
+#forsaken-by-slaanesh The unit has Swiftstride.
+#forsaken-by-tzeentch The unit has Magic Resistance (-3).
+#the-origins-of-the-infamous Characters in Renegade Crowns can buy an Infamous Origin, which gives extra options to some units.
+#oi-watch-dis Once per battle, in the Command sub-phase, an Orc Mob or Boar Boy Mob takes +1 to wound until the end of the turn. Enemies fighting it then have +1 to hit.
+#discipline-of-the-dragon Once per battle, in the Command sub-phase, a Sky Lantern takes a Leadership test and chooses a strategy for Cathay within 12" until your next turn: Stubborn (and Stubborn becomes Unbreakable); infantry and cavalry are not wounded by a roll of 2; or regular infantry has +1 M and re-rolls charge, flee and pursuit.
+#chracian-pride Chracian Warhost characters can only choose the Shadow Stalker, Chracian Hunter or Pure of Heart honour. A Chieftain counts as a Chracian Hunter for joining White Lions.
+#chaotic-cults A Marauder unit can belong to one cult instead of having a Mark of Chaos. A character with any Mark can join a unit of any cult.
+#from-the-wilds One Slayer unit with Unit Strength up to 10 can have Ambushers and Skirmishers for +1 pt per model.
+#collapse-and-burn Once per battle, at the start of your turn, you may try to destroy a Treasure Trove: on a 3+ it disappears, and the unit controlling it takes D3 hits at S 3, AP -1.
+#chieftains-of-the-hunter-king Wood Elf Nobles can have Talismanic Tattoos for 10 pts per model.
+#ancestral-fury On a turn it charged at least 3" or made a follow up, the unit has +1 S.
+#grind-them-down Within the general's Command range chariots may re-roll the number of Impact Hits.
+#dynastic-rulers A Tomb Kings army can belong to one of six dynasties. It gives characters an extra rule but restricts the choice of units.
+#bloodshed-and-butchery Doombulls, Gorebulls, Minotaur Herds and Gor Herds have Impetuous.
+#acts-of-gallantry Within 12" of a model with the Questing Vow that is not fleeing, a Grail Reliquae unit has Immune to Psychology and Unbreakable.
+#cunning-hunters Goblin Wolf Rider Mobs can have Ambushers for +1 pt per model, and goblin bosses and shamans on wolves for +10 pts.
+#banished-lords Barons and paladins cannot have the Grail Vow. The listed characters and units can swap the Knight's Vow for the Exile's Vow for free.
+#battle-wizards Liche Priests can also know spells from Battle Magic and Dark Magic.
+#an-unholy-union Within 6" of each other, Warriors of Chaos units re-roll natural 1s to hit and Beastmen natural 1s to wound. Both may also reduce their flee roll by 1. Does not apply to characters.
+#chaos-rewards A table of Chaos gifts for narrative games and campaigns: you develop a champion with three 2D6 rolls before the battle. Not intended for Matched Play.
+#horn-of-isha Once per battle, in the Command sub-phase, pass a test on the character's own Leadership. Then until your next turn the character and their unit have +1 to hit and to wound.
+#flee-to-safety A baggage wagon that reaches the table edge in the opponent's deployment zone leaves the table as saved, not destroyed.
+#cathayan-black-powder A unit's first shot with a handgun, pistol, brace of pistols, repeater handgun or repeater pistol has +3" range.
+#bellowers-and-musicians A Bellower is the ogres' musician. In the game it works like a normal musician.
+#big-guns-know-no-fear An Empire Engineer and their unit have Immune to Psychology while there is a friendly war machine within the Engineer's Command range.
+#warriors-of-the-field Peasant Levy are not Disrupted in difficult and dangerous terrain. One unit per 1000 pts can have Move Through Cover for 20 pts.
+#entrenched-position During deployment you entrench one war machine for each Empire Engineer. It is in partial cover and defends a low obstacle until it moves.
+#hit-em-fast-and-hit-em-ard Orcs on boars have Impact Hits (1) at the boar's strength and AP -1. One Boar Boyz Mob per 1000 pts can have Vanguard for +1 pt per model.
+#campaign-yeomen One Men-At-Arms unit can be upgraded for +1 pt per model: WS 3 and Veteran.
+#the-mercenary-hosts For each character with Might of Miragliano, one Sellsword Infantry unit can become heavy infantry and have Phalanx for 10 pts.
+#the-language-of-the-priests The general must be a Tomb King or Tomb Prince. For 35 pts he can have Arise! and be a level 1 wizard with Necromancy (and the Hierophant). He can cast spells in armour.
+#for-the-dark-gods A character who kills an opponent in a challenge immediately rolls on the Gaze of the Gods table. Once per battle the general may re-roll such a roll.
+#mercenary-handgun-drill Once per battle each unit of State Missile Troops can shoot with one extra rank.
+#praising-the-gods Once per battle, in the Command sub-phase, a unit with a cult takes a Leadership test. If passed, it has its cult's bonus until your next turn: Bloodied Hound +1 WS, Carrion Crow +1 T, Slithering Serpent Poisoned Attacks, Fell Raptor a 6+ Ward save against non-magical attacks.
+#look-snorri-trolls After deployment, before Scouts and Vanguard, Slayers and Brotherhood of Grimnir move D3+1" (without marching).
+#big-stabbas The whole unit (not each model) has Impact Hits (D3).
+#oathstone This character's challenge cannot be refused. They and their unit automatically pass Panic tests, but cannot flee from a charge.
+#khemri-the-first-dynasty Tomb Kings and Princes have +1 WS, +1 I and the AP of their non-magical weapons improved by 1. The monarch cannot refuse a challenge.
+#gorefeast For each wound the enemy loses to this model's Impact Hits, roll a D6. On a 6 the model recovers 1 W.
+#flaming-arrows Empire Archers can have Flaming Attacks for their bows for 0.5 pts per model.
+#riches-and-heirlooms Characters can spend 25 pts more on runes, and so can units on banner runes (except Royal Clan Warriors).
+#devotees-of-ruin You choose one god for the whole army. Models with a Mark or a cult must have that god's Mark, its cult or the Mark of Chaos Undivided.
+#finest-charioteers Up to two Skeleton Chariots units can be upgraded for +6 pts per model: I 3, Regeneration (5+), First Charge and Khopesh.
+#non-combatant The model cannot charge, pursue or follow up. It does not use the general's Leadership or the battle standard's re-rolls.
+#hidden-trails One unit of Elven Spearmen or Archers per 1000 pts can have Move Through Cover for +1 pt per model. Once per battle change the roll for Ambushers to arrive by +1 or -1.

@@ -2,6 +2,7 @@ import {stworz,KAT,KN,TRYBY,naz,bez,uwagi,podziel,kopia} from './model.js';
 import {herb} from './herby.js';
 import {stworzCzary,ekranCzarow} from './czary.js';
 import {wymiana,ADRES} from './wymiana.js';
+import {jezyk,ustaw,tl,tlumacz,podmien} from './jezyk.js';
 import {akcjeSciagi,ekranyBitwy,akcjeBitwy,sciaga} from './bitwa.js';
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const M=stworz(async n=>{const r=await fetch('dane/'+n);if(!r.ok)throw Error(n+' '+r.status);return r.json()});
@@ -23,7 +24,7 @@ addEventListener('popstate',()=>{if($('#dlg').open){$('#dlg').close();push();ret
 const at=(a,...x)=>`data-a="${a}" data-x="${esc(JSON.stringify(x))}"`;
 const gora=(t,{h='',w='',b=ek.length>1}={})=>`<header>${b?`<button class="ib" ${at('wroc')} aria-label="Wstecz">${ik('wstecz')}</button>`:''}${h}${b?'':marka()}<h1 class="${t.length>20?'dl':''}">${esc(t)}</h1>${b?'':'</div>'}${w}</header>`;
 // pasek z nazwą nad tytułem głównych ekranów, jak w Pandemonium Builderze do Herezji
-const marka=()=>`<div class="hd"><p class="mk"><button ${at('apka')} aria-label="Pandemonium: Old World, o aplikacji">Pandemonium: Old World</button> <button class="wer" ${at('zmiany')} aria-label="Wersja beta ${ZMI[0].w}, lista zmian"><i>beta</i> <i class="nr">${ZMI[0].w}</i></button></p><p class="cze">part of <a href="${KUZNIA}" target="_blank" rel="noopener">Pandemonium Builder</a></p>`;
+const marka=()=>`<div class="hd"><p class="mk"><button ${at('apka')} aria-label="Pandemonium: Old World, o aplikacji">Pandemonium: Old World</button> <button class="wer" ${at('zmiany')} aria-label="Wersja beta ${ZMI[0].w}, lista zmian"><i>beta</i> <i class="nr">${ZMI[0].w}</i></button><button class="jz" ${at('jez')} aria-label="${jezyk()=='pl'?'Język polski. Zmień na angielski':'Language: English. Switch to Polish'}"><span ${jezyk()=='pl'?'class="on"':''}>PL</span><span ${jezyk()=='en'?'class="on"':''}>EN</span></button></p><p class="cze">part of <a href="${KUZNIA}" target="_blank" rel="noopener">Pandemonium Builder</a></p>`;
 const dol=a=>`<nav aria-label="Główne">${[['listy','Listy','lista'],['jednostki','Jednostki','tarcza'],['bitwy','Bitwa','bitwa'],['sciaga','Ściąga','sciaga'],['wiecej','Więcej','tryb']].map(([e,n,i])=>`<button ${at('zakl',e)} ${a==e?'aria-current="page"':''}>${ik(i)}${n}</button>`).join('')}</nav>`;
 const cena=(o,p)=>o.points?`${o.points} pkt${o.perModel&&!p?' / model':''}`:'gratis';
 const uw=n=>uwagi(n).map(t=>`<small>${esc(bez(t))}</small>`).join('');
@@ -33,7 +34,7 @@ const inf=(t,s)=>podziel(t).some(n=>M.regula(n,s))?`<button class="ii" ${at('reg
 const slowa=(t,s)=>podziel(t).map(n=>M.regula(n.replace(/^\d+x? /,''),s)?`<button class="sl" ${at('regula',n.replace(/^\d+x? /,''),s)}>${esc(n)}</button>`:esc(n)).join(', ');
 const reg=(l,u)=>{const z=M.zasady(l,u);return z.length?`<h2>Special rules</h2><div class="k tg">${z.map(n=>`<button ${at('regula',n,M.sklad(l,u))}>${esc(bez(n))}</button>`).join('')}</div>`:''};
 const typ=u=>{const w=u.mounts?.find(o=>o.active),t=w&&M.regula(w.name_en,'')?.typ||M.regula(u.name_en,'')?.typ;return OP['typ/'+t]?`<button class="ty" ${at('opisK',OP['typ/'+t].o.split('.')[0],'typ/'+t)}><span>${OP['typ/'+t].o.split('.')[0]}</span><b>i</b></button>`:''};
-const kartaL=l=>{const b=l.wrog?0:M.bledy(l).length;return`<div class="k w"><button ${at(l.wrog?'bitwa':'lista',l.id)}>${herb(l.army)}<span><b>${esc(l.name)}</b><small>${esc(M.armia(l.army).name_en)}${l.armyComposition!=l.army?', '+esc(M.skladNazwa(l.army,l.armyComposition)):''}</small><small>${M.suma(l)} / ${l.points} pkt${l.wrog?l.kiedy?`, dodana ${new Date(l.kiedy).toLocaleDateString('pl-PL',{day:'numeric',month:'long'})}`:'':b?`, <strong class="zn">do poprawy: ${b}</strong>`:', zgodna z zasadami'}</small></span></button><button class="ib" ${at('menuL',l.id)} aria-label="Opcje listy ${esc(l.name)}">${ik('wiecej')}</button></div>`};
+const kartaL=l=>{const b=l.wrog?0:M.bledy(l).length;return`<div class="k w"><button ${at(l.wrog?'bitwa':'lista',l.id)}>${herb(l.army)}<span><b>${esc(l.name)}</b><small>${esc(M.armia(l.army).name_en)}${l.armyComposition!=l.army?', '+esc(M.skladNazwa(l.army,l.armyComposition)):''}</small><small>${M.suma(l)} / ${l.points} pkt${l.wrog?l.kiedy?`, dodana ${new Date(l.kiedy).toLocaleDateString(jezyk()=='en'?'en-GB':'pl-PL',{day:'numeric',month:'long'})}`:'':b?`, <strong class="zn">do poprawy: ${b}</strong>`:', zgodna z zasadami'}</small></span></button><button class="ib" ${at('menuL',l.id)} aria-label="Opcje listy ${esc(l.name)}">${ik('wiecej')}</button></div>`};
 /* ---------- ekrany ---------- */
 const EK={
 listy(){return gora('Listy',{b:false})+`<main><div class="pad">${NASZA?'':`<div class="k ok"><b>Aplikacja ma własną stronę</b><p style="margin:4px 0">Można ją tam zainstalować na telefonie. Skopiuj listy, otwórz stronę i wklej je w Więcej, „Wczytaj listy”.</p><div class="rz" style="margin:8px 0 4px"><button class="dr drc" ${at('kopia')}>Kopiuj listy</button><a class="go" style="text-decoration:none" href="${ADRES}" target="_blank" rel="noopener">Otwórz stronę</a></div></div>`}
@@ -105,17 +106,17 @@ apka(){const a=(h,t)=>`<a href="${h}" target="_blank" rel="noopener">${t}</a>`,w
 const wiersz=({r,on,t,s,c,n,bl,a,pod,o,sk})=>{const i=o?inf(o,sk):'';return`<div class="rzad ${pod?'pod':''}"><button class="op" role="${r?'radio':'checkbox'}" aria-checked="${!!on}" ${bl?'disabled':''} ${a}><i class="${r?'r':''}"></i><span>${esc(t)}${s?`<small>${esc(s)}</small>`:''}${uw(n)}</span>${c?`<b>${esc(c)}</b>`:''}</button>${i}</div>`};
 import {getPointsPerModel,getUnitStrength} from './silnik.js';
 const S_ppm=(l,u,k)=>getPointsPerModel({...u,type:k}),S_us=u=>getUnitStrength(u,true);
-const blad=e=>{console.error(e);$('#app').innerHTML=gora('Coś poszło nie tak')+`<main><div class="pad"><p>Nie udało się wczytać danych (${esc(e.message)}). Sprawdź połączenie i spróbuj ponownie.</p><button class="go" ${at('odswiez')}>Spróbuj ponownie</button></div></main>`};
+const blad=e=>{console.error(e);$('#app').innerHTML=gora('Coś poszło nie tak')+`<main><div class="pad"><p>Nie udało się wczytać danych (${esc(e.message)}). Sprawdź połączenie i spróbuj ponownie.</p><button class="go" ${at('odswiez')}>Spróbuj ponownie</button></div></main>`;tlumacz($('#app'))};
 async function doDodania(l,k,e){try{let w;
  if(k=='allies')w=(await M.sojusznicy(l)).map(g=>({n:M.armia(g.army).name_en+(g.sklad!=g.army?': '+M.skladNazwa(g.army,g.sklad):''),j:g.j}));
  else if(k=='mercenaries')w=[{n:'',j:await M.najemnicy(l)}];else w=[{n:'',j:(await M.wybor(l))[k].map(u=>({u}))}];
  e.w=w;if(E()==e)rys()}catch(x){blad(x)}}
 function rys(nowy){const m=$('main'),y=nowy?E().y||0:m?.scrollTop||0,f=document.activeElement,kf=f?.dataset?.a?f.dataset.a+f.dataset.x:null,fid=f?.id,sel=fid=='sz'?f.selectionStart:null;
  const e=E();if(e.l&&!lista()||e.u&&!oddz()){ek.pop();return rys(true)}
- $('#app').innerHTML=EK[e.e]();$('main').scrollTop=y;
+ $('#app').innerHTML=EK[e.e]();tlumacz($('#app'));$('main').scrollTop=y;
  if(nowy)return;if(fid=='sz'){$('#sz')?.focus();$('#sz')?.setSelectionRange(sel,sel)}else if(kf)[...document.querySelectorAll('#app [data-a]')].find(b=>b.dataset.a+b.dataset.x==kf)?.focus({preventScroll:true})}
-let tt;function tost(t,cofnij){clearTimeout(tt);const o=$('#tost');o.innerHTML=`<span>${esc(t)}</span>${cofnij?'<button>Cofnij</button>':''}`;o.style.display='flex';if(cofnij)o.querySelector('button').onclick=()=>{cofnij();o.style.display='none'};tt=setTimeout(()=>o.style.display='none',cofnij?7000:3500)}
-const dlg=h=>{const d=$('#dlg');d.innerHTML=h;if(!d.open)d.showModal();d.scrollTop=0};
+let tt;function tost(t,cofnij){clearTimeout(tt);const o=$('#tost');o.innerHTML=`<span>${esc(t)}</span>${cofnij?'<button>Cofnij</button>':''}`;tlumacz(o);o.style.display='flex';if(cofnij)o.querySelector('button').onclick=()=>{cofnij();o.style.display='none'};tt=setTimeout(()=>o.style.display='none',cofnij?7000:3500)}
+const dlg=h=>{const d=$('#dlg');d.innerHTML=h;tlumacz(d);if(!d.open)d.showModal();d.scrollTop=0};
 const liczba=(v,d,min,max)=>Math.max(min,Math.min(max||9999,v+d));
 async function skopiuj(t,co){try{await navigator.clipboard.writeText(t);tost(co)}catch{dlg(`<h2 id="dt">Skopiuj tekst</h2><textarea rows="10" readonly aria-label="Tekst do skopiowania">${esc(t)}</textarea><button class="go" style="margin-top:12px" ${at('zamknij')}>Zamknij</button>`);$('#dlg textarea').select()}}
 const zm=f=>{f();zapisz();rys()};
@@ -141,8 +142,8 @@ const A={
  menuL(id){const l=L.find(l=>l.id==id);dlg(`<h2 id="dt">${esc(l.name)}</h2>${[...(l.wrog?[['listaM','Zmień jednostki']]:[['wyslij','Wyślij przeciwnikowi']]),['bitwaM','Widok bitewny'],['ust','Nazwa, punkty i zasady'],['tekst','Kopiuj jako tekst'],['json','Kopiuj do przeniesienia'],['dupL',l.wrog?'Kopiuj do moich list':'Duplikuj']].map(([a,t])=>`<button class="mi" ${at(a,id)}>${t}</button>`).join('')}<button class="mi zn" ${at('usunL',id)}>Usuń listę</button>`)},
  listaM(id){$('#dlg').close();idz({e:'lista',l:id})},
  bitwaM(id){$('#dlg').close();idz({e:'bitwa',l:id})},
- tekst(id){$('#dlg').close();skopiuj(M.tekst(L.find(l=>l.id==id)),'Skopiowano listę')},json(id){$('#dlg').close();skopiuj(JSON.stringify(L.find(l=>l.id==id)),'Skopiowano. Wklej w „Wczytaj listy” na drugim urządzeniu.')},
- dupL(id){$('#dlg').close();const i=L.findIndex(l=>l.id==id),n=kopia(L[i]);KAT.forEach(k=>n[k]?.forEach(u=>delete u.czary));n.id=M.nowa({army:n.army}).id;delete n.wrog;delete n.kod;delete n.kiedy;n.name+=' (kopia)';zm(()=>L.splice(i+1,0,n))},
+ tekst(id){$('#dlg').close();skopiuj(((t)=>jezyk()=='en'?t.replace(/(\d) pkt\]/g,'$1 pts]'):t)(M.tekst(L.find(l=>l.id==id))),'Skopiowano listę')},json(id){$('#dlg').close();skopiuj(JSON.stringify(L.find(l=>l.id==id)),'Skopiowano. Wklej w „Wczytaj listy” na drugim urządzeniu.')},
+ dupL(id){$('#dlg').close();const i=L.findIndex(l=>l.id==id),n=kopia(L[i]);KAT.forEach(k=>n[k]?.forEach(u=>delete u.czary));n.id=M.nowa({army:n.army}).id;delete n.wrog;delete n.kod;delete n.kiedy;n.name+=' '+tl('(kopia)');zm(()=>L.splice(i+1,0,n))},
  usunL(id){$('#dlg').close();const i=L.findIndex(l=>l.id==id),[x]=L.splice(i,1);zapisz();rys();tost('Usunięto listę',()=>zm(()=>L.splice(i,0,x)))},
  dodaj(k){idz({e:'dodaj',l:E().l,k})},skok(k){$('#k-'+k)?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})},
  wez(g,id){const e=E(),x=e.w[g].j.find(x=>x.u.id==id),u=M.dodaj(lista(),e.k,x);zapisz();ek[ek.length-1]={e:'oddz',l:e.l,k:e.k,u};rys(true)},
@@ -165,11 +166,12 @@ const A={
  opisK(n,k){opisz([{n,k}])},opisW(){const h=dst.pop();$('#dlg').innerHTML=h;$('#dlg').scrollTop=0},
  przegl(a){idz({e:'przegl',a})},karta(k,id){const e=E();idz({e:'karta',lp:e.lp,k,j:e.w[k].find(u=>u.id==id)})},
  paleta(p){P.set('pow.paleta',p);paleta(p);rys()},
+ async jez(){const n=jezyk()=='pl'?'en':'pl';try{await mow(n)}catch(e){console.error(e);tost('Nie udało się wczytać angielskiej wersji. Sprawdź połączenie.');return}P.set('pow.jezyk',n);rys();tost(n=='en'?'Aplikacja jest teraz po angielsku.':'Aplikacja jest teraz po polsku.')},
  apka(){idz({e:'apka'})},zmiany(){dlg(`<h2 id="dt">Lista zmian</h2>${ZMI.map(z=>`<h3 class="zmh">${z.w}<small>${esc(z.d)}</small></h3><ul class="zml">${z.l.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`).join('')}<button class="go" ${at('zamknij')}>Zamknij</button>`)},
  async instaluj(){const i=INST;INST=null;await i?.prompt();rys()},
  kopia(){skopiuj(JSON.stringify({listy:L}),`Skopiowano listy: ${L.length}`)},
  import(){dlg(`<h2 id="dt">Wczytaj listy</h2><label for="ip">Plik z tej aplikacji albo z Old World Buildera</label><input type="file" id="ip" accept=".json,application/json"><label for="it">Albo wklej tekst</label><textarea id="it" rows="5"></textarea><p class="zn" id="ib" role="alert"></p><button class="go" ${at('wczytaj')}>Wczytaj</button>`)},
- async wczytaj(){try{const f=$('#ip').files[0],n=M.wczytaj(f?await f.text():$('#it').value);n.forEach(l=>{M.suma(l);M.bledy(l)});L.unshift(...n);zapisz();$('#dlg').close();A.zakl('listy');tost(`Wczytano listy: ${n.length}`)}catch(e){$('#ib').textContent='Nie udało się wczytać. Sprawdź, czy to cały tekst lub plik listy The Old World.'}}
+ async wczytaj(){try{const f=$('#ip').files[0],n=M.wczytaj(f?await f.text():$('#it').value);n.forEach(l=>{M.suma(l);M.bledy(l)});L.unshift(...n);zapisz();$('#dlg').close();A.zakl('listy');tost(`Wczytano listy: ${n.length}`)}catch(e){$('#ib').textContent=tl('Nie udało się wczytać. Sprawdź, czy to cały tekst lub plik listy The Old World.')}}
 };
 document.addEventListener('click',e=>{if(e.target==$('#dlg')){$('#dlg').close();return}const b=e.target.closest('[data-a]');if(b&&!b.disabled)A[b.dataset.a](...JSON.parse(b.dataset.x))});
 document.addEventListener('input',e=>{const t=e.target;if(t.id=='sz'){szukaj=t.value;rys()}else if(t.dataset.n){nowaL[t.dataset.n]=t.value}else if('un'in t.dataset){oddz().customNote=t.value;zapisz()}});
@@ -177,6 +179,10 @@ document.addEventListener('input',e=>{const t=e.target;if(t.id=='sz'){szukaj=t.v
 document.addEventListener('change',e=>{const t=e.target;if('qrf'in t.dataset){const f=t.files[0];t.value='';if(f)A.qrPlik(f);return}if(t.dataset.czs){A.czSzk(...JSON.parse(t.dataset.czs),t.value);return}if(t.dataset.i=='listaL'){A.lLista(...JSON.parse(t.dataset.x),t.value);return}if(t.dataset.i=='listaT'){P.set('pow.turaL',t.value);rys();return}if(t.dataset.i){const d=Math.round(+t.value)-+t.defaultValue;if(Number.isFinite(d)&&t.value!=='')A[t.dataset.i](...JSON.parse(t.dataset.x),d);else rys()}else if(t.dataset.n=='points')rys()});
 document.addEventListener('toggle',e=>{if('zw'in(e.target.dataset||{}))E().zw=!e.target.open},true);
 const paleta=p=>{document.documentElement.dataset.p=PAL[p]?p:'twierdza'};
+/* ---------- język: angielskie teksty wczytują się dopiero, gdy są potrzebne ---------- */
+let zrodlo,ANG;const tx=n=>fetch('teksty/'+n).then(r=>{if(!r.ok)throw Error(n+' '+r.status);return r.json()});
+async function mow(j){if(j=='en')ANG??=await Promise.all([tx('en.json'),tx('opisy-en.json')]);ustaw(j,j=='en'?ANG[0]:null);document.documentElement.lang=j;
+ zrodlo.forEach(([cel,zr])=>podmien(cel,zr));for(const k in zrodlo.op)OP[k].o=j=='en'&&ANG[1][k]||zrodlo.op[k]}
 /* ---------- przykład na pierwsze uruchomienie ---------- */
 async function przyklad(){const l=M.nowa({army:'empire-of-man',name:'Straż Reiklandu (przykład)',points:1000}),d=await M.wybor(l);
  const dod=(k,id,n)=>{M.dodaj(l,k,{u:d[k].find(u=>u.id==id)});const u=l[k].at(-1);if(n)u.strength=n;return u},op=(k,u,kk,...w)=>w.forEach(n=>M.przelacz(l,u,k,kk,u[kk].find(o=>o.name_en==n).id));
@@ -186,7 +192,7 @@ async function przyklad(){const l=M.nowa({army:'empire-of-man',name:'Straż Reik
  const k=dod('core','empire-knights',6);k.command.forEach(c=>M.przelacz(l,k,'core','command',c.id));
  dod('core','state-missile-troops',12);const s=dod('special','empire-greatswords',14);s.command.forEach(c=>M.przelacz(l,s,'special','command',c.id));
  return l}
-try{paleta(P.get('pow.paleta'));const tx=n=>fetch('teksty/'+n).then(r=>r.json());const[,op,sc,sg,szk,zmi]=await Promise.all([M.start(),tx('opisy.json'),tx('scenariusze.json'),tx('sciaga.json'),tx('szkoly.json'),tx('zmiany.json')]);ZMI=zmi;OP=op;
+try{paleta(P.get('pow.paleta'));if(P.get('pow.jezyk')=='en')$('main p').textContent='Loading armies…';const[,op,sc,sg,szk,zmi]=await Promise.all([M.start(),tx('opisy.json'),tx('scenariusze.json'),tx('sciaga.json'),tx('szkoly.json'),tx('zmiany.json')]);ZMI=zmi;OP=op;zrodlo=[sc,sg,zmi].map(x=>[x,structuredClone(x)]);zrodlo.op=Object.fromEntries(Object.entries(op).filter(([,o])=>o.o).map(([k,o])=>[k,o.o]));if(P.get('pow.jezyk')=='en')await mow('en').catch(console.error);
  C=stworzCzary(M,()=>OP,szk);const B={M,C,KI:()=>KIEDY,naz,rys,zapisz,zm,OP:()=>OP,szuk:()=>szukaj,at,esc,gora,dol,ik,P,rys,idz,tost,wroc,E,SC:sc,SG:sg,listy:()=>L,moje:()=>L.filter(l=>!l.wrog),ek:e=>{ek=e;rys(true)},skopiuj,suma:l=>M.suma(l),herb,zakl:e=>A.zakl(e),dlg,krok};CE=B.CE=ekranCzarow(B);EK.czary=CE.ekran;Object.assign(A,CE.akcje);Object.assign(EK,ekranyBitwy(B),sciaga(B));Object.assign(A,akcjeBitwy(B),akcjeSciagi(B));KIEDY=sg.czary;const WY=wymiana(B);Object.assign(EK,WY.EK);Object.assign(A,WY.A);
  const z=P.get('pow.listy');
  if(z==null){L=[await przyklad()];zapisz()}else try{L=JSON.parse(z).filter(l=>M.armia(l.army))}catch{P.set('pow.listy.uszkodzone',z);L=[]}

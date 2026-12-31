@@ -1,0 +1,81 @@
+#characters/the-general-characters The commander of the army and a compulsory choice in every list. While they are not fleeing, friendly units within their Command range can use their Ld instead of their own (Inspiring Presence). Killing them gives the opponent an extra 100 VP at the end of the battle.
+#characters/the-battle-standard The character who carries the army's banner. While they are not fleeing, friendly units within their Command range can re-roll a failed Panic or Rally test and the 2D6 of a Break test. The second result stands. In combat they add +1 to the combat result.
+#command-groups/champions The leader of a unit, usually with a slightly better profile. Shoots at the same target as the unit but with their own BS. Can issue and accept challenges. In combat they only die to attacks aimed directly at them, or as the last model. Excess wounds do not carry over to the unit.
+#command-groups/musicians +1 Ld (maximum 10) for Rally tests and for the test to march within 8" of an enemy. When a combat is drawn, a side with a musician in the front rank gets +1 to its result, unless both sides have one. If the musician is killed, another model takes over.
+#command-groups/standard-bearers +1 to the combat result. If the standard bearer is killed, another model takes over. The banner is lost when the unit is destroyed in combat or caught while fleeing. The opponent then gets an extra 50 VP.
+#magic/wizards A model that casts spells and can dispel enemy ones. Before deployment they roll as many spells as they have levels, all from one lore of magic (a D6 for each, re-rolling duplicates). One of these spells can be swapped for the lore's signature spell.
+#magic/levels-of-wizardry A level from 1 to 4. It sets how many spells the wizard rolls for, and half the level (rounding up) is added to casting and dispel rolls. The dispel range is 18" at levels 1 and 2 and 24" at levels 3 and 4.
+#the-shooting-phase/armour-piercing The number taken off the target's armour roll. For example, against AP -1 a 5+ armour only works on a 6. AP does not affect Ward saves or Regeneration.
+#troop-types-in-detail/heavy-infantry Heavy infantry. At least 4 models per rank, Rank Bonus up to +2, Unit Strength 1 per model. Has Steady in the Ranks, Press of Battle, Massed Infantry and Parry.
+#matched-play/open-war The army only follows the rulebook and its army list, with no extra tournament limits.
+#matched-play/grand-melee Extra limits on the army: at most 25% of the points on any one character or unit, 0-1 level 3 wizard per 1000 pts and 0-1 level 4 per 2000 pts. No unit can hold more than half of the army's models.
+#matched-play/combined-arms Limits how often you can take the same choice: each character 0-3, Core 0-4, Special 0-3, Rare and Mercenary 0-2. The limit goes up by 1 for each full 1000 pts above 2000.
+#warhammer-armies/army-composition-lists The army composition says which units you can take and what share of the points you can spend on them. The Grand Army is the basic one; the others (Armies of Infamy) change the available units and add rules of their own.
+#warhammer-armies/battle-march A mode for small battles with its own army composition limits.
+#battle-march/the-arch-hierophant Battle March: a Tomb Kings army does not need a Liche Priest. In Command, choose one infantry or cavalry unit with Nehekharan Undead and roll a D6 (+1 if the general is with it): on a 1 it loses 1 Wound, 2 nothing, 3-5 it recovers 1, 6+ it recovers D3. Once the general is dead, the Regeneration of Nehekharan Undead units gets worse by 1, and at the end of this phase each of them takes a Ld test and loses as many Wounds as it failed by.
+#special-rules/engine-of-the-gods-renegade An Ancient Stegadon with this engine has Arcane Configuration (with two or more engines, wizards within 6" have +1 to cast) and Burning Alignment (a Bound spell with Power Level 3, 8+, 15": 2D6 hits at S 4 with no AP, Flaming).
+#the-lores-of-magic/battle-magic A lore for battle: fiery hits, curses and protection for your own units. Good for your first games.
+#the-lores-of-magic/daemonology The lore of daemons: causes hits, gives infantry Fly, lowers enemy I and Ld, and strengthens your own units.
+#the-lores-of-magic/dark-magic The lore of destruction: causes hits, weakens the enemy, moves characters and grants Frenzy and Hatred.
+#the-lores-of-magic/elementalism The lore of the elements: slows and pushes back the enemy and protects your own units.
+#the-lores-of-magic/high-magic The lore of high magic: hampers enemy spellcasting and grants Ward saves and extra attacks.
+#the-lores-of-magic/illusion The lore of illusions: makes the caster harder to hit, slows and confuses the enemy, and gives characters Fly.
+#the-lores-of-magic/necromancy The lore of death: weakens and frightens the enemy, lowers their Ld, and causes hits that ignore armour.
+#the-lores-of-magic/waaagh-magic The greenskin lore: extends charges, improves your units' attacks and causes heavy hits.
+#the-lores-of-magic/lore-of-troll-magic A lore for wizards connected with trolls. It is chosen instead of another lore when you build your list.
+#the-lores-of-magic/lore-of-the-wilds A lore for forest wizards. It is chosen instead of another lore when you build your list.
+#the-lores-of-magic/lore-of-primal-magic A lore for savage wizards. It is chosen instead of another lore when you build your list.
+#the-lores-of-magic/lore-of-the-shadowlands A lore for Sorcerers of Chaos. It is chosen instead of another lore when you build your list.
+#the-lores-of-magic/lore-of-chaos The wizard can discard one of the spells rolled and take the signature spell of their lore instead, or the spell that matches their Mark of Chaos.
+#the-lores-of-magic/lore-of-daemons The wizard can discard one of the spells rolled and take the signature spell of their lore instead, or the spell that matches their Daemonic Alignment.
+#the-lores-of-magic/lore-of-hashut The wizard can discard one of the spells rolled and take the signature spell of their lore instead, or one of the spells below.
+#the-lores-of-magic/lore-of-naggaroth The wizard can discard one of the spells rolled and take the signature spell of their lore instead, or one of the spells below.
+#the-lores-of-magic/lore-of-the-horned-rat The wizard can discard one of the spells rolled and take the signature spell of their lore instead, or one of the spells below.
+#the-lores-of-magic/lore-of-yang The wizard can discard one of the spells rolled and take the signature spell of their lore instead, or one of the spells below.
+#the-lores-of-magic/lore-of-nehekhara The wizard can discard one of the spells rolled and take the signature spell of their lore instead, or one of the spells below.
+#the-lores-of-magic/lore-of-beasts The wizard can discard one of the spells rolled and take the signature spell of their lore instead, or one of the spells below.
+#the-lores-of-magic/lore-of-saphery The wizard can discard one of the spells rolled and take the signature spell of their lore instead, or one of the spells below.
+#the-lores-of-magic/lore-of-the-great-maw The wizard can discard one of the spells rolled and take the signature spell of their lore instead, or one of the spells below.
+#the-lores-of-magic/lore-of-lustria The wizard can discard one of the spells rolled and take the signature spell of their lore instead, or one of the spells below.
+#the-lores-of-magic/lore-of-the-lady The wizard can discard one of the spells rolled and take the signature spell of their lore instead, or one of the spells below.
+#the-lores-of-magic/lore-of-gork The wizard can discard one of the spells rolled and take the signature spell of their lore instead, or one of the spells below.
+#the-lores-of-magic/lore-of-undeath The wizard can discard one of the spells rolled and take the signature spell of their lore instead, or one of the spells below.
+#the-lores-of-magic/lore-of-athel-loren The wizard can discard one of the spells rolled and take the signature spell of their lore instead, or one of the spells below.
+#the-lores-of-magic/lore-of-yin The wizard can discard one of the spells rolled and take the signature spell of their lore instead, or one of the spells below.
+#the-lores-of-magic/lore-of-mork The wizard can discard one of the spells rolled and take the signature spell of their lore instead, or one of the spells below.
+#typ/RI Regular Infantry. Ranks of at least 5 models, Rank Bonus up to +2, Unit Strength 1 per model.
+#typ/HI Heavy Infantry. Ranks of at least 4 models, Rank Bonus up to +2, Unit Strength 1 per model.
+#typ/MI Monstrous Infantry. Ranks of at least 3 models, Rank Bonus up to +2, Unit Strength 3 per model.
+#typ/Sw Swarms. No Rank Bonus, Unit Strength 3 per model.
+#typ/LCa Light Cavalry. Ranks of at least 5 models, Rank Bonus up to +1, Unit Strength 2 per model.
+#typ/HCa Heavy Cavalry. Ranks of at least 4 models, Rank Bonus up to +1, Unit Strength 2 per model.
+#typ/MCa Monstrous Cavalry. Ranks of at least 3 models, Rank Bonus up to +1, Unit Strength 3 per model.
+#typ/WB War Beasts. Ranks of at least 5 models, Rank Bonus up to +1, Unit Strength 1 per model.
+#typ/LCh Light Chariots. Ranks of at least 3 models, Rank Bonus up to +1, Unit Strength 3 per model.
+#typ/HCh Heavy Chariots. No Rank Bonus, Unit Strength 5 per model.
+#typ/MCr Monstrous Creatures. No Rank Bonus, Unit Strength equal to starting Wounds.
+#typ/Be Behemoths. No Rank Bonus, Unit Strength equal to starting Wounds.
+#typ/WM War Machines. No Rank Bonus, Unit Strength equal to starting Wounds. A war machine that breaks in combat is destroyed.
+#typ/NChar Named Character. A character with a fixed profile and equipment. Their troop type depends on their mount.
+#troop-types-in-detail/press-of-battle In combat order the first two ranks fight instead of one. Does not work on a turn the unit charged.
+#troop-types-in-detail/massed-infantry The side with the higher total Unit Strength and at least one unit of this kind gets +1 to the combat result.
+#troop-types-in-detail/parry A model fighting with a hand weapon and shield improves its armour by 1 in combat, to 3+ at best.
+#troop-types-in-detail/steady-in-the-ranks In Close Order or Open Order, the unit is only Disrupted by an attack in the flank or rear if the enemy has Unit Strength 10 or more.
+#troop-types-in-detail/clumsy Only a character that also has Clumsy can join the unit.
+#troop-types-in-detail/insignificant Line of sight can be drawn through a swarm. A swarm does not protect characters from being targeted either.
+#troop-types-in-detail/no-one-cares A swarm never causes Panic in friendly units.
+#troop-types-in-detail/undisciplined The unit cannot use the general's Leadership or re-rolls from the Battle Standard Bearer.
+#troop-types-in-detail/cavalry-support Only the rider makes supporting attacks, not the mount.
+#troop-types-in-detail/split-profile-cavalry The rider and mount attack separately, each with their own profile and weapon. Enemies roll to hit against the rider's WS. Armour and Wounds are the rider's, while Impact Hits and Stomp Attacks use the mount's S.
+#troop-types-in-detail/split-profile-chariots The crew and the beasts attack separately, each with their own profile. M comes from the beasts, enemies roll to hit against the crew's WS, and Impact Hits and Stomp Attacks use the chariot's S. The chariot is destroyed when it loses all its Wounds.
+#troop-types-in-detail/split-profile-war-machine In combat use the crew's T and W; outside combat use the machine's T and W. Each Wound the crew loses gives them -1 A. Armour is always the crew's. The model is destroyed when either the crew or the machine reaches 0 W.
+#troop-types-in-detail/iron-shod-wheels Difficult terrain is dangerous for the chariot, and linear obstacles are impassable. It loses D3 Wounds for each 1 rolled in a Dangerous Terrain test.
+#troop-types-in-detail/churning-wheels Only a character that also has this rule can join the unit.
+#troop-types-in-detail/firing-platform When shooting and casting spells, the model can see all around itself (360°).
+#troop-types-in-detail/scythed-wheels This chariot's Impact Hits have AP -2.
+#troop-types-in-detail/lumbering A single model moves as if in Close Order. After moving it can turn on the spot by up to 90°, unless it charged, marched or fled. It cannot join units and characters cannot join it.
+#troop-types-in-detail/thunderstomp This model's Stomp Attacks have AP -2. They cannot be used against Monstrous Creatures or Behemoths.
+#characters/characters-and-ridden-monsters A character riding a monster counts as a whole as its mount's troop type: a Monstrous Creature or a Behemoth.
+#troop-types-in-detail/weapon-of-war A war machine cannot march, charge or pursue. It has -1 to its flee roll. Just before shooting it can turn to face any direction, which does not count as moving.
+#troop-types-in-detail/were-not-paid-to-fight A war machine that breaks in combat is destroyed. It can still Fall Back in Good Order or Give Ground as normal.
+#spell/the-storm-dragons-fury Miao Ying only. 2D3 hits at S 5, AP -3, Flaming, and the target must Give Ground.

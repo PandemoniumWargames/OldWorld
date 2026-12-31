@@ -1,0 +1,77 @@
+#subterranean-ambush Before the battle you place two mine markers (+1 for each further Miners unit): outside the enemy's zone, more than 12" apart, 6" from enemies and 3" from objectives. Miners in reserve arrive within 6" of a marker, more than 6" from enemies, and do not charge this turn.
+#authority-of-the-hierophant The army must have a Liche Priest as its Hierophant, who must also be the general.
+#enhanced-regeneration Models with Regeneration re-roll failed Regeneration against non-magical attacks.
+#implacable-defence A unit with shields in Close Order may choose not to Give Ground after losing, unless the winner has more than twice its Unit Strength.
+#harmonious-incantations When a Liche Priest uses Arise! within the Command range of another Liche Priest, the unit recovers 1 more wound.
+#the-awakened-wood Dryads and Tree Kin can have Ambushers for +1 pt per model, and Treemen for 10 pts.
+#from-the-storm-clouds One Lothern Skycutter per 1000 pts can have Ambushers for 10 pts.
+#commander-of-constructs Once per battle, in the Command sub-phase, out of combat, pick a Tomb Scorpion, a Warsphinx or an Ushabti unit within Command range. Until the end of the turn its Regeneration is improved by 1 (to 4+ at best).
+#pavise 4+ armour against attacks from the front. Does not work against the flank and rear.
+#gifts-from-the-dark-gods Characters have 25 pts more for magic items and 25 pts more for Chaos Mutations.
+#the-knightly-orders The general is a Grand Master or Chapter Master of the chosen order, and all knights belong to that same order. The order changes which units are available.
+#pledge-of-conquest +50 VP if at the end of the battle the character is in the opponent's deployment zone.
+#cannonade The number of shots is the total of two Artillery dice. One Misfire: -1 to hit. Two Misfires: no shot and the loss of 1 W.
+#deepwood-ambush Dryads and Tree Kin can have Ambushers for +1 pt per model, and Branchwraiths and Treemen for 10 pts. They can arrive from reserve in a wood, more than 6" from enemies.
+#handler The Handler starts in a unit of Chaos Warhounds and cannot leave it. Warhounds within the Handler's Command range use their Leadership while they are not fleeing.
+#arcane-configuration When the army has at least two Engines of the Gods, friendly wizards within 6" of one of them have +1 to casting rolls.
+#retinue-of-the-saints You can have one Grail Reliquae for each character or unit with the Grail Vow.
+#tilean-stoicism A unit with this character is Stubborn until the character takes their first Break test of the battle.
+#earn-your-spurs A banner captured by Knights Errant gives 100 VP. Within 6" of a model with the Grail Vow or a Lord, the unit re-rolls natural 1s to hit.
+#dragon-form In dragon form a Cathayan Dragon works like a behemoth character and has no Inspiring Presence, even as the general.
+#oi-dis-way Troll Mobs within the Command range of a shaman or Troll Hag use that model's Leadership while it is not fleeing.
+#knights-panther The army can have one unit of Empire or Inner Circle Knights of the Order of the White Wolf as mercenaries, without the Misbehaving Mercenaries rules.
+#the-grudgestone At the start of a turn Thorgrim can set down the Grudgestone. From then on he and his unit are Unbreakable and pass Panic tests, but cannot flee or move other than to Give Ground, follow up and reform.
+#pledge-of-the-duel One per army. +100 VP if the character kills the enemy general in a challenge.
+#roaming-warbands Herds of Gors, Ungors, Primal Warherds and Centigors can have Ambushers for +1 pt per model, and chieftains for 10 pts. One herd per 1000 pts with Unit Strength up to 10 has it for free.
+#noble-disdain Cavalry takes no Panic tests because of friendly infantry that is destroyed or fleeing.
+#cloud-of-dust Enemies shooting at the model have -1 to hit.
+#old-world-rangers One Shadow Warriors unit with Unit Strength up to 10 has Ambushers for free.
+#death-of-a-dragon Wounds come off both forms at once. When the dragon form first drops to 0 W, the dragon returns to human form, recovers D3 W and can no longer transform. 0 W in human form means death.
+#blessings-of-khaine Bound spell, Power Level 2, 9+, even in combat. Until your next turn the model and the Death Hags, Witch Elves and Sisters of Slaughter within Command range get one of these: Furious Charge, Cleaving Blow or a 5+ Ward save.
+#sepulchral-animus Once per turn a Liche Priest can take 1 W from a friendly construct or swarm within Command range to add +1 to a casting roll.
+#wilful-beast At the start of your turn take a test on the model's own Leadership. If it fails, the mount has Frenzy until your next turn (the rider without +1 A).
+#bhagar-the-sixth-dynasty Dynasty characters on Skeletal Steeds have First Charge. Tomb Kings and Princes have 25 pts more for magic items.
+#leader-of-the-pack-skaven Models with this rule stand at the back of a unit of Rat Ogres or Giant Rats, with the beasts always in front. A Master Moulder can issue and accept challenges even from the rear rank.
+#skullcracker Impact Hits (2D6+2) instead of (D6+1) and Armour Bane (1).
+#troll-tongue Shamans can also know spells from the Lore of Troll Magic.
+#burning-alignment Bound spell, Power Level 3, Magic Missile, 8+, 15": 2D6 hits at S 4 with no AP, Flaming.
+#knights-of-the-white-wolf Any number of Teutogen Guard as Special and one Free Company Militia as Core per 1000 pts. No priests of Sigmar or Witch Hunters.
+#the-terrors-below For +2 pts per model. After coming out from under the sand, pick a regular or heavy infantry unit within 8": it takes as many Initiative tests as this unit's Unit Strength. Each failure kills a model.
+#transformation In the Command sub-phase of your turn the dragon can change form and recover D3 W. You place the new form within 6", more than 3" from enemies. It does not charge this turn. It can also leave combat this way.
+#dynastic-armies If characters belong to a dynasty, that dynasty's unit limits and upgrades also apply.
+#jump-up-and-down The target takes D6+1 hits at the model's S with no armour allowed (Ward and Regeneration work).
+#thump-with-club One model in the fighting rank: an attack at S+4, AP -4 and Multiple Wounds (D6).
+#mighty-swing-bonegrinder-giant The target takes D6+1 hits at S+1, AP -2.
+#belly-flop A 3" template on the centre of the target: hits at the model's S, AP -2, on friends too.
+#eadbutt-bonegrinder-giant One hit: D3+1 wounds with no armour or Regeneration (Ward works).
+#feint-and-dodge Once per battle you can force an attacking model to re-roll its successful hits.
+#look-out-gnoblar A champion or character in the unit can use "Look Out, Sir!" with just two ordinary models, and with five or more can re-roll it.
+#plague-proboscis +1 I for the Rot Flies (not for the riders).
+#born-of-fire 3+ Ward save against wounds from Flaming Attacks.
+#pledge-of-the-hunter One per army. The character has Monster Slayer but cannot have a magic weapon. If they do not kill a monster, the opponent gets 150 VP.
+#pride-of-the-fleet Sea Guard have Regimental Unit. One unit per 1000 pts has Drilled for free.
+#knights-of-the-blazing-sun Up to two Master Mages, and one Great Cannon or Mortar per 1000 pts. No Lectors of Sigmar or High Priests of Ulric.
+#pledge-of-the-mage-slayer +50 VP if the character kills an enemy wizard in combat.
+#sorcerous-miasma When fighting a character on a Lammasu, an enemy's magic weapon works like an ordinary hand weapon.
+#blessings-of-the-horned-rat 5+ Ward save against non-magical attacks.
+#armies-of-khemri At most one Tomb King and one monster, monstrous infantry or monstrous cavalry per 1000 pts. Skeleton Warriors can be upgraded to Khemrian Spearmen (+1 pt per model, WS 3).
+#ark-of-sotek The Bastiladon has Slithering Serpents (in the Command sub-phase enemies within D6" take 2D6 hits at S 2 with no AP) and Spawn of Sotek (on a 4+ one Jungle Swarm within 6" recovers D3 W).
+#pledge-of-wrath When the character destroys an enemy unit in combat or pursuit, they have +1 A and a Command range 3" longer for the rest of the battle.
+#pledge-of-victory One per army. The character has Killing Blow. If they do not kill the enemy Battle Standard Bearer, the opponent gets 100 VP.
+#quake Units within 2D6" of the centre of the template, friends too, have -1 M and cannot use Swiftstride until your next turn.
+#holy-fervour Friendly units within 6" automatically pass Fear tests and re-roll failed Panic tests while this one is not fleeing.
+#breath-weapon Once per round, in your Shooting phase, place the flame template from the front edge of the base. Models under it can be hit. Does not work in combat or with Stand & Shoot.
+#bully An Orc Bully starts with a war machine and cannot leave it. War machines within his Command range use his Leadership while he is not fleeing.
+#screaming-skulls A unit that took an unsaved wound from this weapon takes a Panic test as if it had suffered heavy casualties.
+#daemonic-instability After losing a combat the unit takes a Leadership test, adding the difference in the combat result to the roll. If it fails, it loses as many wounds as it failed by. A natural double 6 removes the whole unit.
+#slithering-serpents In the Command sub-phase every enemy within D6" takes 2D6 hits at S 2 with no AP.
+#armies-of-rasetra Requires a Royal Herald and a Mortuary Priest for each 1000 pts. Tomb Guard Chariots are available as Special, plus an upgrade for Tomb Guard: Killing Blow instead of Cleaving Blow.
+#hellcannon-misfire-table D6. 1: the daemon breaks free, every unit within 3D6" takes D6 hits at S 5, AP -1, and the cannon is removed. 2–4: one of the crew dies. 5–6: the Hellcannon moves 3D6" as with Random Movement.
+#knights-of-morr The army can have Wizard Lords and Master Mages. No priests of Sigmar or Ulric.
+#tolling-the-bell In the Command sub-phase roll 2D6; the range is usually 18". 2: everyone within Command range takes D3 hits at S 4, AP -2. 3–4: enemies -1 Ld. 5–6: Skaven have Fear. 7: wizards +1 to cast. 8–9: Immune to Psychology. 10–11: +1 attack. 12: enemies take a Leadership test, see the full rule for details.
+#symbol-of-might A Lector on a War Altar has a Command range of 12" (18" when they are the general).
+#big-uns In combat the model has +1 S and Armour Bane (1).
+#skulls-of-the-foe Enemies within 2D6" of the centre of the template have -1 Ld until your next turn.
+#spawn-of-sotek In the Command sub-phase, on a 4+ one Jungle Swarm within 6" recovers D3 W.
+#slow-reload If the weapon shot in your previous turn, roll a D6: on a 1–2 it does not shoot now. An Ogre Loader gives +1 to the roll.
+#knights-of-the-fiery-heart Any number of Flagellants as Rare. No priests of Ulric.

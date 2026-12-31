@@ -20,3 +20,8 @@ test('liczenie strat: przykład z podręcznika, połowa w górę, oddziały sumu
  const u=l.core.find(u=>u.regimentalUnit);if(u){const od=await M.wyborOdd(l,u);M.dodajOdd(u,od[0]);M.dodajOdd(u,od[0])}const o=oddzialy(M,l);assert.equal(o.reduce((s,x)=>s+x.k,0),M.suma(l));assert.ok(o.every(x=>x.k>0));if(u)assert.equal(o.filter(x=>/detachment/.test(x.n)).length,2);
  assert.match(skala(226,2000),/^Draw/);assert.match(skala(-301,2000),/^Marginal/);assert.match(skala(2600,5000),/^Crushing/);assert.match(skala(200,1000),/^Marginal/);
  const b={...nowa(SC,'glory'),cele:[],dl:'staly',bez:'bm',p:[{krol:1,szt:2,bsb:1},{}]};assert.equal(wynik(b,SC,0),125)});
+// angielska wersja: te same klucze i te same liczby co po polsku, a wszystkie napisy z danych są w słowniku
+const OE=await js('teksty/opisy-en.json'),SL=await js('teksty/en.json'),licz=t=>(t.replace(/(\d),(?=5)/g,'$1.').match(/\d*D\d|\d+(?:\.\d)?/g)||[]).sort().join(' ');
+test('angielski: każdy opis ma tłumaczenie z tymi samymi liczbami',()=>{for(const[k,o]of Object.entries(OP))if(o.o){assert.ok(OE[k],k);assert.equal(licz(OE[k]),licz(o.o),k);assert.doesNotMatch(OE[k],/[ąćęłńśźż]/,k)}});
+test('angielski: Ściąga, scenariusze i lista zmian są w całości w słowniku',async()=>{const idz=x=>typeof x=='string'?/[ąćęłńóśźż]/i.test(x)&&assert.ok(SL.d[x],x):x&&typeof x=='object'&&Object.values(x).forEach(idz);[SG,SC,await js('teksty/zmiany.json')].forEach(idz);
+ for(const[a,b]of Object.entries(SL.d)){assert.equal(licz(b),licz(a),a);assert.doesNotMatch(b,/[ąćęłńśźż]/,a)}for(const[r]of SL.w)new RegExp(r)});

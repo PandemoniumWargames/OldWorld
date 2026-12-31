@@ -1,0 +1,116 @@
+#executioners-axe Always wounds on a 2+, whatever the target's T.
+#extra-arm +1 A (not for the mount).
+#falcon-horn-of-fredemund One use. In the Command sub-phase, out of combat, pass a test on the bearer's own Leadership: until your next turn enemies cannot use Fly.
+#feedback-scroll One use. Instead of dispelling: the spell works, then roll 2D6 separately and the caster loses 1 W for each 4+.
+#filth-mace A wounded enemy takes a Toughness test. If it fails, it has -1 T until the end of the turn.
+#fistful-of-laurels One use. The character and their unit re-roll a Break test.
+#flail-of-skulls The Strength bonus only works against enemies charged this turn.
+#flail-of-wrecks The Strength and Armour Bane (1) only work against enemies charged this turn. A natural 1 to wound costs the bearer 1 I for the rest of the battle.
+#flamestrike-wand One use. Casts Fireball as a Bound spell with Power Level 3. Bretonnian Exiles only.
+#flying-carpet Fly (8) and Swiftstride, but the character cannot join a unit.
+#flying-horror Fly (10), but the vampire cannot join a unit.
+#focus-familiar One use. When casting a spell, place a marker within 12": measure range, line of sight and effects from it.
+#foe-bane Always wounds on a 4+, whatever the target's T.
+#foebreaker A wounded enemy takes a Toughness test. If it fails, it has -1 WS and -1 A until the end of the next Combat phase.
+#frontier-axe A mighty two-handed axe. Bretonnian Exiles only.
+#frostblade A wounded enemy takes a Toughness test. If it fails, it has Strike Last and I 1 for the rest of the battle.
+#full-plate-chaos-armour Full plate armour and a 5+ Ward save. A wizard can cast spells while wearing it.
+#fungus-wine One use. In the Command sub-phase, out of combat, pass a test on the character's own Leadership: until your next turn they and their unit have Immune to Psychology.
+#gauntlet-of-the-duel A challenge from this character cannot be refused.
+#gem-of-courage One use. For a Break test, roll an extra D6 and discard the highest. Chracian Warhost only.
+#giant-blade A heavy blade: each wound takes 2 W.
+#giantbreaker +1 S (not for the mount). The character cannot refuse a challenge, and they and their unit cannot flee from a charge.
+#gilded-cuirass Heavy armour and Regeneration (5+).
+#glamour-weave-kindred 5+ Ward save and Tree Spirit.
+#glamourweave Before attacking the character in combat, an enemy takes a Leadership test. If it fails, it only hits on a natural 6.
+#glittering-scales Light armour. Once per turn an enemy must re-roll one roll to hit this character.
+#glittering-wotnots Instead of dispelling a spell aimed at the character or their unit, roll a D6: on a 4+ the spell bounces back at the caster.
+#glowy-green-amulet Instead of dispelling a spell aimed at the character or their unit, roll a D6: on a 2+ the spell vanishes; on a 1 the amulet explodes and the character loses 1 W.
+#glyph-necklace 5+ Ward save and Magic Resistance (-2).
+#gnarled-hide Armoured Hide (1).
+#golden-lion The character and their unit re-roll failed Fear, Panic, Rally and Terror tests.
+#goretooth The character can also know spells from the Lore of Primal Magic.
+#gouge-tusks In combat the character's weapons improve their AP by 1.
+#grail-pendant One use. When the last wound would be lost, on a 2+ the character does not lose it.
+#grand-banner-of-superiority +D3 to the combat result.
+#great-standard-of-sundering Enemy wizards that can see this model have -1 to cast.
+#griffon-standard Each rank after the first gives +2 Rank Bonus instead of +1.
+#grim-verdict After a lost combat the bearer suffers a wound with no armour allowed.
+#grimoire-of-ogvold The wizard knows all seven spells of their lore, but can cast at most as many per turn as their level.
+#grisly-trophy-rack Enemies within 6" have -1 Ld.
+#gromril-great-helm Improves armour by 1 (to 2+ at best) and re-rolls natural 1s for armour.
+#grudge-rune In combat, re-roll one natural 1 to hit for each rune of this kind.
+#grudge-settler Has a Master Rune of Smiting and a Rune of Parrying.
+#gruts-sickle After casting a spell, add D3 to the result, but one of your models within 3" loses 1 W.
+#guardian-feng-shi-bo Enemies attacking the character in combat have -1 to hit.
+#guffs-windy-banner The unit re-rolls failed Panic tests.
+#gut-maw Heavy armour. For each unsaved wound caused in a challenge, recovers 1 W.
+#hagtree-fetish Re-rolls natural 1s to wound with Magic Missiles.
+#hail-of-doom-arrow One use. A shot from an Asrai longbow; if it hits, place a 3" template on the centre of the target: S 4, AP -1, Magical.
+#halfling-cookbook Adds 3" to Command range, dispel range and the range of one spell of your choice.
+#hammer-of-righteousness For each hit the target takes a Leadership test. If it fails, it is wounded automatically with no armour allowed.
+#hand-of-dust A Bound spell with Power Level 2, Assailment, 9+: 2D6 hits at S 5, AP -1. Roll a D6 each time it is used: on a 1 the item crumbles away.
+#harrowing-scrutiny The character has Terror.
+#hawks-talon A magic bow with a 30" range.
+#headsmans-axe A two-handed axe with Killing Blow.
+#healing-potion One use. Recovers D3 W in the Command sub-phase.
+#heart-of-the-wilds +1 to cast in natural terrain (a wood, difficult or dangerous terrain). Agree before the game which terrain counts.
+#heartwood-lance A lance; it only works on a turn it charged.
+#heartwood-pendant The character can also know spells from the Lore of the Wilds.
+#heavy-chaos-armour Heavy armour and a 5+ Ward save. A wizard can cast spells while wearing it.
+#hell-forged-axe A magic axe: +1 S.
+#hellheart One use. In the Command sub-phase the character loses 1 W, and until your next turn every natural double rolled by an enemy wizard is a miscast.
+#hellshard When the character loses their last wound in combat, the attacking unit takes D6 hits at S 5, AP -1.
+#helm-of-commandment In the Command sub-phase pass a test on the character's own Leadership: until your next turn they and their unit have +D3 WS.
+#helm-of-courage Improves armour by 1. Once per battle the character and their unit re-roll a Break test.
+#helm-of-many-eyes Strike First, but also Stupidity.
+#helm-of-the-hunt Improves armour by 1 (to 2+ at best). +1 WS and +1 A on a turn it charged.
+#helmcutter On a natural 6 to wound, armour does not work.
+#hide-of-the-cold-ones Improves armour by 1 (to 2+ at best), but the character has Stupidity.
+#hieratic-jar One use. In the Command sub-phase, out of combat, the character uses Arise! twice instead of once.
+#higher-state-of-mind The character has Ethereal.
+#horn-of-the-first-beast Friendly units within 18" use the character's Leadership for their Primal Fury test.
+#horn-of-the-great-hunt Once per turn you may change the roll for Ambushers to arrive by +1 or -1.
+#horn-of-the-wild-hunt Once per battle, in the Command sub-phase: until the end of the turn friendly units within Orion's Command range have Frenzy.
+#horned-one The character's Cold One has M 8 and does not have Stupidity.
+#hunt-masters-pride Multiple Wounds (2) only works against monstrous infantry, monstrous cavalry, monstrous creatures and behemoths.
+#hunters-scorn A wounded model with at least 2 W, and its unit, have -1 I for the rest of the battle. The effect is lost for good after a shot that does not wound.
+#hunters-spear Shoots like a bolt thrower (Through & Through).
+#hydras-tooth A missile that can target a specific model in a unit.
+#icon-of-darkness Anyone shooting at the unit has -1 to hit.
+#icon-of-endless-war The unit may re-roll its charge roll.
+#icon-of-eternal-virulence +1 to the combat result for each unsaved wound from Poisoned Attacks (maximum +3).
+#icon-of-fortitude Multiple Wounds only takes 1 W from the character.
+#icon-of-heavenly-fury One use. In the Command sub-phase, out of combat, pass a test on the bearer's own Leadership: until your next turn enemies cannot use Fly.
+#icon-of-morr The unit has Fear, or Terror if it already had Fear.
+#icon-of-rakaph If the unit did not charge, it makes a free reform after moving in Remaining Moves.
+#icon-of-rulership The chariot has Unit Strength 6 instead of 3, and its Impact Hits have AP -2 and Magical Attacks.
+#icon-of-sorcery The Pink Horrors cast a Bound spell with a Power Level of twice their Rank Bonus.
+#icon-of-the-sacred-eye The unit has +1 WS.
+#idol-of-gork Spell range +3". Once per turn, re-roll a casting roll.
+#idol-of-mork Dispel range +3". Once per turn, re-roll a dispel roll.
+#imperial-banner Units within Command range roll 3D6 for Fear, Panic and Terror tests and discard the highest dice.
+#infernal-enrapturess Within Command range, Daemons of Slaanesh wizards have +1 to cast and enemies have -1.
+#infernal-familiar The wizard also knows Doombolt or Winds of Chaos. After a miscast with this spell they can no longer cast it.
+#infernal-puppet When an enemy wizard within 15" casts a spell, you may make them roll an extra D6 and discard the highest. Not in combat.
+#iridescent-corona Anyone shooting at the model has -1 to hit.
+#iron-rimmed-shield Shield. +1 attack, made with an ordinary hand weapon.
+#ironhide-talisman Enemies re-roll natural 6s to wound this character (not for automatic hits).
+#ironspike-shield Shield. In combat each natural 1 an enemy rolls to hit or wound the character causes it a hit at S 3, AP -1. Bretonnian Exiles only.
+#itxi-grub One use. Take a Toughness test before casting a spell: +3 to the roll if passed, lose 1 W if failed.
+#jade-amulet Killing Blow only takes 1 W from the character, and armour and Regeneration work against it.
+#jade-armour-of-beichai Full plate armour, a 5+ Ward save and Magic Resistance (-2).
+#jade-blade-of-the-great-fleet The bearer has Regeneration (5+).
+#jade-lion The character and their unit re-roll failed Fear, Panic, Rally and Terror tests.
+#jagged-dagger Before casting a spell you may kill a model from the character's own unit and add its W to the result.
+#jaguar-standard When pursuing, roll an extra D6 and discard the lowest.
+#judgement A two-handed weapon: each wound takes 2 W.
+#kineater Friendly models within Command range re-roll failed Panic and Rally tests. General only.
+#laurels-of-victory Each unsaved wound caused by the character counts as 2 towards the combat result.
+#learned-feng-shi-bo The wizard knows one more spell.
+#levitating-shield A shield that can be used in combat together with a two-handed weapon.
+#lion-standard The unit automatically passes Fear and Terror tests.
+#longstrider The character has +1 M.
+#longstriders A unit without heavy or full plate armour has Vanguard.
+#lord-of-the-night In the Command sub-phase pass a test on the character's own Leadership: one unit of Fell Bats, Bat Swarms or Dire Wolves within 12" recovers D6 W.
+#lore-familiar The wizard chooses spells from their lore instead of rolling.

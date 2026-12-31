@@ -1,0 +1,134 @@
+#blessed-triptych A unit with a Blessed Triptych is Stubborn.
+#grisly-totem Works like a Braystaff. Enemies within 6" also have -1 Ld.
+#braystaff Choose at the start of combat: used to attack it is a great weapon, used to defend it is a hand weapon that also gives 5+ armour.
+#warplock-musket On a natural 1 to hit, roll a D6: on a 1 the shooter loses 1 W.
+#bloodflail The Strength bonus only applies in the first round of combat.
+#blunderbuss No penalties for long range, for Multiple Shots or for Stand & Shoot.
+#fanatic-ball-and-chain Any unit, friend or foe, that a Fanatic passes through (or that moves through a Fanatic) takes D6 hits at S 5, AP -3.
+#wolf-hammer On a turn it charged at least 3", it gives +2 S instead of +1.
+#spectral-scythe-cairn-wraith Armour does not work against it (Ward and Regeneration do).
+#steam-cannon Shoots like a cannon (Cannon Fire), straight ahead only. Misfire: the model loses 1 W.
+#steam-cannonade Shoots straight ahead only. For the number of shots see Cannonade.
+#swamp-breath An unsaved wound forces a Panic test, as if from heavy casualties.
+#swarming-mass Always wounds on a 4+, whatever the target's T.
+#dread-halberd No supporting attacks on a turn it charged.
+#long-spear Infantry only. No supporting attacks on a turn it charged. Strike First only works against enemies who charged.
+#furnace-hammer Before attacking, roll an Artillery dice: the result is the weapon's Strength. Misfire: Burlok loses 1 W and does not attack.
+#warplock-pistol On a natural 1 to hit, roll a D6: on a 1 the shooter loses 1 W.
+#polearm Choose a profile at the start of combat: one-handed (a shield can be used) or two-handed. No supporting attacks on a turn it charged.
+#brace-of-drakefire-pistols Has separate profiles for shooting and for combat.
+#steam-gun-empire Armour does not work against it (Ward and Regeneration do).
+#handmaidens-spear On a turn the model was charged, it has +1 I against the chargers.
+#serpentine-tail The model must make one of its attacks with this weapon.
+#light-cannon A hit causes D3 hits instead of one.
+#fumes-of-contagion Armour does not work against it (Ward and Regeneration do).
+#rivet-gun A hit causes D3 hits instead of one.
+#bonegrinder-giants-club Strength and AP depend on which giant attack is rolled.
+#root-eruption Shoots like a stone thrower (Bombardment) with a 3" template (5" for a Gargantuan Treeman Ancient). Misfire: the model loses 1 W. The Strength in brackets and Multiple Wounds (D3+1) apply to the model under the centre of the template.
+#bombard Shoots like a cannon (Cannon Fire). Misfire D6. 1: destroyed. 2–3: the crew lose 1 W and it does not shoot. 4–5: it does not shoot. 6: it shoots with a result of 2, but cannot shoot next round.
+#serrated-maw The model must make one of its attacks with this weapon (two with Two Heads).
+#writhing-tail D3 extra attacks per model, always made with this weapon.
+#lash-and-buckler Improves the model's armour by 1.
+#spectral-scythe-black-coach Armour does not work against it (Ward and Regeneration do).
+#petrifying-gaze Rolls to wound against the target's Initiative instead of its Toughness. Armour does not work (Ward and Regeneration do).
+#plague-censer The Strength bonus only applies in the first round of combat. In combat the model re-rolls natural 1s to wound.
+#sky-lantern-bombs Once per battle, after moving within 6" of an enemy that is not in combat, roll a D6. 1: the model loses 1 W. 2: the enemy loses 1 W. 3–4: a 5" template that scatters D6", S 5, AP -2. 5–6: two 3" templates that scatter D6", S 5, AP -2.
+#goring-horns The model may make one of its attacks with this weapon.
+#long-rifle It can target a specific model in a unit, such as a champion or a character.
+#burning-braziers The unit's longbows have Flaming Attacks.
+#troll-vomit One extra attack for each troll touching the enemy. It hits automatically, at the very end of the combat.
+#briny-breath An unsaved wound gives the enemy -1 I until your next turn.
+#ravager-harpoon One of the crew shoots it instead of a repeater crossbow.
+#iron-hail-gun No penalties for long range, for Multiple Shots or for Stand & Shoot.
+#gnashing-maws The model may make one attack with this weapon. For each wound it causes this way, it recovers 1 W.
+#mace-tail One extra attack each turn, made with this weapon.
+#doom-flayer Impact Hits made with this weapon have AP -2.
+#cinderblast-bombs A hit causes D6+1 hits instead of one.
+#fiend-tail D3 extra attacks, always made with this weapon.
+#hand-weapon An ordinary weapon held in the hand. Every model has one unless stated otherwise. With a shield, infantry can use Parry.
+#defensive-stakes The stakes stand in front of the unit until it moves. A charge into its front is disordered and leaves the chargers Disrupted, and cavalry and chariots must take a Dangerous Terrain test.
+#venomous-tail The model must make one of its attacks with this weapon.
+#two-hand-weapons-additional-hand-weapon Two hand weapons: +1 attack, but no shield.
+#noxious-breath Armour does not work. An unsaved wound gives the enemy -1 WS until your next turn.
+#envenomed-sting The model may make one of its attacks with this weapon.
+#hurl-attack Shoots like a stone thrower (Bombardment) with a 3" template. Misfire: the model loses 1 W. The values in brackets and Multiple Wounds (D3+1) apply to the model under the centre of the template.
+#poisoned-wind-mortar Shoots like a stone thrower (Bombardment) with a 3" template, using the Black Powder Misfire table. The Strength in brackets applies to the model under the centre of the template.
+#doomfire Shoots like a stone thrower (Bombardment) with a 3" template, using the Hellcannon Misfire table. An unsaved wound forces a Panic test.
+#slashing-talons-lizardmen Multiple Wounds (D3) only works against monsters.
+#cannon-of-khorne The cannonball works like a cannon (Cannon Fire), and the scatter shot like a Breath Weapon. Misfire: the model loses 1 W.
+#ceremonial-halberd No supporting attacks on a turn it charged.
+#great-blade Choose the profile at the start of each round of combat.
+#ratling-gun The number of shots is the total of two Artillery dice. Uses the Black Powder Misfire table.
+#rancid-maw The model must make one of its attacks with this weapon.
+#serrated-maws All attacks from Extra Attacks (+remaining Wounds) are made with this weapon.
+#flail The Strength bonus and Armour Bane (1) only work against enemies the model charged this turn.
+#leadbelcher-gun Two ways to shoot. Scatter shot causes D3 hits instead of one.
+#grenade-launching-blunderbuss A hit causes D3+1 hits instead of one.
+#venom-surge The model may make one of its attacks with this weapon.
+#bilesword Regeneration does not work against it (armour and Ward do).
+#demolition-rockets Shoots like a stone thrower (Bombardment) with a 3" template, using the Black Powder Misfire table. The values in brackets and Multiple Wounds (D6) apply to the model under the centre of the template.
+#asrai-spear No supporting attacks on a turn it charged. When charged in the front, it has +1 I against the chargers.
+#cathayan-lance Cavalry, monsters and chariots only. The Strength and AP bonuses only work against enemies the model charged this turn.
+#spidersilk-lobber Shoots like a stone thrower (Bombardment) with a 5" template. Misfire: the model loses 1 W. The values in brackets apply to the model under the centre of the template.
+#hochland-long-rifle It can target a specific model in a unit, such as a champion or a character.
+#fiery-breath-dark-elves Its Strength equals the model's remaining Wounds.
+#steam-drill Miners arriving from reserve re-roll the dice to come on if their Prospector has this weapon.
+#grand-cannon Shoots using Cannon Fire, without BS. Uses the Black Powder Misfire table.
+#infernal-incendiaries Shoots like a stone thrower (Bombardment) with a 5" template, using the Black Powder Misfire table. An unsaved wound forces a Panic test.
+#plagueflail The Strength bonus only applies in the first round of combat.
+#poisonous-tail The model may make one of its attacks with this weapon.
+#warpfire-thrower Shoots like a flamethrower (Column of Fire), using the Black Powder Misfire table. An unsaved wound forces a Panic test.
+#fire-rain-rocket Choose one type of rocket each turn. Both shoot like a stone thrower (Bombardment) using the Black Powder Misfire table: Bastion Rockets with a 3" template, Rocket Battery with a 5" template.
+#pigeon-bombs Instead of shooting, pick an enemy within 24" and roll a D6. 1: a 3" template on your own model, S 4, AP -1. 2–3: nothing. 4–5: one hit at S 5, AP -2. 6: a 3" template on the target, S 4, AP -1.
+#cavernous-maw The model must make one of its attacks with this weapon.
+#warp-grinder The Weapon Team and its unit have Ambushers.
+#halberd AP -2 on a turn it charged, against the enemies it charged.
+#giants-club Strength and AP depend on which giant attack is rolled.
+#doom-diver Shoots like a stone thrower (Bombardment). After it scatters, you may move the 3" template by D3". If it shoots without line of sight and rolls "Hit!", it scatters the Artillery dice result minus D3.
+#warplock-jezzail On a natural 1 to hit, roll a D6: on a 1 the shooter is slain.
+#blood-of-hashut One use. Replaces the model's normal attacks with a single one: if it hits, the unit or model takes D6 hits. To wound, roll the target's armour value (such as 5+ against heavy armour). Armour does not work. Flaming and Magical Attacks.
+#cannon-of-the-sky-titans The cannonball works like a cannon (Cannon Fire), and the scatter shot like a Breath Weapon. Misfire D6. 1: the model is destroyed. 2–3: the gun cannot shoot for the rest of the battle. 4–6: it cannot shoot this round or the next.
+#hunting-spear Only on a turn it charged. Otherwise the model uses a hand weapon.
+#morning-star The Strength bonus and Armour Bane (1) only work against enemies the model charged this turn.
+#scraplauncher-catapult Shoots like a stone thrower (Bombardment) with a 5" template. The values in brackets and Multiple Wounds (2) apply to the model under the centre of the template. Misfire D6. 1: the model is destroyed. 2–3: it cannot shoot for the rest of the battle. 4–6: it cannot shoot this round or the next.
+#gunpowder-bombs A hit causes D3 hits instead of one.
+#decapitating-strike One extra attack each turn, made with this weapon.
+#soporific-breath Armour does not work against it (Ward and Regeneration do).
+#venom-sting A Rot Fly makes one of its attacks with this weapon.
+#poisoned-wind-globes A hit causes D3 hits instead of one. On a natural 1 to hit, roll a D6: on a 1 your own unit takes D3 hits.
+#darkforged-weapon A hand weapon with a quality rolled before the battle (D6): 1 Flaming Attacks, 2 Hatred (all enemies), 3 Multiple Wounds (D3), 4 Magic Resistance (-1), 5 S+1, 6 a wizard has +1 to cast, anyone else improves AP by 1.
+#dragon-fire-bombs A hit causes D3+1 hits instead of one.
+#fireglaive Has separate profiles for shooting and for combat.
+#venom-spray Always wounds on a 5+, whatever the target's T.
+#hailshot-blunderbuss No penalties for long range, for Multiple Shots or for Stand & Shoot. When at least 20 models shoot at the same target, they re-roll natural 1s to wound.
+#enchanted-arrows The unit chooses one type of arrow for its Asrai longbows. Arcane Bodkins: AP -2. Hagbane Tips: Poisoned Attacks. Moonfire Shot: Flaming and Magical Attacks. Swiftshiver Shards: Multiple Shots (2). Trueflight Arrows: Ignores Cover and Quick Shot.
+#lance Cavalry and monsters only. It can only be used on a turn the model charged, and the Strength and AP bonuses only work against the enemies it charged. Otherwise the model fights with a hand weapon.
+#billowing-death A natural 6 always wounds. Armour does not work (Ward and Regeneration do).
+#naptha-bombs A hit causes D3+1 hits instead of one.
+#distensible-jaw The model must make one of its attacks with this weapon.
+#arcane-bodkins The Asrai longbow has AP -2.
+#cavalry-spear Cavalry, monsters and chariots only. The Strength and AP bonuses only apply on a turn it charged. No supporting attacks on that turn.
+#hagbane-tips The Asrai longbow has Poisoned Attacks.
+#throwing-spear Only on a turn it charged. Otherwise the model uses a hand weapon.
+#moonfire-shot The Asrai longbow has Flaming Attacks and Magical Attacks.
+#thrusting-spear Infantry only. Two ranks fight, but there are no supporting attacks on a turn the unit charged. When charged in the front, the unit has +1 I against the chargers.
+#ironfist Counts as an extra hand weapon and improves armour by 1. Does not work together with a magic weapon.
+#swiftshiver-shards The Asrai longbow has Multiple Shots (2).
+#brace-of-ogre-pistols Has separate profiles for shooting and for combat.
+#trueflight-arrows The Asrai longbow has Ignores Cover and Quick Shot.
+#harvester-cannon Shoots grapeshot like a cannon (Needs More Nails). Misfire: the model loses 1 W.
+#baleful-torrent Shoots like a flamethrower (Column of Fire). Misfire: the model loses 1 W.
+#plaguesword Regeneration does not work against it (armour and Ward do).
+#lampreys-bite Multiple Wounds (D3) only works against monsters.
+#brace-of-pistols Has separate profiles for shooting and for combat.
+#warpfire-blast Shoots like a stone thrower (Bombardment) with a 3" template. Misfire: the model loses 1 W. The values in brackets and Multiple Wounds (D3+1) apply to the model under the centre of the template.
+#light-armour 6+ armour: a 6 on a D6 saves the wound. A weapon's AP makes this roll worse.
+#heavy-armour 5+ armour. A weapon's AP makes this roll worse.
+#full-plate-armour 4+ armour. A weapon's AP makes this roll worse.
+#shield Improves armour by 1 (such as from 6+ to 5+). With a weapon that Requires Two Hands, the shield does not work in combat.
+#barding Armour for a mount: improves armour by 1.
+#spears There are several kinds of spear, each with its own profile (thrusting, throwing, cavalry). They usually let the second rank fight.
+#helblaster-volley-gun For the number of shots see Helblaster. Uses the Black Powder Misfire table.
+#helstorm-rocket-battery Several 3" templates: see Helstorm. Uses the Black Powder Misfire table.
+#screaming-skull-catapult Shoots like a stone thrower (Bombardment) with a 3" template, using the Stone Thrower Misfire table. The values in brackets and Multiple Wounds (D3+1) apply to the model under the centre of the template.
+#dreadquake-mortar Shoots like a stone thrower (Bombardment) with a 5" template, using the Black Powder Misfire table. The values in brackets and Multiple Wounds (D6) apply to the model under the centre of the template.

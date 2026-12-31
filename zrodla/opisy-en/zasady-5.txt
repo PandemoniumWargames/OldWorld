@@ -1,0 +1,62 @@
+#ghoulish-glamour Before attacking this model in combat an enemy takes a Leadership test. If they fail, they only hit on a natural 6.
+#daemonic-locus Friendly units with the same deity within 12" lose 1 fewer wound from Daemonic Instability, and a double 6 does not remove them, it just costs the normal number of wounds.
+#knightly-pledges-of-honour A unit with the Questing Vow (in a Questing Host, with any Chivalrous Vow) can make a pledge. Write it on your list and show it to your opponent. It works once per battle.
+#great-censer Stomp Attacks have AP -2. Enemies within 3" of the model have -1 T (minimum 1).
+#armies-of-zandri The general rides a Skeleton Chariot, and each 1000 pts also needs one more character on a chariot and a unit of chariots. Zandrian Charioteers (+3 pts per model): Impact Hits with AP -1 and re-roll 1s for Dangerous Terrain.
+#pledge-of-the-beast-slayer One per army. +50 VP if the unit destroys monstrous infantry, monstrous cavalry, a monstrous creature or a behemoth in combat.
+#witch-bane All wizards within Command range, friends too, have -2 to casting rolls.
+#armies-of-lybaras Requires a Skeleton Archers unit per 1000 pts and Sepulchral Stalkers or Necropolis Knights. One unit of archers can be upgraded to Royal Archers (+3 pts per model): BS 3 and Volley Fire after moving and with Stand & Shoot.
+#parry-wood-elves With a hand weapon and shield, or an Asrai spear and shield, the unit's armour is improved by 1 in combat.
+#blessings-of-chaos At the start of combat roll a D6; the effect lasts until the end of the phase. 1–2: Poisoned Attacks. 3–4: attacks with AP -2. 5–6: +1 T.
+#scrying-pool Bound spell, Power Level 2, 9+, even in combat. Until your next turn the model re-rolls natural 1s to hit.
+#solar-engine The Bastiladon has Solar Radiance (Cold Blooded units within 6" have +1 I) and Beam of Chotec (Bound spell, Power Level 2, 9+, 24": 3D3 hits at S 5, AP -2, Flaming).
+#the-chivalrous-vows Knightly vows: the Knight's, Questing and Grail Vow. The model has one of them and uses its rules.
+#woodland-ambush After the terrain is set up, the Wood Elves player adds one wood (3" to 9"), outside the opponent's zone and more than 12" from the centre of the table.
+#armies-of-quatar Ushabti are available as Core, Necroserpents as Special and Venerable Ushabti as Rare. Ushabti can be upgraded to Alabaster Sentinels (+2 pts per model): Indomitable (2).
+#solar-radiance Friendly Cold Blooded units within 6" have +1 I.
+#pledge-of-liberation +50 VP if at the end of the battle the whole unit is in the opponent's deployment zone.
+#accursed-reliquary Necromantic Undead within Command range have +1 M and +1 I.
+#leader-of-the-pack-beastmen The model stands at the back of a unit of Primal Warhounds, with the hounds always in front.
+#daemonic-alignment A daemon belongs to one deity. A unit must be of one deity, and a character can only join their own or units with no allegiance.
+#armies-of-bhagar Each 1000 pts requires a character on a Skeletal Steed and a unit of Skeleton Horsemen. Bhagaran Cavalry (+2 pts): WS 3 and First Charge. Bhagaran Horse Archers (+2 pts): BS 3 and Vanguard.
+#pledge-of-honourable-warfare One per army. The unit has Furious Charge. If it does not win a round of combat against a unit armed with missile weapons, the opponent gets 100 VP.
+#blasphemous-tome All wizards within Command range, enemies too, have +1 to casting rolls. On a miscast they roll on the table twice and apply both results.
+#beam-of-chotec Bound spell, Power Level 2, Magic Missile, 9+, 24": 3D3 hits at S 5, AP -2, Flaming.
+#marks-of-chaos A model has only one Mark, and the whole unit has the same one. A character with one god's Mark can join units with the same Mark, with Undivided or with no Mark. The bonuses do not apply to the mount.
+#cumbersome This weapon cannot be used for Stand & Shoot.
+#hellbound 6+ Ward save against non-magical attacks, Fear (or Terror if the model already had Fear) and Magical Attacks. Once per battle re-roll one Scatter or Artillery dice. It has -1 on Misfire tables.
+#feed An attack on one model it is touching. If it hits, D3 automatic wounds with no armour allowed (Ward and Regeneration work).
+#pledge-of-protection One per army. +50 VP if the unit controls an objective at the end of the battle.
+#balefire-brazier Enemy wizards within 15" need a casting value 1 higher.
+#avalanche-of-flesh A 3" template on the centre of the target: hits at the model's S, AP -2, on friends too.
+#forming-the-lance A wedge: 1 model in the first rank, 2 in the second, 3 in the third and so on. The standard bearer and the rest of the command group stand in the first two ranks.
+#mark-of-khorne The model has Frenzy.
+#warped-tintinnabulation A friendly unit within 15" healed by Invocation of Nehek recovers 1 more W on a 4+. Units within 15" also lose 1 fewer wound from Unstable.
+#two-heads The Imperial Griffon has +1 A.
+#pledge-of-swift-rebuttal Questing Knights only. The unit has Counter Charge, but each of its failed charges gives the opponent 50 VP.
+#bonegrinder-giant-attacks Instead of normal attacks roll a D6; the result depends on the type of target. Small targets: 1–2 Crush Underfoot, 3–4 Grind its Bones, 5–6 Vomit. Large: Crush Underfoot, Vomit, Mighty Swing. The largest: Wallop, Mighty Swing, 'Eadbutt.
+#helblaster The number of shots is the total of three Artillery dice. One Misfire: -1 to hit. Two: no shot and the Misfire table. Three: 30 shots at -1 to hit, and the gun is destroyed.
+#crush-underfoot A 5" template on the centre of the target: hits at the model's S, AP -3, on friends too.
+#pledge-of-annihilation One per army. The unit has +1 WS and must charge whenever it can. After destroying an enemy unit in combat or pursuit it has Hatred (all enemies) for the rest of the battle.
+#terracotta-sentinel A Terracotta Sentinel has Regeneration (6+).
+#mark-of-nurgle An enemy attacking the model in combat must re-roll natural 6s to hit.
+#manoeuvring-a-lance A wedge cannot turn or redress the ranks. It can wheel (measured from the second rank), move backwards, move sideways and reform.
+#guardians-of-the-temple In combat the model re-rolls natural 1s to hit.
+#lightning-strike Draw a straight line 8D6" long from the model. Every model on the line, friends too, takes a hit with a strength from the Artillery dice. Misfire: 1 the machine explodes, 2–4 a shot at S 6 in a random direction, 5–6 no shot.
+#mark-of-slaanesh +1 I in the first round of combat. A unit made up mostly of such models automatically passes Panic tests.
+#carrion-feeders Enemies fighting the model have -1 I.
+#the-lance-in-combat Only the leading model touches the enemy, but all models on the outside of the wedge fight. +1 Rank Bonus for each rank with enough models and +1 to the combat result with Unit Strength 5 or more. A flank charge breaks the wedge.
+#jade-sentinel A Jade Sentinel knows one spell of your choice from Battle Magic or Elementalism and casts it as a Bound spell with Power Level 3.
+#helstorm Needs no line of sight. Place D3 templates on the target, each scattering by the Artillery dice result (on a "Hit!" minus the crew's BS). Misfire: that rocket does not launch, and after shooting you roll on the Misfire table.
+#obsidian-sentinel Magic Resistance (-2). An enemy wizard within 12" takes a Leadership test before casting a spell: -3 to the roll if they fail, -1 if they pass.
+#poisoned-wind Always wounds on a 6+, whatever the target's T. Armour does not work (Ward and Regeneration do). Those who use this weapon are immune to it.
+#bugmans-cart In the Command sub-phase a dwarf unit within 6" of the cart, out of combat, has +1 M until the end of the turn. Not cumulative.
+#grind-its-bones Each model in the target's fighting rank takes an Initiative test. Failing it means death. Characters can use "Look Out, Sir!".
+#blunting-the-lance The wedge breaks when the leading model does not touch the enemy, after a disordered charge, or when it is charged without Counter Charge. The unit immediately moves into Close Order.
+#granite-sentinel Armour improved by 1. Multiple Wounds does not work on it: an unsaved wound costs only 1 W.
+#casualty-removal You can remove models from a wedge from the middle of the last rank.
+#miners-cart Dwarfs within 3" of the cart, out of combat, can shoot and Stand & Shoot as if with Blasting Charges. If destroyed in combat, it explodes on a 4+: everyone within 3" takes D6 hits at S 3, AP -1, Flaming.
+#warpaint 6+ Ward save against all wounds. The model cannot wear armour but can have a shield.
+#assorted-weapons Each of the War Wagon's crew has a different weapon: blunderbuss, long rifle, repeating rifle, ball & chain, hooked halberd and man-catcher. In combat each uses it or a hand weapon.
+#scurrying-masses Within 3" of a friendly unit the model adds that unit's Rank Bonus to its Leadership (maximum 10).
+#vomit The flame template on the target: hits at S 5, AP -2, on friends too.

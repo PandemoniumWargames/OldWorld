@@ -48,8 +48,14 @@ wr(join(A,'teksty/szkoly.json'),JSON.stringify(LO));
 const TT='troop-types-in-detail/',TYP={RI:'press-of-battle massed-infantry parry',HI:'steady-in-the-ranks press-of-battle massed-infantry parry',MI:'clumsy',Sw:'insignificant no-one-cares undisciplined',LCa:'split-profile-cavalry cavalry-support',HCa:'split-profile-cavalry cavalry-support',MCa:'split-profile-cavalry clumsy',WB:'undisciplined',LCh:'split-profile-chariots iron-shod-wheels churning-wheels firing-platform',HCh:'split-profile-chariots scythed-wheels lumbering iron-shod-wheels firing-platform',MCr:'ridden-monster lumbering',Be:'ridden-monster lumbering thunderstomp',WM:'split-profile-war-machine were-not-paid-to-fight weapon-of-war'};
 for(const[t,r]of Object.entries(TYP))OP['typ/'+t].r=r.split(' ').map(x=>{const k=x=='ridden-monster'?'characters/characters-and-ridden-monsters':TT+x;if(!OP[k])console.warn('Zasada typu bez opisu:',k);return[x.startsWith('split')?'Split Profile':x=='were-not-paid-to-fight'?"We're Not Paid to Fight":WL(x).replace(/ In The /,' in the '),k]});
 wr(join(A,'teksty/opisy.json'),JSON.stringify(OP));
+// 4b. angielski: opisy pod tymi samymi kluczami i słownik napisów
+const OE={},SL={d:{},w:[]};
+for(const f of readdirSync(join(Z,'opisy-en')).sort()){const pre=PRE[f.split(/[-.]/)[0]];for(const w of rd(join(Z,'opisy-en',f),'utf8').split('\n')){const m=w.match(/^#(\S+)\s+(.+)$/);if(m)OE[m[1].includes('/')?m[1]:pre+'/'+m[1]]=m[2].trim()}}
+for(const k in OP)if(OP[k].o&&!OE[k])console.warn('Brak angielskiego opisu:',k);for(const k in OE)if(!OP[k]?.o)console.warn('Angielski opis bez polskiego:',k);
+for(const f of readdirSync(join(Z,'en')).sort())for(const w of rd(join(Z,'en',f),'utf8').split('\n')){if(!w.trim()||w[0]=='#')continue;const[a,b]=w.split(' ⇒ ');if(!b)console.warn('Zła linia słownika:',w);else if(a[0]=='~')SL.w.push([a.slice(1),b]);else{if(SL.d[a]&&SL.d[a]!=b)console.warn('Dwa tłumaczenia:',a);SL.d[a]=b}}
+wr(join(A,'teksty/opisy-en.json'),JSON.stringify(OE));wr(join(A,'teksty/en.json'),JSON.stringify(SL));
 // 5. pliki do pracy bez internetu; skrót treści daje nową wersję pamięci
-const PLIKI=['index.html','styl.css','czcionki.css','app.js','model.js','herby.js','bitwa.js','czary.js','wymiana.js','qr.js','teksty/szkoly.json','teksty/opisy.json','teksty/scenariusze.json','teksty/sciaga.json','teksty/zmiany.json','silnik.js','manifest.webmanifest','ikony/ikona.svg','ikony/ikona-192.png','ikony/ikona-512.png','ikony/apple-180.png',...readdirSync(join(A,'dane')).map(f=>'dane/'+f)];
+const PLIKI=['index.html','styl.css','czcionki.css','app.js','model.js','herby.js','bitwa.js','czary.js','wymiana.js','jezyk.js','qr.js','teksty/szkoly.json','teksty/opisy.json','teksty/scenariusze.json','teksty/sciaga.json','teksty/zmiany.json','teksty/en.json','teksty/opisy-en.json','silnik.js','manifest.webmanifest','ikony/ikona.svg','ikony/ikona-192.png','ikony/ikona-512.png','ikony/apple-180.png',...readdirSync(join(A,'dane')).map(f=>'dane/'+f)];
 const h=createHash('sha256');for(const f of PLIKI)h.update(rd(join(A,f)));
 wr(join(A,'sw.js'),`// Plik tworzy zrodla/buduj.mjs
 const W='pow-${h.digest('hex').slice(0,12)}',P=${JSON.stringify(PLIKI)};

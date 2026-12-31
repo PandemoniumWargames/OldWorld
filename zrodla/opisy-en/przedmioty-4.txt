@@ -1,0 +1,128 @@
+#rune-of-blazing-fury The model has Flaming Attacks.
+#rune-of-burning The war machine has Flaming Attacks.
+#rune-of-cleaving Improves the weapon's AP by 1 for each rune of this kind.
+#rune-of-concussive-force A unit that is hit has Stupidity until your next turn.
+#rune-of-confusion A charge into the unit's front is disordered.
+#rune-of-courage The unit automatically passes Fear and Terror tests.
+#rune-of-endless-battle On a turn it charged, each attack that causes an unsaved wound immediately gives another attack. The extra attacks and Impact Hits do not give more.
+#rune-of-fear The unit has Fear.
+#rune-of-fire The weapon has Flaming Attacks.
+#rune-of-forging One use. Re-roll one Misfire on the Artillery dice.
+#rune-of-fortitude +1 T for each rune of this kind.
+#rune-of-fury +1 A for each rune of this kind.
+#rune-of-grit The model has +1 T.
+#rune-of-iron The model has +1 W.
+#rune-of-luck One use. Re-roll one failed roll to hit, to wound or for armour.
+#rune-of-might +1 S for each rune of this kind.
+#rune-of-molten-steel The weapon has Flaming Attacks.
+#rune-of-parrying Enemies attacking the bearer in combat have -1 to hit.
+#rune-of-passage The character and their unit have Move Through Cover.
+#rune-of-preservation Killing Blow and Multiple Wounds only take 1 W.
+#rune-of-rapid-fire The weapon has Multiple Shots (2) and Quick Shot.
+#rune-of-reloading The war machine can shoot every turn, even after a malfunction the turn before.
+#rune-of-shielding 6+ Ward save, improved by 1 for each further rune of this kind.
+#rune-of-skewering The bolt thrower has +1 S, and armour does not work against it.
+#rune-of-speed +1 I for each rune of this kind.
+#rune-of-spellbreaking One use. Automatically dispels a spell.
+#rune-of-stone One use. Re-roll one failed armour roll for each rune of this kind.
+#rune-of-striking +1 WS for each rune of this kind.
+#rune-of-the-beast-ascendant Bestigor, Gor and Ungor Herds within Command range have +1 Ld (maximum 10).
+#rune-of-the-dauntless The model always issues and accepts challenges, and in a challenge re-rolls failed rolls to hit.
+#rune-of-the-dishonoured On its last wound the model has a 3+ Ward save. It gives no VP if killed, but if it survives the opponent gets VP equal to its cost.
+#rune-of-the-furnace 3+ Ward save against Flaming Attacks.
+#rune-of-the-hateful The model has Hatred (all enemies).
+#rune-of-the-reckless Frenzy and +1 to hit in combat, but enemies also have +1 to hit this model.
+#rune-of-the-true-beast Enemy monsters within 6" have -1 WS.
+#rune-of-warding One use. A 2+ Ward save against one wound.
+#rune-of-wrath The model has +1 A.
+#runefang Always wounds on a 2+, whatever the target's T.
+#sacrament-of-the-lady One use. +2 to cast a spell.
+#sacred-incense Anyone shooting at the character and their unit has -1 to hit.
+#scale-of-false-promise Heavy armour, +1 T and +1 W, but the character has Stupidity. If they already had it, they add 1 to the roll for this test.
+#scarab-brooch A unit with From Beneath the Sands can emerge within 18" of a Liche Priest instead of 12".
+#sceptre-of-de-noirot Invocation of Nehek twice in the Command sub-phase. Roll a D6 for each use: on a 1 the character loses 1 W.
+#sceptre-of-power +1 to cast and dispel. On any natural double the character takes a hit at S 10, AP -3.
+#scimitar-of-skultar A blade: each wound takes 2 W.
+#scimitar-of-the-sun-resplendent A flaming sword with D3 extra attacks.
+#scourge-of-the-burdened Casts Call of the Wild as a Bound spell with Power Level 2.
+#scout-kindred Quick Shot and Scouts.
+#scroll-of-awakening Magic Missile, 9+, 27": a 3" template on the centre of the target, hits at S 4, AP -2.
+#scroll-of-binding One use. When casting a spell, roll 3D6 instead of 2D6. Two 1s on any of the dice are a miscast.
+#scroll-of-deathly-whispers One use. Casts Deathly Cabal instead of one of the character's own spells.
+#scroll-of-disruption Once per turn, re-roll a dispel roll (all the dice).
+#scroll-of-fiery-convocation One use. Casts Fireball instead of one of the character's own spells.
+#scroll-of-invocation One use. A spell is cast without a roll, with the lowest result needed. The enemy can dispel it as normal.
+#scroll-of-obfuscation One use. Casts Confounding Convocation instead of one of the character's own spells.
+#scroll-of-righteous-smiting Enchantment, 7+, Remains in Play: war machines within Command range re-roll one Artillery or Scatter dice per turn.
+#scroll-of-summoning Enchantment, 8+, 21": a friendly unit recovers D3 W, and its Regeneration is improved by 1 until your next turn.
+#scroll-of-the-outcast-dead Magical Vortex, 8+, 18", Remains in Play: the 3" template is difficult terrain that scatters D6" each turn. A unit that moves through it, or that it moves over, takes a hit at S 4, AP -2 with Multiple Wounds (D3), and takes a Panic test if wounded.
+#scroll-of-transmogrification One use. Instead of dispelling: the spell works, then the caster must roll their level or less on a D6. Otherwise they turn into a frog: characteristics (except W) drop to 1, with no spells or equipment. They turn back on a 4+ each turn.
+#scroll-of-urgency Conveyance, 7+, 21": a friendly unit that has already moved this phase (but not after a failed charge) moves again.
+#scroll-of-withering Hex, 8+, 21", even on an enemy in combat: until your next turn -1 S, -1 I, and no Ward save or Regeneration.
+#scrolls-of-wei-jin The wizard knows one more spell, but can cast at most as many per turn as their level.
+#sea-guard Can only ride a Lothern Skycutter and may take a warbow for free. Has Naval Discipline and Rallying Cry.
+#sea-raiders-crest The unit has Fear, or Terror if it already had Fear. Wolves of the Sea only.
+#seal-of-xing-po You may swap two of the spells rolled for two signature spells from the Lore of Yang or the Lore of Yin.
+#seed-of-rebirth Regeneration (5+).
+#serpent-staff A Liche Priest's two-handed, poisoned staff.
+#shadow-magnet Anyone shooting at the character and their unit has -1 to hit.
+#shadow-stalker No mount and no heavy or full plate armour. Bow of Avelorn for free. Has Ambushers, Evasive, Fire & Flee, Move Through Cover and Scouts.
+#shadowed-mantle Light armour. Within 6" of a friendly unit the character cannot be shot at or targeted by spells, even if they are the closest.
+#shield-of-ghrond Shield. Attacks against this character have -1 S.
+#shield-of-nan-gau Shield. Armour is improved by 2 (to 2+ at best) on a turn the character was charged.
+#shield-of-ptra Shield. Enemies attacking the character in combat have -1 WS.
+#shield-of-the-gorgon Shield. Enemies touching the model have -1 A (minimum 1). Knightly Order only.
+#shield-of-the-mirror-pool Shield. When a Magic Missile wounds the character, the caster takes a hit at S 5, AP -2.
+#shield-of-the-warrior-true Shield and a 5+ Ward save against wounds in the Shooting phase.
+#shroud-of-iron The character and their unit have a 6+ Ward save against non-magical templates.
+#shroud-of-the-ancestor The unit has Hatred (Dwarfs).
+#sigil-of-asuryan One use. Automatically dispels a spell (but not a perfect invocation).
+#sigil-of-centuries Enemies within 6" have -1 I.
+#sigil-of-smoke-and-powder Anyone shooting at the character and their unit has -1 to hit.
+#sigil-of-the-mage-queen One use. +2 to cast a spell.
+#silver-mirror One use. When dispelling, roll an extra D6 and discard the lowest. If successful, the caster takes a hit at S 4, AP -2. Two 1s: Outclassed.
+#silvery-wand The wizard knows one more spell.
+#siren-song One use. At the start of the enemy's charges, pick a unit that could charge this model. It takes a Leadership test and must charge if it fails.
+#siren-standard An enemy charged by the unit must pass a Leadership test to flee (Fire & Flee included). If it fails, it Holds.
+#siriennes-locket Multiple Wounds only takes 1 W from the character.
+#skalm One use. In the Command sub-phase, recovers 1 W and has +1 T until your next turn.
+#skavenbrew One use. In the Command sub-phase, out of combat, pass a test on the character's own Leadership: until your next turn they and their unit have Frenzy.
+#skavenpelt-banner The unit has Frenzy and Hatred (Skaven).
+#skin-of-man Scouts and Vanguard.
+#skirmishers-blade When fighting an enemy's flank or rear, re-rolls failed rolls to wound.
+#skull-of-katam The character and every wizard within 3", enemies included, have +1 to cast.
+#skull-staff Dispel range +3" and +1 to dispel.
+#skull-totem The unit (except mounts) has Furious Charge.
+#skullplucker A blade that strikes first and has Killing Blow.
+#slayers-hourglass Enemy monsters touching the model have -1 WS.
+#sloppity-bilepiper Daemons of Nurgle that start their move within Command range have +1 M.
+#slug-skin Enemies attacking the model and its unit in combat have -1 to hit.
+#sorcerous-void Magic Resistance (-D3). Roll the D3 before deployment.
+#sorrows-end A sword: +1 S, and each wound takes 2 W.
+#soul-of-stone You may change a result on the Miscast table by +1 or -1.
+#spangleshard 4+ Ward save, but a natural 1 on this roll destroys the item.
+#sparkly-wizard-finda Magic Resistance (-2) and Hatred (enemy Wizards).
+#spear-of-talsyn A magic spear with AP -1.
+#spear-of-twilight Always wounds on a 3+, whatever the target's T.
+#spell-eater The model can dispel spells as a level 2 wizard.
+#spell-familiar The wizard knows one more spell.
+#spelleater-axe Gives the bearer Magic Resistance (-2).
+#spellshield Shield and a 5+ Ward save against Magic Missiles, Magical Vortexes and Assailments.
+#spellthieving-sword A wounded enemy wizard forgets one random spell for the rest of the battle.
+#spirit-lantern The character has Terror and re-rolls natural 1s to wound daemons and the Undead.
+#spirit-longma-spear Cavalry, monsters and chariots only. The Strength and AP bonuses only work on a turn it charged.
+#spiteful-shield Shield. In combat each natural 1 an enemy rolls to hit or wound the character causes it a hit at S 4 with no AP.
+#spoilpox-scrivener Daemons of Nurgle within Command range re-roll natural 1s to hit.
+#squintsoffens-marvellous-magnifier The character and their unit have no penalty for long range. City-state of Nuln only.
+#staff-of-aeons A model hit in combat has its armour worsened by 1 for the rest of the battle. Mortuary Cult only.
+#staff-of-awakening Infantry or cavalry restored with Arise! recovers another D3 W.
+#staff-of-baduumm +D3 to cast. Double 1 or double 6: a 5" template on the character, hits at S 6, AP -1, and the staff is destroyed.
+#staff-of-change A wounded enemy takes a Toughness test. If it fails, it loses all its remaining W.
+#staff-of-quietude In the Command sub-phase pass a Leadership test: all spells that Remain in Play end, yours included.
+#staff-of-solidity One use. You may skip a roll on the Miscast table.
+#staff-of-the-lost-sun Has separate profiles for shooting and for combat.
+#stalwart-rune The war machine has +1 to its combat result.
+#standard-of-chaotic-glory Daemons within Command range have +1 Ld (maximum 10).
+#standard-of-hellish-vigour The unit has Reserve Move.
+#standard-of-mornings-chill Casts Swirling Mists as a Bound spell with Power Level 2.
+#standard-of-seeping-decay In combat the unit re-rolls natural 1s to wound.

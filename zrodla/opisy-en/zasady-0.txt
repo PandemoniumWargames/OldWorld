@@ -1,0 +1,189 @@
+#swiftstride When the whole unit has this rule, its maximum charge range goes up by 3". You may add a D6 to its charge, flee and pursuit rolls (decide before rolling).
+#regeneration After losing a wound, roll a D6. A result of X or more restores it, but it still counts towards the combat result. Rules that affect armour do not change this roll.
+#move-through-cover Difficult and dangerous terrain does not reduce Movement. Re-roll 1s in Dangerous Terrain tests.
+#warband The unit adds its Rank Bonus to its Leadership (maximum 10) and may re-roll its charge roll. The bonus does not work when the unit is fleeing, or for Restraint and Impetuous tests. A character without this rule does not benefit from it.
+#immune-to-psychology When most of its models have this rule, the unit automatically passes Fear, Panic and Terror tests, but cannot choose to flee as a charge reaction.
+#hatred In the first round of combat, re-roll failed rolls to hit against the enemies named in brackets.
+#stomp-attacks X automatic hits at the model's unmodified S, made at the very end of the combat. The model's base must touch an enemy.
+#magic-resistance Enemy spells cast at a unit containing such a model have a penalty of X to the casting roll. Several sources do not add up; only the highest penalty counts.
+#fear Affects enemies with a lower Unit Strength. Before charging a unit with Fear they must pass a Leadership test, or the charge fails and the unit stays put. In combat, failing the test gives -1 to hit models with Fear. The test is taken once per turn. Models with Fear are immune to Fear.
+#impact-hits X automatic hits at the model's unmodified S, at the start of combat, before challenges. Only after a charge of at least 3" and when touching an enemy.
+#stubborn The first time the unit has to take a Break test, it may automatically Fall Back in Good Order instead, even if the enemy outnumbers it more than two to one. A character does not pass this rule on to a unit.
+#first-charge If the unit's first charge of the battle succeeds, the target is Disrupted (loses its Rank Bonus) until the end of the Combat phase.
+#terror The target of a charge takes a Leadership test and must flee if it fails. When the winning side of a combat has Terror, the losers have -1 Leadership for the Break test. A model with Terror also causes Fear.
+#armour-bane A natural 6 to wound improves this weapon's AP by X. For example, AP -1 with Armour Bane (1) becomes AP -2.
+#large-target The model gets no benefit from cover. It can be seen over other units and can see over them (except other Large Targets). A unit shooting at it shoots with one more rank.
+#counter-charge A reaction to a charge from the front by cavalry, a chariot or a monster: the unit turns and moves D3+1" towards the enemy, and both units count as having charged. Not possible when the enemy is closer than its Movement. Once per turn.
+#elven-reflexes +1 Initiative (maximum 10) in the first round of every combat. Does not apply to the mount.
+#furious-charge +1 Attacks on a turn the model charged at least 3".
+#rallying-cry In the Command sub-phase, out of combat, the character picks one fleeing unit within their Command range. It takes a Rally test at once. If it fails, it can try again at the usual time.
+#fly The model can fly, using a move of X. It passes over models and terrain and needs no Leadership test to march near an enemy. It cannot end its move on another unit, on impassable terrain or within 1" of an enemy. Does not work for follow up or pursuit. Characters with and without Fly cannot join up in one unit.
+#indomitable The unit loses X fewer wounds from Unstable. Not cumulative; only the highest value counts.
+#nehekharan-undead The Undead cannot march (unless flying) and have Fear, Immune to Psychology, Unbreakable and Unstable. Only characters with the same rule can join them.
+#necromantic-undead The Undead cannot march (unless flying) and have Fear, Immune to Psychology, Unbreakable and Unstable. Only characters with the same rule can join them.
+#impetuous If the unit is able to charge, it takes a Leadership test. If it fails, it must declare a charge.
+#horde The unit's maximum Rank Bonus is 1 higher.
+#unbreakable After losing a combat the unit takes no Break test; it automatically Gives Ground (moves back 2"). Characters without this rule cannot join it, and the other way round.
+#magical-attacks Attacks and hits are magical, so they can wound Ethereal models, for example. Every spell and every hit from a magic item also has this rule.
+#resolute -1 to flee and pursuit rolls (minimum 1). Does not apply to Chaos Dwarf characters on mounts.
+#loner Such a character cannot be the general or join a unit without this rule. A character without Loner cannot join a unit that has it.
+#mark-of-chaos-undivided Re-rolls failed Fear, Panic and Terror tests.
+#ensorcelled-weapons A single ordinary hand weapon has AP -1 and Magical Attacks. Does not work with two weapons, with another weapon or for the mount.
+#poisoned-attacks A natural 6 to hit gives +2 to the roll to wound. Works when shooting and in combat, but not with spells, magic weapons, automatic hits or when a 7+ is needed to hit.
+#fire-and-flee A charge reaction: the unit shoots as with Stand & Shoot, then flees, rolling 2D6 and discarding the lower dice. Not possible when the enemy is closer than its Movement.
+#flammable No Regeneration roll against wounds from Flaming Attacks.
+#armoured-hide The armour of the model and its rider is improved by X. A model without armour counts as having 7+.
+#primal-fury At the start of combat the unit takes a Leadership test. If it passes, it re-rolls natural 1s to hit until the end of the phase.
+#motley-crew The unit can mix different models with different weapons and armour. Each attacks with its own weapon and Initiative. In combat use the armour of most of the fighting rank; against shooting, the armour of most of the unit.
+#vanguard After deployment the unit can make a normal move without marching. It then cannot charge in its first turn.
+#evasive Once per turn, when an enemy chooses the unit as a shooting target, it may Fall Back in Good Order from the shooter. Only then does the enemy shoot.
+#gaze-of-the-gods In the Command sub-phase you may roll a D6 for the character (not the mount). 1: Stupidity for the rest of the battle. 2: +1 I until your next turn. 3: +1 T until your next turn. 4: +1 WS for the rest of the battle. 5: +1 A for the rest of the battle. 6: +1 S and Ld for the rest of the battle.
+#detachment The unit can be fielded as a detachment: a smaller unit that accompanies a large Regimental Unit.
+#fast-cavalry In Open Order the unit can make a Quick Turn even if it marched. All its models must have this rule, characters included.
+#veteran Re-rolls failed Leadership tests. A Break test is not a Leadership test.
+#regimental-unit This unit can be accompanied by detachments.
+#daemonic Daemons have a 5+ Ward save against non-magical attacks and Daemonic Instability, Fear, Immune to Psychology, Magical Attacks, Unbreakable and Warp-spawned. Only characters with the same rule can join them.
+#strike-first In combat the model's Initiative is 10 (before other modifiers). Cancels out with Strike Last.
+#levies The unit cannot use the general's Leadership or re-rolls from the battle standard. In return, other units take no Panic test when Levies flee from combat.
+#timmm-berrr When the model drops to 0 W, the winner of a roll-off chooses whether it falls forwards, sideways or backwards. Units touching it on that side take D6 hits at its S and AP -1.
+#blessings-of-the-lady After deployment the army may pray instead of rolling for the first turn (the opponent then wins that roll). Models with this rule have a 6+ Ward save, or 5+ against attacks of S 5 or more. They lose it when they flee or refuse a challenge. Does not work when both armies are Bretonnian.
+#valour-of-ages The unit may re-roll a failed Panic test caused by heavy casualties or by friends fleeing through it.
+#choppas On a turn it charged, re-roll natural 1s to wound and improve the weapon's AP by 1. Does not work with a magic weapon or for the mount.
+#scouts The unit can be deployed after all others, anywhere more than 12" from enemies. It then cannot charge in the first turn.
+#khopesh A single ordinary hand weapon has AP -1. Does not work with two weapons, with another weapon or for the mount.
+#chaos-armour-warriors-of-chaos The model has a Ward save of X+ against all wounds. A wizard can wear this armour without penalty.
+#celestial-forged-armour-x The model has a Ward save of X+ against all wounds. A wizard can wear this armour without penalty.
+#scurry-away +1 to every flee roll.
+#frenzy +1 Attacks on a turn it charged and on the turn after a follow up move (not for the mount). The unit automatically passes Fear, Panic and Terror tests, but must charge when it can, cannot flee as a charge reaction and cannot hold back from pursuit. Losing a round of combat removes Frenzy.
+#gromril-weapons A single ordinary hand weapon has AP -1. Does not work with two weapons, with another weapon or once a weapon rune is inscribed.
+#gromril-armour Re-roll natural 1s for armour.
+#dry-as-dust After each wound from Flaming Attacks the opponent rolls a D6. On a 4+ the model loses 1 more wound.
+#cleaving-blow A natural 6 to wound in combat denies infantry (regular and heavy), cavalry (light and heavy) and war beasts their armour and Regeneration rolls. Ward saves work.
+#fear-of-elves All elves cause Fear in these models.
+#blood-rage If the Primal Fury test is passed with a double, the unit also gains Frenzy, even if it had lost it earlier.
+#random-attacks Instead of a fixed number of attacks, roll the dice shown in the profile each time the model attacks, separately for each model.
+#shieldwall Once per battle, on a turn the unit was charged, it can Give Ground instead of Falling Back in Good Order. It must be in Close Order and use shields.
+#peasantry Within 6" of a knight with a Vow who is not fleeing, the unit can use that knight's Leadership. This unit's banner gives the enemy no points. A character with this rule can only join units with Peasantry.
+#reserve-move At the end of its Shooting phase the unit can make a normal move without marching, if it has not charged, marched or fled earlier.
+#will-of-the-dragons The unit may re-roll a failed Panic test taken when friends are destroyed within 6" or flee through it.
+#ignore-goblin-panic The unit takes no Panic tests because of goblins: when they are killed or flee from combat within 6", or run through it.
+#foe-render Under Primal Fury a single ordinary hand weapon has AP -2. Does not apply to the mount or to other weapons.
+#ambushers The unit can start in reserve. From round 2, roll a D6 at the start of your turn: on a 4+ it arrives in Compulsory Moves from any table edge, at least 8" from enemies. In round 5 it arrives automatically.
+#drilled Before moving, the unit can change its number of ranks for free (redress the ranks). It needs no Leadership test to march within 8" of an enemy. A character who joins it also counts as Drilled.
+#ithilmar-weapons When fighting with a single ordinary hand weapon, re-roll natural 1s to hit. Does not apply to the mount.
+#killing-blow A natural 6 to wound in combat denies infantry and cavalry their armour and Regeneration rolls. If unsaved, the wound takes all remaining W. Ward saves work.
+#flaming-attacks The attacks are fiery: models with Flammable have no Regeneration against them. The model also causes Fear in war beasts and swarms. Does not apply to this model's spells or magic weapons.
+#stupidity At the start of its turn, a unit that is not in combat takes a Leadership test. If it fails, then until its next turn it does not move, shoot, cast or dispel spells, and must Hold if charged. A stupid character passes this rule on to their unit and mount.
+#arrows-of-asaph When shooting, the unit never applies modifiers to hit, good or bad.
+#the-knights-vow The knight takes no Panic tests because of units with Peasantry. Cannot join up with characters or units with Peasantry.
+#infernal-favour The unit loses X fewer wounds from Daemonic Instability. Not cumulative; only the highest value counts.
+#run-with-the-pack While there is a Beast Keeper in the unit, the beasts are not Undisciplined and do not fear Flaming Attacks. The unit moves at the Movement of most of its models.
+#random-movement Instead of a fixed move, roll the dice, and the model moves in Compulsory Moves. It cannot march or declare a charge and can only wheel. If it reaches an enemy this counts as a charge, and the enemy must Hold.
+#dwarf-crafted No -1 to hit penalty for Stand & Shoot.
+#tree-spirit Can only join up and share Leadership with models that have the same rule.
+#cold-blooded For Fear, Panic and Terror tests, roll an extra D6 and discard the highest.
+#deathblow When the model is killed in combat, the killer's unit takes a hit at S 3 and AP -1. In a challenge the killer takes it.
+#martial-prowess +1 WS in the first round of combat. The unit can also make supporting attacks to its flanks and rear.
+#master-of-battle Empire Knights, Inner Circle Knights or Demigryph Knights with this model have Immune to Psychology.
+#curse-of-the-necropolis When the model is killed by an attack, the killer's unit takes a Leadership test. If it fails, it takes D3 hits at S 2 with no AP.
+#eternal-hatred Hatred against High Elves works in every round of combat, not just the first. Does not apply to the mount.
+#inner-circle In combat the model re-rolls natural 1s to hit. Does not apply to the mount.
+#ignore-panic The unit takes no Panic tests because of friends without this rule (destroyed or fleeing from combat within 6", or running through it).
+#waaagh Once per battle, in the Command sub-phase, the character takes a test on their own Leadership. If passed, then until your next turn they, their mount and the orc unit they have joined re-roll natural 1s to hit and have +1 to the combat result.
+#finest-warhorses For charge, flee and pursuit rolls you may re-roll dice showing a natural 1 before discarding a dice.
+#ignores-cover Shots ignore the penalties for partial and full cover.
+#warpstone-weapons A single ordinary hand weapon has AP -1 and Magical Attacks. Does not work with two weapons or with another weapon.
+#ogre-charge The AP of Impact Hits is improved by the unit's current Rank Bonus. Does not apply to the mount.
+#razor-tusks On a turn it charged, the AP of this animal's tusks is improved by 1.
+#feigned-flight After fleeing as a charge reaction (Flee or Fire & Flee), the unit rallies at once at the end of its move.
+#da-boyz An army building rule: each Black Orc Mob needs one Black Orc Warboss or Big Boss, and the other way round.
+#quell-impetuosity Units with Impetuous within 6" re-roll a failed test to see whether they must charge.
+#chariot-runners Friendly chariots can see through these models and drive through the unit when it is in Skirmish formation. A chariot within 1" counts for the unit's coherency.
+#the-quickening-storm The model has a 5+ Ward save against Magic Missiles and Magical Vortexes. When hit by Storm Call it has +1 I and +1 A until your next turn.
+#blood-greed Under Frenzy the model gets +2 Attacks instead of +1, but only rolls one D6 when pursuing.
+#tree-whack Once per turn the model swaps one attack for a Tree Whack. An enemy of your choice takes an Initiative test. If it fails, it takes D3 hits at this model's S with no armour allowed (Ward and Regeneration work).
+#daemon-of-tzeentch Hatred (Daemons of Nurgle). A wizard has +1 to casting rolls, but a natural double 1 still fails.
+#giant-attacks Instead of its normal attacks, the giant picks an enemy unit and rolls a D6: 1 'Eadbutt, 2 Belly Flop, 3–4 Mighty Swing, 5 Thump with Club, 6 Jump Up & Down.
+#pick-up-and Instead of its normal attacks, the giant grabs a foot soldier. An infantry unit takes an Initiative test, and one model dies if it fails. Then on a 4+ the giant tries again; on a 1–3 it stops.
+#drunken At the start of your turn, out of combat, roll a D6. 1: the unit has Random Movement (D6+2) until your next turn. 2–5: nothing. 6: it has Frenzy until your next turn.
+#murderous When fighting with a single ordinary hand weapon, re-roll natural 1s to wound. Does not apply to the mount.
+#daemon-of-slaanesh Hatred (Daemons of Khorne), maximum charge range +1", and +1 to charge and pursuit rolls.
+#howdah The behemoth carries a crew on its back: monster and crew have separate profiles, and the crew shoot in every direction (360°).
+#brayhorn From round 2, in the Command sub-phase, the general (a Beastlord or Wargor) can take a Leadership test. If passed, roll again for Ambushers that did not arrive this turn.
+#ethereal Treats all terrain as open and passes through impassable terrain (but cannot end its move in it). Only Magical Attacks wound it. Can only join up with Ethereal models.
+#herdstones A stone up to 6" across, impassable, placed outside the enemy's zone and more than 6" from the centre of the table. It is controlled by the closest unit within 6" with Unit Strength 5 or more, which gains Magic Resistance (-1). If that unit is Beastmen, then within 12" they re-roll natural 1s to wound in combat, their wizards have +1 and enemy wizards -1 to cast, and enemies have -1 Ld for Fear, Panic and Terror tests. Control at the end gives 200 VP.
+#talismanic-tattoos 6+ Ward save against all wounds.
+#harmony-of-stone-and-steel A unit with this character re-rolls failed Leadership tests to redirect a charge, for Restraint and to reform after catching a fleeing enemy.
+#tusker-charge On a turn it charged, the boar's tusks have S +1 and AP -1. Does not apply to the rider or the chariot.
+#monster-handlers The monster is accompanied by handlers who add their own attacks in combat. After an unsaved wound, roll a D6: on a 1–4 the monster loses it, on a 5+ one of the handlers dies. When the monster dies, the handlers are removed too.
+#daemon-of-nurgle Hatred (Daemons of Tzeentch). Enemies attacking this model in combat re-roll natural 6s to hit.
+#obsidian-blades A single ordinary hand weapon has AP -1. Does not work with two weapons, with another weapon or for the mount.
+#mastery-of-the-elemental-winds Once per turn, a wizard within 6" of another wizard with this rule adds +1 to a casting roll.
+#prayers-of-sigmar In the Command sub-phase choose a prayer and pass a test on the character's own Leadership. Hammer of Sigmar: the character and a unit within Command range re-roll natural 1s to hit and to wound in combat. Shield of Faith: the character and their unit have a 5+ Ward save in the Shooting phase. Soulfire: an enemy unit fighting the character takes D6 hits at S 3, AP -2, Flaming and Magical. The effects last until your next turn.
+#unstable After losing a combat the unit loses 1 extra wound for each point of difference in the combat result, before the Break test and with no Regeneration.
+#bull-gors Impact Hits have AP -1.
+#aura-of-the-lady A unit with this character has Magical Attacks.
+#shield-of-the-lady In a unit of knights with a Vow and Unit Strength 10 or more, the character can withdraw to the rear. They do not attack and cannot be attacked, but still cast spells and give the unit their Leadership and rules.
+#my-will-be-done In the Command sub-phase pass a test on the character's own Leadership. Then until your next turn the character, their mount and their unit get one of these: +D3 Movement, +1 WS or +D3 Initiative (maximum 10).
+#dark-vitality The general's death does not affect these models, and they can march as normal when not in a unit without this rule.
+#daemon-of-khorne Hatred (Daemons of Slaanesh) and +1 S on a turn it charged. Does not apply to the mount.
+#blackshard-armour 5+ Ward save against wounds from Flaming Attacks. A wizard can wear this armour without penalty.
+#warp-spawned No Regeneration against wounds from Magical Attacks. Can only join up with models that have the same rule.
+#backstab When fighting an enemy's flank or rear, the unit re-rolls failed rolls to hit.
+#rune-lore The model dispels spells like a wizard. Anvil of Doom: range 24", +3 to the roll. Runelord: 21", +2. Runesmith: 18", +1.
+#slayer Always wounds on a 4+, whatever the target's T.
+#dispersed-formation In Skirmish formation the models can stand up to 3" apart (instead of 1"), but only see in their front 90° arc.
+#the-arrow-of-kurnous After deployment, if the enemy general is within 36", one such model can shoot: the general takes a hit at S 3 with no armour or Regeneration. In return the opponent has +1 to the roll for the first turn.
+#lion-cloak Improves armour by 1 (to 2+ at best) against non-magical shooting.
+#suffer-not When writing your list, choose the hunter's speciality, which also applies to their unit. The Witch: Hatred (enemy wizards) and Magic Resistance (-2). The Revenant: Hatred (Undead) and Flaming Attacks. The Mutant: Hatred (Warriors of Chaos and Beasts of Chaos) and Magic Resistance (-1). The Daemon: Hatred (Daemonic) and Magical Attacks.
+#prayers-of-ulric In the Command sub-phase choose a prayer and pass a test on the character's own Leadership. Battle Howl: the character and an infantry or cavalry unit add D3 to their charge roll. Winter's Chill: enemies attacking the character and their unit re-roll natural 6s to hit. Wrath of Winter: the character and their unit have Multiple Wounds (2). The effects last until your next turn.
+#mob-rule In an orc unit with Unit Strength 10 or more the character has +1 to casting rolls.
+#storm-call Bound spell, Power Level 1, Magic Missile, 7+, even in combat. Every unit within 6", friend or foe, and the model itself take D3 hits at S 4, AP -1.
+#arise In the Command sub-phase, out of combat, pass a test on the character's own Leadership. Then one Nehekharan Undead unit within 12" recovers wounds: infantry and swarms the wizard's level + D3, cavalry and war beasts the level + 1, monstrous infantry and cavalry and light chariots the level, others 1.
+#from-beneath-the-sands In the Command sub-phase, out of combat, take a test on the character's own Leadership. If passed, one unit of Ambushers in reserve arrives within 12" of the character and more than 6" from enemies. It cannot charge this turn. If failed, it waits at least until your next turn.
+#ithilmar-armour-ithilmar-barding Re-roll 1s in Dangerous Terrain tests. A wizard can wear this armour without penalty.
+#hold-the-line The character and their unit automatically pass Panic tests.
+#feel-no-pain 6+ Ward save against non-magical attacks, or 5+ when the attack has S 5 or more.
+#grand-master-of-the-knights-panther Harald re-rolls one dice showing a natural 1 in the charge roll. Can only join units of the Order of the Knights Panther.
+#skilled-duellist If Harald kills an enemy in a challenge on a turn he charged, he can issue a second challenge at once and fight it in the same round.
+#ancestral-grudge Hatred (enemy characters), also for Longbeards or Hammerers the character joins.
+#forgefire A unit with this character has Armour Bane (2) and Flaming Attacks.
+#dances-of-loec At the start of combat choose a dance for the whole unit until the end of the phase. Whirling Death: AP improved by 2. Storm of Blades: +1 attack. The Shadows Coil: 4+ Ward save. Woven Mist: enemies have -1 to hit.
+#sworn-protector A hit on a Nehekharan monarch within 3" can be transferred to this model.
+#lileaths-blessing Once per turn the model re-rolls a failed casting roll.
+#verminous-valour In a unit with Unit Strength 10 or more, the character can withdraw to the rear (not during a challenge). They do not attack and cannot be attacked, but the unit still uses their Leadership.
+#aquatic Difficult and dangerous water terrain (rivers, marshes, ponds) does not reduce Movement. Agree before the game what counts as water.
+#grand-strategist Units within Command range can use this character's Leadership, just like the general's. Once per turn, a unit in that range that has won a combat can Fall Back in Good Order instead of pursuing.
+#cathayan-cataphracts After a follow up move, the unit counts as having charged in the next turn.
+#slayer-of-dragons Always wounds on a 4+, and each unsaved wound caused to a behemoth has Multiple Wounds (D3).
+#breath-of-change Once per battle, instead of another breath attack, Galrauch places the flame template. Every model hit, yours included, takes a Toughness test and is slain outright if it fails.
+#mark-of-tzeentch Flaming Attacks and Magic Resistance (-1). A wizard in a unit with this mark and Unit Strength 10 or more has +1 to cast.
+#spirit-of-galrauch Take a Leadership test at the start of your turn. If it fails, Galrauch has a wizard level of 1 and one spell per turn, Random Movement (2D6), and in combat aims D3 attacks at himself.
+#two-headed-dragon In a single Shooting phase the dragon uses Dark Fire of Chaos or Fumes of Contagion, never both.
+#slaughterers-call When the model has Frenzy, its unit gains it too.
+#bestial-charge +1 S on a turn it charged at least 3".
+#the-grail-vow Immune to Psychology, Magical Attacks, Stubborn and permanent Blessings of the Lady without praying. The model cannot refuse a challenge. Only characters with the same Vow and a Handmaiden of the Lady can join the unit.
+#the-questing-vow Stubborn and re-rolls failed Fear, Panic and Terror tests. The model takes no Panic tests because of Peasantry. Cannot have a lance. Cannot join up with Peasantry, and a character with the Knight's Vow cannot join the unit.
+#stony-stare At the start of the Combat phase, enemies touching the model take an Initiative test. If they fail, they take D3 hits at S 2 with no armour allowed (Ward and Regeneration work).
+#spectral-hounds Only Magical Attacks wound the hounds, and while at least one is alive Orion cannot be shot at.
+#blessings-of-asuryan 5+ Ward save against wounds from Flaming Attacks.
+#naval-discipline The unit can Stand & Shoot however close the enemy is, and then change its number of ranks for free. Does not work when it is joined by a character without this rule.
+#grinding-wheels Stomp Attacks have AP -2 (they do not work against behemoths). Low linear obstacles are open ground for the model.
+#release-the-fanatics Fanatics hide in Night Goblin units. At the start of any turn the unit can release them within 3". In Compulsory Moves they move 2D6" (first in a chosen direction, later in a random one) and pass through units. They cannot be charged but can be shot at. They die on a double for their move, when they touch terrain and when they touch each other.
+#immovable-object After deployment the crew cannot move this model in Remaining Moves. It can still turn and follow up.
+#slayer-of-daemons Always wounds on a 4+, and each unsaved wound caused to a behemoth or a Warp-spawned model has Multiple Wounds (D3).
+#stand-back-chief Within 3" of a friendly war machine the character cannot be shot at or targeted by a spell.
+#fight-me The model issues and accepts challenges like a character.
+#ghostsight In combat the Cygor re-rolls failed rolls to hit against wizards and enemies with magic items, a Ward save or Regeneration.
+#soul-eater An enemy wizard within 12" takes a Leadership test before casting a spell. If they fail it and the spell then fails, this counts as a miscast.
+#swallow-whole In the Command sub-phase, a Ghorgon in combat picks an enemy infantry unit, which takes an Initiative test. If it fails, one model dies and the Ghorgon recovers 1 W.
+#peasants-duty The character and their unit can Give Ground instead of Falling Back in Good Order and take no Panic test when Levies flee from combat. Levies units within Command range re-roll a failed Panic test.
+#aura-of-the-fay When he loses his last wound the Green Knight vanishes, but he can be awakened again, each time with -1 to the roll and -1 W (minimum 1). The enemy only gets VP for him once.
+#blessed-knight 5+ Ward save against all wounds.
+#guardian-of-the-sacred-sites The Green Knight does not start on the table. Roll a D6 at the start of your turn: on a 3+ (automatically in round 5) he appears in natural terrain, such as a wood. Later he can move from one natural terrain feature to another in Remaining Moves.
+#the-wyrm-slayer If Sir Cecil kills monstrous infantry, monstrous cavalry, a monstrous creature or a behemoth in combat, he has Terror for the rest of the battle.
+#the-exiles-vow Stubborn and Veteran. The model takes no Panic tests because of units with Levies or Peasantry.
+#father-of-beasts Centigor Herds within Command range may re-roll the dice on the Drunken table.
+#the-sons-of-ghorros One Centigor unit in an army with Ghorros can be upgraded for +2 pts per model: +1 WS, +1 Ld and Armour Bane (1).
+#troubadour-of-loec A Shadowdancer in a unit of Wardancers also uses the Dances of Loec.
+#guardians-of-the-wildwood When touching an enemy that causes Fear or Terror, the model has +1 A and Multiple Wounds (2).

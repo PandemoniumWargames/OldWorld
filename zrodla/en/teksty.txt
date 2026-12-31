@@ -1,0 +1,420 @@
+# teksty ze Ściągi, scenariuszy i listy zmian: polski ⇒ angielski
+Strategia ⇒ The planning phase
+Zdolności, czary wsparcia i zbieranie uciekających ⇒ Abilities, support spells and rallying
+Początek tury ⇒ Beginning of the turn
+Sprawdzasz, co dzieje się na starcie tury. ⇒ You check what happens at the start of the turn.
+Zakończ efekty, które trwały „do następnej tury”. ⇒ End effects that lasted "until your next turn".
+Zrób testy i użyj zasad, które mają w opisie Start of Turn. ⇒ Take tests and use rules that mention Start of Turn in their description.
+Sprawdź, czy scenariusz każe coś zrobić teraz. ⇒ Check whether the scenario tells you to do something now.
+Rozkazy ⇒ Giving orders
+Postacie używają swoich zdolności. ⇒ Characters use their abilities.
+Wybierz postać, która nie ucieka i ma zasadę działającą w Command. ⇒ Choose a character who is not fleeing and has a rule that works in Command.
+Powiedz, której zasady używa i na kim. Zrób test, jeśli jest potrzebny. ⇒ Say which rule they use and on whom. Take a test if one is needed.
+Powtórz dla pozostałych postaci. ⇒ Repeat for your other characters.
+Jedna postać nie użyje tej samej zasady dwa razy w tej podfazie. ⇒ A character cannot use the same rule twice in this sub-phase.
+Zaklinanie ⇒ Support magic
+Rzucasz klątwy na wroga i wzmocnienia na swoich. ⇒ You cast curses on the enemy and boosts on your own troops.
+Wybierz czarodzieja, który nie ucieka. ⇒ Choose a wizard who is not fleeing.
+Powiedz, jaki czar rzucasz i na kogo. ⇒ Say which spell you are casting and on whom.
+Rzuć 2D6 i dodaj połowę poziomu czarodzieja, w górę. Wynik musi być co najmniej równy wartości czaru. ⇒ Roll 2D6 and add half the wizard's level, rounding up. The result must be at least equal to the spell's casting value.
+Powtórz dla kolejnych czarów i czarodziejów. ⇒ Repeat for further spells and wizards.
+Możesz też spróbować rozproszyć wrogi czar, który został w grze (Remains in Play). ⇒ You can also try to dispel an enemy spell that has stayed on the table (Remains in Play).
+Nie rzucisz więcej czarów w turze, niż wynosi poziom czarodzieja. ⇒ You cannot cast more spells in a turn than the wizard's level.
+Każdego czaru próbujesz tylko raz na turę. ⇒ You can attempt each spell only once per turn.
+Czarodziej w walce może tu rzucić tylko czar z zasięgiem Self. ⇒ A wizard in combat can only cast a spell with range Self here.
+Cel nie może być w walce, chyba że opis czaru na to pozwala. ⇒ The target cannot be in combat, unless the spell's description allows it.
+Po każdym udanym czarze może spróbować go rozproszyć (Dispel). ⇒ After each successful spell they can try to stop it (Dispel).
+Zbieranie uciekających ⇒ Stopping your runaways
+Próbujesz zatrzymać swoje uciekające oddziały. ⇒ You try to stop your fleeing units.
+Dla każdego uciekającego oddziału rzuć 2D6. Wynik równy Ld lub niższy to sukces. ⇒ Roll 2D6 for each fleeing unit. A result equal to its Ld or lower is a success.
+Zostało mniej niż 50% modeli: -1 do Ld. Mniej niż 25%: udaje się tylko podwójna 1. ⇒ Fewer than 50% of the models left: -1 to Ld. Fewer than 25%: only a double 1 works.
+Sukces: oddział się zbiera i może od razu się przeformować. ⇒ Success: the unit rallies and can immediately reform.
+Porażka: ucieka dalej w Compulsory Moves. ⇒ Failure: it keeps fleeing in Compulsory Moves.
+Zebrany oddział nie szarżuje w tej turze, a przy strzelaniu liczy się, jakby się ruszył. ⇒ A rallied unit cannot charge this turn, and for shooting it counts as having moved.
+Ruch ⇒ Moving
+Szarże, ruchy przymusowe i zwykły ruch ⇒ Charges, compulsory moves and normal movement
+Zgłaszanie szarż i reakcje ⇒ Who attacks whom, and the answer
+Mówisz, kto kogo szarżuje, a przeciwnik odpowiada. ⇒ You say who charges whom, and your opponent responds.
+Zmierz odległość. Najdalsza możliwa szarża to M + 6". ⇒ Measure the distance. The longest possible charge is M + 6".
+Wskaż oddział i cel. Cel musi być widoczny i choć częściowo z przodu oddziału. ⇒ Pick a unit and a target. The target must be visible and at least partly to the unit's front.
+Zgłoś wszystkie szarże, zanim przeciwnik zacznie reagować. ⇒ Declare all charges before your opponent starts reacting.
+Nie szarżuje oddział, który walczy, ucieka albo zebrał się w tej turze. ⇒ A unit that is in combat, fleeing or rallied this turn cannot charge.
+Hold: czeka na szarżę. ⇒ Hold: waits for the charge.
+Stand & Shoot: strzela do szarżujących z -1 do trafienia. Nie może, gdy są bliżej niż ich własne M. ⇒ Stand & Shoot: shoots at the chargers at -1 to hit. Not possible when they are closer than their own M.
+Flee: ucieka. ⇒ Flee: runs away.
+Ruch szarży ⇒ Moving the chargers
+Sprawdzasz, czy szarże dojdą do celu. ⇒ You check whether the charges reach their targets.
+Rzuć 2D6, odrzuć niższą kość i dodaj M. Tyle cali ma szarża. ⇒ Roll 2D6, discard the lower dice and add M. That is how many inches the charge covers.
+Starczyło: dosuń oddział do wroga. ⇒ Far enough: move the unit into contact with the enemy.
+Nie starczyło: oddział rusza się w stronę celu o wynik wyższej kości. ⇒ Not far enough: the unit moves towards the target by the result of the higher dice.
+Powtórz dla każdej szarży po kolei. ⇒ Repeat for each charge in turn.
+Ruchy przymusowe ⇒ Moves you have no say in
+Ruszają się oddziały, które nie mają wyboru. ⇒ Units that have no choice move now.
+Najpierw rusz uciekające oddziały, każdy o 2D6". ⇒ First move fleeing units, 2D6" each.
+Potem inne ruchy przymusowe, na przykład Random Movement. ⇒ Then other compulsory moves, such as Random Movement.
+Pozostałe ruchy ⇒ Everyone else moves
+Rusza się reszta armii. ⇒ The rest of the army moves.
+Wybierz oddział i rusz go najwyżej o M. ⇒ Choose a unit and move it up to M.
+Albo maszeruj: do 2 × M. W 8" od wroga, który nie ucieka, marsz wymaga testu Ld. ⇒ Or march: up to 2 × M. Within 8" of an enemy that is not fleeing, marching requires a Ld test.
+W dowolnym momencie możesz rzucić czar Conveyance. ⇒ You can cast a Conveyance spell at any moment.
+Nie ruszy się oddział, który ucieka, szarżował albo ruszył się w Compulsory Moves. ⇒ A unit that is fleeing, charged or moved in Compulsory Moves cannot move.
+Po marszu oddział nie strzela w tej turze. ⇒ A unit that marched cannot shoot this turn.
+Nie wejdziesz teraz do walki. Do tego służy tylko szarża. ⇒ You cannot enter combat now. Only a charge does that.
+Strzelanie ⇒ Shooting at a distance
+Strzały i czary ofensywne ⇒ Missile fire and offensive spells
+Wybór oddziału i celu ⇒ Who shoots at what
+Wybierasz, kto strzela i do kogo. ⇒ You choose who shoots and at whom.
+Wybierz oddział z bronią strzelecką albo czarodzieja. ⇒ Choose a unit with missile weapons or a wizard.
+Sprawdź, czy widzi cel i czy cel jest w zasięgu. ⇒ Check that it can see the target and that the target is in range.
+Wskaż cel. ⇒ Pick a target.
+Czarodziej rzuca teraz czary Magic Missile i Magical Vortex. ⇒ A wizard now casts Magic Missile and Magical Vortex spells.
+Nie strzela oddział, który szarżował, maszerował, walczy albo ucieka. ⇒ A unit that charged, marched, is in combat or is fleeing cannot shoot.
+Nie strzelasz do wroga, który jest w walce. ⇒ You cannot shoot at an enemy that is in combat.
+Kroki od wyboru oddziału do testu Panic zrób dla jednego oddziału, a dopiero potem wybierz następny. ⇒ Go through all the steps, from choosing a unit to the Panic test, for one unit. Only then choose the next.
+Rzut na trafienie ⇒ Did the shots hit
+Sprawdzasz, ile strzałów trafiło. ⇒ You check how many shots hit.
+Strzela pierwszy szereg. ⇒ The front rank shoots.
+Rzuć D6 za każdy strzał. BS 3 trafia na 4+, a BS 4 na 3+. ⇒ Roll a D6 for each shot. BS 3 hits on a 4+, BS 4 on a 3+.
+Po -1 za: ruch w tej turze, cel dalej niż połowa zasięgu, częściową osłonę. ⇒ -1 each for: moving this turn, a target beyond half range, partial cover.
+Zranienie i pancerz ⇒ Did the hits hurt
+Trafienia zamieniają się w rany. ⇒ Hits turn into wounds.
+Za każde trafienie rzuć na zranienie. Równe S i T to 4+. ⇒ Roll to wound for each hit. Equal S and T means 4+.
+Przeciwnik rzuca na pancerz i odejmuje AP broni od rzutu. ⇒ Your opponent rolls for armour and subtracts the weapon's AP from the roll.
+Potem rzuca Ward save lub Regeneration, jeśli je ma. ⇒ Then they roll a Ward save or Regeneration if they have one.
+Straty i panika ⇒ Losses and panic
+Zdejmujesz modele i sprawdzasz, czy cel nie wpadł w panikę. ⇒ You remove models and check whether the target panics.
+Przeciwnik zdejmuje zabite modele. ⇒ Your opponent removes the slain models.
+Oddział, który w tej fazie stracił ponad 25% modeli, od razu testuje Ld (Panic test). ⇒ A unit that lost more than 25% of its models in this phase takes a Ld test at once (Panic test).
+Porażka: gdy ma jeszcze ponad 50% początkowych modeli, cofa się (Fall Back in Good Order). W innym razie ucieka. ⇒ Failure: if it still has more than 50% of its starting models, it pulls back (Fall Back in Good Order). Otherwise it flees.
+Wróć do wyboru kolejnego oddziału. ⇒ Go back to choosing the next unit.
+Walka wręcz ⇒ Hand-to-hand fighting
+Ciosy, wynik starcia i pościg ⇒ Blows, combat result and pursuit
+Wybór walki i ciosy ⇒ Pick a fight and strike
+Obie strony walczą, od najszybszych modeli. ⇒ Both sides fight, starting with the fastest models.
+Wybierz jedną walkę. Rozegraj ją do końca, zanim przejdziesz do następnej. ⇒ Choose one combat. Fight it to the end before moving on to the next.
+Atakują modele od najwyższej Initiative. Szarżujący dostaje +1 I za każdy cal szarży, najwyżej +3 od frontu. ⇒ Models attack in order from the highest Initiative. A charging unit gets +1 I for each inch it charged, up to +3 from the front.
+Rzuć na trafienie (WS), zranienie (S i T), a przeciwnik na pancerz. ⇒ Roll to hit (WS) and to wound (S and T), then your opponent rolls for armour.
+Czarodziej w walce może rzucić czar Assailment, gdy przyjdzie jego kolej według Initiative. ⇒ A wizard in combat can cast an Assailment spell when their turn comes in Initiative order.
+Assailment działa tylko na wroga, z którym czarodziej walczy. ⇒ Assailment only works on an enemy the wizard is fighting.
+Też atakuje i też może rzucić Assailment. ⇒ They attack too, and can also cast Assailment.
+Wynik starcia ⇒ Who won the fight
+Liczycie punkty. Więcej punktów wygrywa. ⇒ You both count points. The higher total wins.
++1 za każdą ranę, której przeciwnik nie wybronił. ⇒ +1 for each wound your opponent did not save.
++1 za każdy dodatkowy szereg (Rank Bonus), +1 za sztandar, +1 za Battle Standard. ⇒ +1 for each extra rank (Rank Bonus), +1 for a standard, +1 for the Battle Standard.
++1 za atak z boku, +2 za atak z tyłu, +1 za wyższą pozycję. ⇒ +1 for a flank attack, +2 for a rear attack, +1 for higher ground.
++1 za Close Order przy Unit Strength 10 lub więcej. ⇒ +1 for Close Order with Unit Strength 10 or more.
+Remis: walka trwa dalej w następnej turze. ⇒ A draw: the combat continues next turn.
+Test złamania ⇒ Does the loser run
+Przegrany sprawdza, czy wytrzyma. ⇒ The loser checks whether they hold.
+Przegrany rzuca 2D6 za każdy swój oddział w tej walce. ⇒ The loser rolls 2D6 for each of their units in this combat.
+Same kości wyższe niż Ld: oddział łamie się i ucieka. ⇒ The dice alone are higher than Ld: the unit breaks and flees.
+Kości mieszczą się w Ld, ale po dodaniu różnicy punktów już nie: Fall Back in Good Order, czyli odwrót w porządku. ⇒ The dice are within Ld, but not once the difference in points is added: Fall Back in Good Order, an orderly retreat.
+Mieści się nawet z różnicą albo wypadła podwójna 1: Give Ground, czyli 2" w tył. ⇒ Within Ld even with the difference, or a double 1: Give Ground, 2" back.
+Podążanie i pościg ⇒ Chasing the losers
+Zwycięzca decyduje, co dalej. ⇒ The winner decides what happens next.
+Restrain: zostajesz i się przeformowujesz. Potrzebny test Ld. ⇒ Restrain: you stay put and reform. Needs a Ld test.
+Follow up: idziesz za oddziałem, który zrobił Give Ground. ⇒ Follow up: you go after a unit that Gave Ground.
+Pursuit: gonisz oddział, który ucieka lub się cofa. Uciekający, którego dogonisz, jest zniszczony. ⇒ Pursuit: you chase a unit that is fleeing or falling back. A fleeing unit you catch is destroyed.
+Wybierz następną walkę. Gdy nie ma już żadnej, Twoja tura się kończy. ⇒ Choose the next combat. When there are none left, your turn ends.
+klątwa na wroga ⇒ a curse on the enemy
+Osłabia wrogi oddział. ⇒ Weakens an enemy unit.
+wróg ⇒ an enemy
+wzmocnienie swoich ⇒ a boost for your own troops
+Wzmacnia własny oddział. ⇒ Strengthens a friendly unit.
+własny oddział ⇒ a friendly unit
+czar ruchu ⇒ a movement spell
+Przesuwa lub przenosi własny oddział. ⇒ Moves or transports a friendly unit.
+magiczny pocisk ⇒ a magic projectile
+Trafia automatycznie. Czarodziej musi widzieć cel. ⇒ Hits automatically. The wizard must see the target.
+magiczny wir ⇒ a magic whirlwind
+Kładziesz okrągły szablon na polu bitwy, nie na modelach. Zostaje w grze. ⇒ You place a round template on the battlefield, not on models. It Remains in Play.
+miejsce na stole ⇒ a spot on the table
+magiczny cios w walce ⇒ a magic blow in combat
+Trafia automatycznie. Można go rzucić także w turze przeciwnika. ⇒ Hits automatically. It can also be cast in your opponent's turn.
+wróg w walce z czarodziejem ⇒ an enemy fighting the wizard
+ataki ⇒ number of attacks
+Ile kości rzuca model w walce wręcz. ⇒ How many dice the model rolls in combat.
+gracz, którego trwa tura ⇒ the player whose turn it is
+Jego przeciwnik to inactive player. ⇒ Their opponent is the inactive player.
+przebicie pancerza ⇒ how well it pierces armour
+Odejmujesz je od rzutu celu na pancerz. ⇒ You subtract it from the target's armour roll.
+rzut na pancerz ⇒ the armour roll
+Pierwsza obrona przed raną. AP ją pogarsza. ⇒ The first defence against a wound. AP makes it worse.
+czar z przedmiotu ⇒ a spell from an item
+Rzucasz go bez premii za poziom czarodzieja i bez ryzyka Miscast. ⇒ You cast it with no bonus for the wizard's level and with no risk of a Miscast.
+złamanie ⇒ the unit's nerve is gone
+Oddział przegrał walkę, nie wytrzymał i ucieka. ⇒ The unit lost a combat, did not hold and is fleeing.
+strzelanie ⇒ shooting skill
+Im wyższa, tym łatwiej trafić strzałem. ⇒ The higher it is, the easier it is to hit with shots.
+wartość czaru ⇒ the number a spell needs
+Tyle trzeba uzyskać na 2D6 z premią za poziom, żeby rzucić czar. ⇒ What you need to roll on 2D6 plus the level bonus to cast the spell.
+zwarty szyk ⇒ a tight formation
+Modele stoją w równych szeregach, podstawka przy podstawce. ⇒ Models stand in even ranks, base to base.
+zasięg dowodzenia ⇒ how far a leader's influence reaches
+Odległość, w której działa generał lub Battle Standard Bearer. ⇒ The distance at which the general or Battle Standard Bearer has an effect.
+rozproszenie ⇒ stopping a spell
+Próba zatrzymania czaru przeciwnika. Trzeba przebić jego wynik. ⇒ An attempt to stop an opponent's spell. You must beat its result.
+zakłócony szyk ⇒ the formation is disturbed
+Oddział traci Rank Bonus, na przykład przez teren lub atak z boku. ⇒ The unit loses its Rank Bonus, for example because of terrain or a flank attack.
+w walce ⇒ fighting
+Oddział styka się z wrogiem. ⇒ The unit is touching an enemy.
+odwrót w porządku ⇒ an orderly retreat
+Oddział cofa się i od razu sam się zbiera. ⇒ The unit moves back and immediately rallies by itself.
+walczący szereg ⇒ the rank that fights
+Szereg, który styka się z wrogiem i atakuje. ⇒ The rank that is touching the enemy and attacks.
+ucieczka ⇒ running away
+Oddział biegnie od wroga i nic nie robi, dopóki się nie zbierze. ⇒ The unit runs from the enemy and does nothing until it rallies.
+ustąpienie pola ⇒ a small step back
+Oddział cofa się o 2", ale nie ucieka. ⇒ The unit moves back 2" but does not flee.
+szybkość ⇒ speed
+Kto ma wyższą, ten atakuje wcześniej. ⇒ Whoever has it higher attacks earlier.
+dowodzenie ⇒ courage and discipline
+Test zdajesz, gdy na 2D6 wypadnie tyle samo lub mniej. ⇒ You pass a test by rolling that number or less on 2D6.
+ruch ⇒ movement
+O ile cali porusza się model. ⇒ How many inches the model moves.
+kolumna marszowa ⇒ a column for marching
+Wąski i głęboki szyk do szybkiego marszu. Nie wykona ruchu szarży. ⇒ A narrow and deep formation for a fast march. It cannot make a charge move.
+nieudane rzucanie ⇒ a spell gone wrong
+Podwójna 1 przy rzucaniu. Rzucasz w tabeli skutków. ⇒ A double 1 when casting. You roll on a table of consequences.
+luźny szyk ⇒ a loose formation
+Szeregi z zasadami, które ułatwiają ruch w terenie. ⇒ Ranks with rules that make moving through terrain easier.
+test paniki ⇒ a test of nerves
+Test Ld po dużych stratach albo gdy obok ginie lub ucieka swój oddział. ⇒ A Ld test after heavy losses, or when a friendly unit nearby is destroyed or flees.
+zebranie się ⇒ pulling themselves together
+Uciekający oddział wraca do gry po zdanym teście Ld. ⇒ A fleeing unit returns to the game after passing a Ld test.
+premia za szeregi ⇒ a bonus for deep ranks
+Punkty do wyniku starcia za pełne szeregi za pierwszym. ⇒ Points towards the combat result for full ranks behind the first.
+przeformowanie ⇒ rearranging the unit
+Oddział zmienia ustawienie szeregów i kierunek. ⇒ The unit changes how its ranks are arranged and which way it faces.
+regeneracja ⇒ healing back a wound
+Rzut D6 po utracie rany. Udany ją przywraca, ale rana i tak liczy się do wyniku starcia. ⇒ A D6 roll after losing a wound. If it succeeds the wound is restored, but it still counts towards the combat result.
+zostaje w grze ⇒ the spell stays active
+Czar działa, dopóki nie zostanie rozproszony, zakończony albo czarodziej nie zginie. ⇒ The spell works until it is dispelled, ended or the wizard dies.
+siła ⇒ strength
+Porównujesz ją z T celu, żeby zranić. ⇒ You compare it with the target's T to wound.
+zasięg na siebie ⇒ the caster is the centre
+Czar działa na czarodzieja lub wokół niego. Można go rzucić, będąc w walce. ⇒ The spell works on the wizard or around them. It can be cast while in combat.
+czar podstawowy szkoły ⇒ the lore's basic spell
+Możesz go wziąć zamiast jednego wylosowanego czaru. ⇒ You can take it instead of one spell you rolled.
+rozproszony szyk ⇒ a scattered formation
+Modele stoją luźno, bez szeregów. ⇒ Models stand loosely, without ranks.
+wytrzymałość ⇒ resilience
+Chroni przed zranieniem. ⇒ Protects against being wounded.
+siła oddziału ⇒ the size of a unit
+Suma modeli liczona według ich typu. Decyduje o wielu zasadach. ⇒ The total of the models, counted by their type. It decides many rules.
+punkty zwycięstwa ⇒ the final score
+Kto ma ich więcej na końcu, wygrywa. ⇒ Whoever has more of them at the end wins.
+rany ⇒ health
+Ile ran wytrzyma model, zanim zginie. ⇒ How many wounds the model can take before it dies.
+rzut ochronny ⇒ a protective roll
+Dodatkowa obrona po pancerzu. AP na nią nie działa. ⇒ An extra defence after armour. AP does not affect it.
+skręt ⇒ a turn
+Oddział skręca, obracając się wokół przedniego rogu. ⇒ The unit turns by pivoting around a front corner.
+walka wręcz ⇒ fighting skill
+Im wyższa, tym łatwiej trafić wręcz i trudniej zostać trafionym. ⇒ The higher it is, the easier it is to hit in combat and the harder to be hit.
+Tabele ⇒ Tables
+Trafienie w walce wręcz ⇒ To hit in combat
+Naturalna 1 zawsze chybia, a naturalna 6 zawsze trafia. ⇒ A natural 1 always misses, and a natural 6 always hits.
+Trafienie przy strzelaniu ⇒ To hit when shooting
+Trafia na ⇒ Hits on
+Przerzut ⇒ Re-roll
+Modyfikatory, po -1 za każdy ⇒ Modifiers, -1 for each
+Oddział ruszył się w tej turze. ⇒ The unit moved this turn.
+Daleki zasięg ⇒ Long range
+Cel jest dalej niż połowa zasięgu broni. ⇒ The target is beyond half the weapon's range.
+Strzał w odpowiedzi na szarżę. ⇒ A shot in response to a charge.
+Część celu jest zasłonięta. Full cover daje -2. ⇒ Part of the target is hidden. Full cover gives -2.
+Cel w Skirmish z modelami o Unit Strength 1. ⇒ A target in Skirmish made up of models with Unit Strength 1.
+Gdy potrzeba więcej niż 6 ⇒ When you need more than 6
+Wyrzuć 6, potem jeszcze 4+. ⇒ Roll a 6, then a 4+.
+Wyrzuć 6, potem 5+. ⇒ Roll a 6, then a 5+.
+Wyrzuć 6, potem drugą 6. ⇒ Roll a 6, then another 6.
+Nie da się trafić. ⇒ Impossible to hit.
+Zranienie ⇒ To wound
+Równe S i T to 4+, a każdy punkt różnicy zmienia wynik o 1. Kreska: zranić się nie da. ⇒ Equal S and T means 4+, and each point of difference changes it by 1. A dash: cannot be wounded.
+Pancerz i Ward save ⇒ Armour and Ward save
+Pancerz ⇒ Armour
+Wartość ⇒ Value
+Bez pancerza ⇒ No armour
+lepszy o 1 ⇒ 1 better
+Granica ⇒ Limit
+Pancerz nie może być lepszy niż 2+. ⇒ Armour cannot be better than 2+.
+Odejmij AP od rzutu na pancerz, nie od wartości. ⇒ Subtract AP from the armour roll, not from the value.
+AP nie ma na niego wpływu. ⇒ AP has no effect on it.
+Hand weapon z tarczą w walce: pancerz lepszy o 1, najwyżej 3+. ⇒ Hand weapon with a shield in combat: armour 1 better, 3+ at best.
+Typy oddziałów ⇒ Troop types
+US: Unit Strength jednego modelu. Szereg: ile modeli trzeba, żeby szereg się liczył. Bonus: najwyższy Rank Bonus. ⇒ US: Unit Strength of one model. Rank: how many models a rank needs to count. Bonus: the highest Rank Bonus.
+Typ ⇒ Type
+Szereg ⇒ Rank
+W w kolumnie US ⇒ W in the US column
+Unit Strength równa się początkowej liczbie Wounds. ⇒ Unit Strength equals the starting number of Wounds.
+Walka i morale ⇒ Combat and morale
+Za co ⇒ For what
+Punkty ⇒ Points
+Każda niewybroniona rana ⇒ Each unsaved wound
++1 za szereg ⇒ +1 per rank
+Sztandar ⇒ Standard
+Atak z boku ⇒ Flank attack
+Atak z tyłu ⇒ Rear attack
+Wyższa pozycja ⇒ Higher ground
+Overkill w wyzwaniu ⇒ Overkill in a challenge
++1 za ranę, maks. +5 ⇒ +1 per wound, max. +5
+Close Order, US 10 lub więcej ⇒ Close Order, US 10 or more
+Massed Infantry, większa US ⇒ Massed Infantry, higher US
+Remis ⇒ Draw
+Strona z muzykiem dostaje +1, chyba że obie go mają. ⇒ The side with a musician gets +1, unless both have one.
+Przegrany rzuca 2D6 i dodaje różnicę punktów starcia. Porównaj z Ld. ⇒ The loser rolls 2D6 and adds the difference in combat points. Compare with Ld.
+Ucieczka ⇒ Fleeing
+Sama suma kości jest większa niż Ld. Oddział łamie się i ucieka 2D6". ⇒ The dice total alone is higher than Ld. The unit breaks and flees 2D6".
+Kości mieszczą się w Ld, ale po dodaniu różnicy już nie. Oddział cofa się o wyższą z 2D6 i sam się zbiera. Gdy zwycięzca ma ponad dwa razy większą Unit Strength, oddział ucieka. ⇒ The dice are within Ld, but not once the difference is added. The unit moves back by the higher of 2D6 and rallies by itself. If the winner has more than twice its Unit Strength, the unit flees.
+Suma z różnicą mieści się w Ld albo wypadła podwójna 1. Oddział cofa się o 2". ⇒ The total with the difference is within Ld, or it is a double 1. The unit moves back 2".
+Przy Battle Standard Bearerze w zasięgu można przerzucić obie kości. ⇒ With a Battle Standard Bearer in range you can re-roll both dice.
+Pościg ⇒ Pursuit
+Zdaj test Ld, żeby zostać w miejscu i się przeformować. ⇒ Pass a Ld test to stay in place and reform.
+Podążasz za oddziałem, który zrobił Give Ground. ⇒ You go after a unit that Gave Ground.
+Ścigasz uciekających. Dogoniony oddział jest zniszczony. Dogoniony po Fall Back in Good Order walczy dalej, a Ty liczysz się jako szarżujący. ⇒ You chase those who flee. A unit you catch is destroyed. A unit caught after Fall Back in Good Order fights on, and you count as charging.
+Gdy wróg zginął co do modelu, możesz ruszyć dalej do przodu. ⇒ When the enemy has been killed to the last model, you can move on forwards.
+Kiedy testować Ld ⇒ When to test Ld
+Straty ⇒ Losses
+Oddział stracił ponad 25% modeli w jednej fazie, poza fazą Combat. ⇒ The unit lost more than 25% of its models in one phase, other than the Combat phase.
+Zniszczony sojusznik ⇒ A friend destroyed
+Własny oddział z Unit Strength 5 lub więcej zginął w 6". ⇒ A friendly unit with Unit Strength 5 or more was destroyed within 6".
+Uciekający sojusznik ⇒ A fleeing friend
+Taki oddział złamał się lub cofnął z walki w 6" albo przebiegł przez Twój oddział. ⇒ Such a unit broke or fell back from combat within 6", or ran through your unit.
+Po nieudanym teście ⇒ After a failed test
+Ponad 50% modeli ⇒ More than 50% of the models
+50% lub mniej ⇒ 50% or less
+Oddział ucieka. ⇒ The unit flees.
+Magia ⇒ Magic
+Rzucanie czarów ⇒ Casting spells
+Rzut ⇒ Roll
+2D6 + połowa poziomu czarodzieja, w górę. Musi dać co najmniej wartość czaru. ⇒ 2D6 + half the wizard's level, rounding up. It must reach at least the casting value.
+Podwójna 6 ⇒ Double 6
+Czar się udaje i nie można go rozproszyć. ⇒ The spell succeeds and cannot be dispelled.
+Podwójna 1 ⇒ Double 1
+Czar się nie udaje. Rzuć w tabeli Miscast. ⇒ The spell fails. Roll on the Miscast table.
+Kiedy ⇒ When
+Enchantment i Hex w Conjuration, Conveyance w Remaining Moves, Magic Missile i Magical Vortex w Shooting, Assailment w Combat. ⇒ Enchantment and Hex in Conjuration, Conveyance in Remaining Moves, Magic Missile and Magical Vortex in Shooting, Assailment in Combat.
+Rozpraszanie ⇒ Dispelling
+2D6 + połowa poziomu, w górę. Wynik musi być wyższy niż wynik rzucania. ⇒ 2D6 + half the level, rounding up. The result must be higher than the casting result.
+Zasięg ⇒ Range
+18" dla poziomów 1 i 2, 24" dla poziomów 3 i 4, od rozpraszającego do rzucającego. ⇒ 18" for levels 1 and 2, 24" for levels 3 and 4, from the dispelling wizard to the caster.
+Raz na turę można rozpraszać bez czarodzieja i bez premii za poziom. ⇒ Once per turn you can dispel without a wizard and without a level bonus.
+Podwójna 6 i 1 ⇒ Double 6 and 1
+Podwójna 6 zawsze rozprasza. Podwójna 1 to porażka i rzut w tabeli Miscast. ⇒ A double 6 always dispels. A double 1 is a failure and a roll on the Miscast table.
+Efekt ⇒ Effect
+Szablon 5" na czarodzieju, trafienia S 10, AP -4 ⇒ 5" template on the wizard, hits at S 10, AP -4
+Szablon 3" na czarodzieju, trafienia S 6, AP -2 ⇒ 3" template on the wizard, hits at S 6, AP -2
+Czarodziej dostaje trafienie S 4, AP -1 ⇒ The wizard takes a hit at S 4, AP -1
+Czar działa z minimalnym wynikiem, ale to koniec czarów w tej turze ⇒ The spell works with the minimum result, but no more spells this turn
+Czar działa bez możliwości rozproszenia, ale to koniec czarów w tej turze ⇒ The spell works and cannot be dispelled, but no more spells this turn
+Ruch i teren ⇒ Movement and terrain
+Szyki ⇒ Formations
+Zwarty szyk. Daje +1 do wyniku starcia przy Unit Strength 10 lub więcej. Teren łatwo go zakłóca. ⇒ A tight formation. Gives +1 to the combat result with Unit Strength 10 or more. Terrain easily disrupts it.
+Teren go nie zakłóca. Po zwykłym ruchu bez marszu może obrócić się o 90°. ⇒ Terrain does not disrupt it. After a normal move without marching it can turn by 90°.
+Modele stoją luźno i widzą w promieniu 360°. Bez Rank Bonus. Przed walką oddział ustawia się w szereg. ⇒ Models stand loosely and see all around, 360°. No Rank Bonus. Before combat the unit forms a rank.
+Close Order w kolumnie maszeruje o 3 × M. ⇒ Close Order in a column marches 3 × M.
+Marsz i szarża: ograniczenia ⇒ Marching and charging: limits
+Marsz blisko wroga ⇒ Marching near an enemy
+W 8" od nieuciekającego wroga trzeba zdać test Ld. Muzyk daje +1. ⇒ Within 8" of an enemy that is not fleeing you must pass a Ld test. A musician gives +1.
+Po marszu ⇒ After marching
+Nie wolno strzelać, a w trakcie marszu można tylko skręcać (wheel). ⇒ No shooting, and while marching you can only wheel.
+Kto nie szarżuje ⇒ Who cannot charge
+Oddział, który walczy, ucieka albo zebrał się w tej turze. ⇒ A unit that is in combat, fleeing or rallied this turn.
+Teren ⇒ Terrain
+-1 M, a do szarży liczy się niższa kość. ⇒ -1 M, and for a charge the lower dice counts.
+Jak trudny, a do tego każdy model rzuca D6. Przy 1 traci 1 Wound. ⇒ Like difficult terrain, and each model also rolls a D6. On a 1 it loses 1 Wound.
+Niska przeszkoda ⇒ Low obstacle
+Liczy się jak trudny teren. ⇒ Counts as difficult terrain.
+Wysoka przeszkoda ⇒ High obstacle
+Nie do przejścia. ⇒ Impassable.
+Wzgórze ⇒ Hill
+Otwarty teren. Strzela jeden szereg więcej, a w walce jest +1 do wyniku starcia. ⇒ Open ground. One more rank can shoot, and in combat it gives +1 to the combat result.
+Gdy 25% modeli stoi w trudnym terenie albo wróg z Unit Strength 5 lub więcej uderzył z boku lub tyłu, oddział traci Rank Bonus. ⇒ When 25% of the models stand in difficult terrain, or an enemy with Unit Strength 5 or more hits the flank or rear, the unit loses its Rank Bonus.
+Dowódcy i zwycięstwo ⇒ Leaders and victory
+Generał i sztandar armii ⇒ The general and the battle standard
+Generał ⇒ General
+Oddziały w jego Command range używają jego Ld, dopóki nie ucieka. ⇒ Units within the general's Command range use their Ld while they are not fleeing.
+Oddziały w jego Command range przerzucają nieudane testy Panic i Rally oraz Break test. ⇒ Units within their Command range re-roll failed Panic and Rally tests and the Break test.
+Punkty zwycięstwa ⇒ Victory points
+Dostajesz punkty (VP) za to, co stracił przeciwnik. On dostaje punkty za Twoje straty. Potem porównujecie sumy. ⇒ You get points (VP) for what your opponent lost. They get points for your losses. Then you compare the totals.
+Oddział na koniec bitwy ⇒ A unit at the end of the battle
+Zginął albo uciekł ze stołu ⇒ Destroyed or fled the table
+cały koszt ⇒ full cost
+Ucieka ⇒ Fleeing
+połowa ⇒ half
+Zostało 25% siły lub mniej ⇒ 25% strength or less left
+Każdy inny ⇒ Any other
+Generał przepadł ⇒ General lost
+koszt i +100 ⇒ cost and +100
+Zdobyty sztandar ⇒ Captured standard
+Battle Standard Bearer przepadł ⇒ Battle Standard Bearer lost
+koszt i +50 ⇒ cost and +50
+Przykład ⇒ Example
+Twoje punkty: 496 ⇒ Your points: 496
+Wrogi oddział za 200 pkt zginął (200). Wrogi oddział za 151 pkt ucieka (76, połowa w górę). Wrogi generał za 120 pkt zginął (120 za koszt i 100 premii). ⇒ An enemy unit worth 200 pts was destroyed (200). An enemy unit worth 151 pts is fleeing (76, half rounded up). The enemy general worth 120 pts died (120 for the cost and a 100 bonus).
+Przeciwnik: 150 ⇒ Opponent: 150
+Zniszczył Twój oddział za 150 pkt. ⇒ They destroyed your unit worth 150 pts.
+Wynik ⇒ Result
+Masz 346 VP więcej, czyli ponad 100, więc wygrywasz. To też ponad dwa razy więcej, więc Crushing Victory. ⇒ You have 346 VP more, which is over 100, so you win. It is also more than twice as many, so it is a Crushing Victory.
+Kto wygrywa ⇒ Who wins
+Mniej niż 100 VP różnicy ⇒ A difference under 100 VP
+Remis. ⇒ A draw.
+100 VP lub więcej ⇒ 100 VP or more
+Wygrywa ten, kto ma więcej. ⇒ Whoever has more wins.
+Dwa razy więcej niż rywal ⇒ Twice as many as the rival
+Turniej: skala wygranej ⇒ Tournament: scale of victory
+Matched Play Guide. D remis, MV Marginal Victory, RV Resounding Victory, CV Crushing Victory. Wiersz to różnica VP, kolumna to wielkość bitwy. ⇒ Matched Play Guide. D draw, MV Marginal Victory, RV Resounding Victory, CV Crushing Victory. The row is the VP difference, the column is the battle size.
+Różnica ⇒ Difference
+do 1000 ⇒ up to 1000
+do 1500 ⇒ up to 1500
+do 2000 ⇒ up to 2000
+do 3000 ⇒ up to 3000
+Znaczniki na okrągłych podstawkach 40 mm, ponad 3" od terenu. Na koniec każdej tury znacznik kontroluje najbliższy oddział Core w 6", który ma Unit Strength 10 lub więcej, nie ucieka i nie uległ Stupidity. Przy równej odległości decyduje większa Unit Strength, a gdy i ona jest równa, nikt go nie kontroluje. Za każdy kontrolowany znacznik dostajesz 30 VP na koniec tury każdego z graczy. ⇒ Markers on 40 mm round bases, more than 3" from terrain. At the end of each turn a marker is controlled by the closest Core unit within 6" that has Unit Strength 10 or more, is not fleeing and has not failed a Stupidity test. At equal distance the higher Unit Strength decides, and if that is equal too, nobody controls it. For each marker you control you get 30 VP at the end of each player's turn.
+Na środku stołu stoi charakterystyczny teren, najwyżej 6" szeroki, nieprzekraczalny i zasłaniający widok. Kontroluje go najbliższy oddział Core w 6" z Unit Strength 10 lub więcej. Kto kontroluje go na koniec bitwy, dostaje 200 VP. Gracz, którego oddział go kontroluje w Start of Turn, rzuca D6, a efekt trwa do końca tury: 1–2 Magic Resistance (-3), 3–4 Hatred (all enemies), 5–6 Unbreakable. ⇒ A distinctive terrain feature stands in the centre of the table, at most 6" wide, impassable and blocking line of sight. It is controlled by the closest Core unit within 6" with Unit Strength 10 or more. Whoever controls it at the end of the battle gets 200 VP. A player whose unit controls it at Start of Turn rolls a D6, and the effect lasts until the end of the turn: 1–2 Magic Resistance (-3), 3–4 Hatred (all enemies), 5–6 Unbreakable.
+Każdy gracz stawia przed rozstawieniem swój tabor (podstawka 60 × 100 mm) w swojej strefie, co najmniej 3" od krawędzi stołu. Kontroluje go najbliższy oddział w 6" z Unit Strength 10 lub więcej. Każdy tabor kontrolowany na koniec bitwy daje 100 VP. Wrogi tabor niszczy oddział z Unit Strength 5 lub więcej, który dotknie go w Remaining Moves i wciąż przy nim stoi na początku swojej następnej tury, poza walką. Daje to 250 VP. ⇒ Before deployment each player places their baggage train (60 × 100 mm base) in their own zone, at least 3" from the table edge. It is controlled by the closest unit within 6" with Unit Strength 10 or more. Each baggage train you control at the end of the battle gives 100 VP. An enemy baggage train is destroyed by a unit with Unit Strength 5 or more that touches it in Remaining Moves and is still next to it at the start of its next turn, out of combat. This gives 250 VP.
+Stół dzieli się na cztery ćwiartki. Na koniec bitwy ćwiartkę kontroluje gracz z większą łączną Unit Strength modeli, które są w niej w całości i nie uciekają. Każda daje 100 VP, dodatkowe 50 VP przy ponad dwukrotnej przewadze, a dodatkowe 100 VP, gdy wróg nie ma tam nikogo. ⇒ The table is divided into four quarters. At the end of the battle a quarter is controlled by the player with the higher total Unit Strength of models that are wholly within it and not fleeing. Each gives 100 VP, 50 VP more if you have over twice as much, and 100 VP more if the enemy has nobody there.
+Sześć rund ⇒ Six rounds
+Fixed Turn Limit: bitwa trwa sześć rund. To też domyślny wybór, gdy coś jest niejasne. ⇒ Fixed Turn Limit: the battle lasts six rounds. It is also the default choice when something is unclear.
+Losowa długość ⇒ Random length
+Random Game Length: na koniec rundy 5 i każdej następnej rzuć D6 i dodaj numer rundy. Wynik 10 lub więcej kończy bitwę. ⇒ Random Game Length: at the end of round 5 and of each one after it, roll a D6 and add the round number. A result of 10 or more ends the battle.
+Zsumuj Unit Strength całej armii i podziel przez 4, w dół. Gdy na początku tury armia ma mniej, jest złamana i bitwa się kończy. Przeciwnik dostaje 500 VP. Gdy złamane są obie, zwycięstwo jest najwyżej Marginal. ⇒ Add up the Unit Strength of the whole army and divide by 4, rounding down. When an army has less than that at the start of a turn, it is broken and the battle ends. The opponent gets 500 VP. When both are broken, the victory is Marginal at most.
+Pełny koszt każdego wrogiego oddziału, który zginął albo uciekł ze stołu. Połowa kosztu (w górę), gdy na koniec bitwy ucieka albo ma 25% lub mniej początkowej Unit Strength. ⇒ The full cost of each enemy unit that was destroyed or fled the table. Half the cost (rounding up) when it is fleeing at the end of the battle or has 25% or less of its starting Unit Strength.
+100 VP, jeśli wrogi generał zginął, uciekł ze stołu albo ucieka na koniec bitwy. ⇒ 100 VP if the enemy general died, fled the table or is fleeing at the end of the battle.
+50 VP za każdy zdobyty sztandar i 50 VP, jeśli wrogi Battle Standard Bearer zginął, uciekł ze stołu albo ucieka na koniec. ⇒ 50 VP for each captured standard, and 50 VP if the enemy Battle Standard Bearer died, fled the table or is fleeing at the end.
+Jeden element na każde rozpoczęte 12" dłuższej krawędzi stołu, czyli sześć przy 72". Element szerszy niż 8" liczy się jako dwa, a szerszy niż 12" jako trzy. ⇒ One piece for every 12" or part of it along the longer table edge, so six for 72". A piece wider than 8" counts as two, and one wider than 12" as three.
+Strony ⇒ Sides
+Rzućcie kością. Zwycięzca wybiera strefę i wystawia pierwszy oddział. ⇒ Roll off. The winner chooses a zone and deploys the first unit.
+Rozstawienie ⇒ Deployment
+Na zmianę po jednym oddziale. Wszystkie machiny wojenne wystawia się naraz, a postacie na samym końcu, też naraz. ⇒ One unit at a time, taking turns. All war machines are deployed together, and characters at the very end, also together.
+Klasyczna bitwa wzdłuż długich krawędzi. ⇒ A classic battle along the long edges.
+Pas wzdłuż całej długiej krawędzi, 12" od linii środkowej. ⇒ A strip along the whole long edge, 12" from the centre line.
+Obie armie walczą o wzgórze na środku. ⇒ Both armies fight for the hill in the middle.
+Przy długiej krawędzi, 8" od boków stołu. Armie dzieli 20". ⇒ Along the long edge, 8" from the sides of the table. The armies are 20" apart.
+Na środku stoi wzgórze, najwyżej 12" × 18". Na koniec każdej tury kontroluje je najbliższy oddział Core w 9" od środka z Unit Strength 10 lub więcej, który nie ucieka i nie uległ Stupidity. Daje to 100 VP na koniec tury każdego z graczy. ⇒ A hill stands in the centre, at most 12" × 18". At the end of each turn it is controlled by the closest Core unit within 9" of the centre with Unit Strength 10 or more that is not fleeing and has not failed a Stupidity test. This gives 100 VP at the end of each player's turn.
+Nie wolno robić ruchów Vanguard. ⇒ Vanguard moves are not allowed.
+Rozstawienie po przekątnej, część armii może się spóźnić. ⇒ Diagonal deployment, and part of the army may arrive late.
+Strefy leżą po przekątnej. Między nimi jest 24" przerwy mierzonej wzdłuż krótkiej krawędzi stołu. ⇒ The zones lie diagonally. There is a 24" gap between them, measured along the short table edge.
+Przed rozstawieniem obaj gracze rzucają D6. Jeśli któremuś wypadnie 1, każdy zostawia w rezerwie jeden oddział piechoty albo kawalerii. Postacie mogą być w tym oddziale. Rezerwy wchodzą w Compulsory Moves dowolnej tury poza pierwszą, z krawędzi stołu w swojej strefie. ⇒ Before deployment both players roll a D6. If either rolls a 1, each leaves one infantry or cavalry unit in reserve. Characters can be in that unit. Reserves arrive in Compulsory Moves of any turn except the first, from the table edge in their own zone.
+Wąski przesmyk z nieprzekraczalnymi bokami. ⇒ A narrow pass with impassable sides.
+Przy długiej krawędzi, 6" od boków stołu i 12" od linii środkowej. ⇒ Along the long edge, 6" from the sides of the table and 12" from the centre line.
+Krótkie krawędzie stołu są nieprzekraczalne. Nie da się przez nie wejść, wyjść ani uciec, chyba że oddział ma Ethereal albo Fly. ⇒ The short table edges are impassable. Nothing can enter, leave or flee through them unless the unit has Ethereal or Fly.
+Armie wpadają na siebie w przeciwległych ćwiartkach. ⇒ The armies run into each other in opposite quarters.
+Przeciwległe ćwiartki stołu, co najmniej 9" od środka. Zwycięzca rzutu wybiera jedną z czterech ćwiartek, a przeciwnik dostaje przeciwległą. ⇒ Opposite quarters of the table, at least 9" from the centre. The winner of the roll chooses one of the four quarters, and the opponent gets the opposite one.
+Długie krawędzie z jednym odsłoniętym skrzydłem. ⇒ Long edges with one exposed flank.
+Pas przy długiej krawędzi, 12" od linii środkowej, ale nie bliżej niż 12" od lewego skrzydła. ⇒ A strip along the long edge, 12" from the centre line, but no closer than 12" to the left flank.
+31 grudnia 2026 ⇒ 31 December 2026
+Nazwa aplikacji, wersja i lista zmian u góry głównych ekranów, tak jak w Pandemonium Builderze do Herezji ⇒ The app's name, version and list of changes at the top of the main screens, just like in the Horus Heresy Pandemonium Builder
+Osobny ekran „O aplikacji” z kontaktem i źródłami ⇒ A separate "About" screen with contact details and sources
+Własna strona aplikacji, którą można zainstalować na telefonie ⇒ The app's own website, which can be installed on a phone
+Kody QR i linki prowadzą na nową stronę, a dawne linki dalej działają ⇒ QR codes and links lead to the new site, and old links still work
+30 grudnia 2026 ⇒ 30 December 2026
+Wymiana list z przeciwnikiem: kod QR, link albo zdjęcie kodu ⇒ Exchanging lists with your opponent: a QR code, a link or a photo of the code
+Lista przeciwnika przy liczeniu punktów ⇒ Your opponent's list when counting points
+Losowanie czarów przed bitwą dla każdego czarodzieja ⇒ Rolling spells before the battle for each wizard
+Przy każdym czarze w nawiasie, kiedy się go rzuca ⇒ Next to each spell, in brackets, when to cast it
+Liczenie punktów po bitwie krok po kroku ⇒ Counting points after the battle step by step
+Przewodnik przez turę i słowniczek nazw w Ściądze ⇒ A guide through the turn and a glossary of names in the Reference
+Opisy zasad po dotknięciu, generator bitwy i Ściąga ⇒ Rule descriptions on tap, a battle generator and the Reference
+Paleta „Nocna twierdza” ⇒ The "Night Fortress" palette
+Pierwsza wersja: listy armii, punkty i sprawdzanie zasad składu ⇒ The first version: army lists, points and checking the composition rules

@@ -1,0 +1,32 @@
+#whirling-doom The number of shots is the Artillery dice plus D3 for each rank of the target (or, when shooting at its flank, for each file). Misfire: no shot and the Misfire table.
+#sea-born-raiders Chaos Marauders and Marauder Horsemen can have Ambushers for +1 pt per model, and Aspiring Champions on foot or on horseback for 10 pts.
+#lance-formations-and-skirmishers Skirmishers fighting a wedge do not form ranks; they move up to it one by one. They cannot break the wedge.
+#warpstone-sentinel Magical Attacks. Enemies touching it have -1 T (minimum 1).
+#warriors-duel Instead of rolling for the first turn, you may propose a duel between champions with W 1. The winner starts the battle. A refusal means that the Wolves of the Sea army wins the roll.
+#wallop One attack on a unit at S+3, AP -4 and Multiple Wounds (2D3).
+#wailing-spirits A unit that took an unsaved wound from this weapon takes a Panic test as if it had suffered heavy casualties.
+#nehekharan-phalanx A unit with shields in Close Order may choose not to Give Ground after losing, unless the winner has more than twice its Unit Strength.
+#characters-joining-a-lance A character stands on the outside of the wedge in any rank and pushes ordinary models to the back. They can take the place of a command model.
+#thunderous-impact Units within 2D6" of the point of impact, friends too, have -1 M and cannot use Swiftstride until your next turn.
+#mounted-host All characters must be mounted or have Fly.
+#steeds-of-darkness When charging, fleeing and pursuing, cavalry and chariots re-roll dice showing a natural 1 before you discard any.
+#enough-for-everyone If the Ogre Loader has gunpowder bombs, the crew of his machine have them too.
+#resurrecting-the-fallen Healing goes in order: characters, multi-wound models, champion, standard bearer and musician, then ordinary models. A completely destroyed unit cannot be raised, and it does not grow above its starting size.
+#the-shadow-grows For each character with a specific god's Mark you must have a unit with the same Mark, and the other way round.
+#mercenary-crew An Ogre Loader permanently joins a Cathay war machine: +1 M and Stubborn. Once per battle a rocket battery or grand cannon shoots twice or re-rolls one Artillery dice.
+#the-elemental-winds At the start of your turn roll a D6. 1–2: nothing. 3–4 Yang: the Lore of Yang has +3" for dispelling and Enchantments, and units with Will of the Dragons +1 M or +1 I. 5–6 Yin: the Lore of Yin has +3" for Hexes and Magic Missiles, and units +1 WS or +1 Ld.
+#cursed-by-the-gods A Gigantic Spawn can belong to one of the gods and then gets that god's rules.
+#gigantic-spawn-of-khorne Impact Hits (D3) and Killing Blow.
+#gigantic-spawn-of-nurgle Poisoned Attacks and Regeneration (5+).
+#gigantic-spawn-of-slaanesh Counter Charge and Strike First.
+#gigantic-spawn-of-tzeentch Flaming Attacks, Magical Attacks and Magic Resistance (-2).
+#mercenaries Mercenaries from another list. They do not use the general's Leadership or the battle standard's re-rolls, and characters from the other list do not join them.
+#monster-slayer A natural 6 to wound in combat with a monster: no armour or Regeneration, and an unsaved wound takes all of its Wounds.
+#move-and-shoot This weapon can shoot even after marching.
+#move-or-shoot This weapon cannot shoot if the model moved this turn (including to rally and reform).
+#multiple-shots You can take one shot, or X shots at -1 to hit. The whole unit shoots the same way.
+#multiple-wounds Each unsaved wound takes X Wounds instead of 1. The excess does not carry over to other models.
+#ponderous The penalty for shooting after moving is -2 instead of -1.
+#requires-two-hands With this weapon the model does not use a shield in combat (it still can against shooting and magic).
+#strike-last The model fights in combat at Initiative 1. Strike Last and Strike First cancel each other out.
+#volley-fire In addition to the front rank, half of the models in each further rank shoot (rounding up). Does not work after moving or with Stand & Shoot.

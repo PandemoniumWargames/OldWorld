@@ -1,0 +1,171 @@
+#daughters-of-eternity 4+ Ward save against all wounds.
+#deepwood-coven Sisters of the Thorn know one random spell from Battle Magic or Elementalism (it can be swapped for the signature spell). They cast it as a Bound spell with Power Level 0, 1 with a Handmaiden, or 2 with a Handmaiden and a banner.
+#scarab-prince When Apophas loses his last wound, enemy units within 2D6" take 2D6 hits each at S 2, AP -1.
+#usirians-reaper After deployment pick an enemy character. Apophas re-rolls failed rolls to hit and to wound against them, and his hits are magical.
+#unstoppable-assault On a turn it charged, each attack that causes an unsaved wound immediately gives another attack. Does not work with Stomp Attacks.
+#soul-reaper After deployment pick an enemy character. The model re-rolls natural 1s to hit against them.
+#arrows-of-isha This model's bows have AP -1 and Armour Bane (1).
+#sea-dragon-cloak Improves armour by 1 (to 2+ at best) against non-magical shooting.
+#extra-attacks The model has extra attacks: +X to its Attacks. If X is a dice roll, roll at the start of combat.
+#sorcerers-curse After a miscast take a Toughness test. Failure costs 1 W but gives +1 T instead of a roll on the Miscast table. If passed, roll on the table as normal.
+#stampede Impact Hits have AP -2.
+#quell-panic Levies units within 6" may re-roll a failed Panic test while this unit is not fleeing.
+#defensive-stance In combat the unit re-rolls natural 1s for armour, unless it charged this turn.
+#implacable Once per battle, on a turn it was charged, the model may choose not to Give Ground after losing. Once per battle it may also re-roll a charge roll.
+#disengage Instead of Giving Ground the model can Fall Back in Good Order, and the enemy can only move up 2", not pursue. After winning and passing a Restraint test it can also withdraw this way.
+#eye-of-the-dragon A friendly weapon with the Bombardment rule can use this model's line of sight.
+#heavenly-beacon Units within 12" re-roll failed Panic and Rally tests. You may change the roll for Ambushers to arrive by +1 or -1. A Lord Magistrate or Strategist on a Sky Lantern has a 12" Command range.
+#untutored-arcanist On the Miscast table, roll an extra D6 and discard the highest.
+#prayer-of-the-damned In the Command sub-phase pass a test on the character's own Leadership. Then until your next turn the character and their unit have a 6+ Ward save, or 5+ when fighting an enemy with Fear or Terror.
+#zealot The character can only join units with Fanatical Zeal.
+#fanatical-zeal Only a Lector or Priest of Sigmar can join the unit, and they then gain Unbreakable.
+#all-sneaky-like One Goblin Wolf Rider Mob in Kiknik's army gets Ambushers for free. You may change the rolls for such units to arrive by +1 or -1.
+#it-and-run After winning a combat, Kiknik and his Wolf Riders can Fall Back in Good Order instead of pursuing.
+#grudgelore After using a Grudgestone, Thorgrim and his unit have Hatred (all enemies).
+#king-of-the-slayer-hold Ungrim can join Hammerers or Slayers. Hammerers with him have Immune to Psychology and Unbreakable. When he is the general of a Royal Clan, the army can take Slayers as Core, Doomseekers as Special, and Slayer characters.
+#venerable Units within 6" re-roll failed Panic tests while this one is not fleeing.
+#royal-guard One unit of Hammerers for each King or Thane. With them in the unit, every Hammerer can issue and accept challenges.
+#stoic-defenders On a turn an enemy charged the unit, the model has +1 I and +1 A.
+#runes-of-protection 6+ Ward save against non-magical attacks.
+#runes-of-warding 5+ Ward save against wounds from Flaming Attacks.
+#first-to-the-fray Maximum charge range +3", and you may add D3 to the charge roll.
+#chainmaker A banner captured by Frydaal or her unit gives 100 VP.
+#commander-and-captain Chaos Marauders and the other tribal units within Frydaal's Command range have +1 Ld (maximum 10).
+#peerless-raider One unit of Chaos Marauders or Marauder Horsemen gets Ambushers for free. When Frydaal is the general, you may change the rolls for her and these units to arrive by +1 or -1.
+#caged-fury Take a Leadership test at the start of your turn. If it fails, roll on the Hellcannon Misfire table.
+#arcane-backlash Lady Élisse has +1 to dispel. A double on that roll (other than a double 1) dispels the spell and deals the caster 1 wound.
+#beguiling-aura An enemy who wants to hit this model in combat takes a Leadership test. If they fail, they only hit on a natural 6.
+#living-saints Every Grail Knight in the unit can issue and accept challenges.
+#maddening-aura In the Command sub-phase every enemy unit within 8" takes a Leadership test. If it fails, it takes D3 hits at S 3 with no armour or Regeneration (Ward works).
+#spurting-bile-blood For each wound the model loses in combat, the attacking unit takes a hit at S 4, AP -1.
+#crown-of-antlers Impact Hits have AP -1 and Armour Bane (1).
+#endless-malice When the model wins a combat and a passed Restraint test lets it stay put, enemy units within 6" take a Panic test.
+#boldest-of-the-bold Araloth ignores all negative Leadership modifiers.
+#favour-of-the-goddess 5+ Ward save against all wounds.
+#skaryn-the-eye-thief In the Command sub-phase roll a D6. On a 3+ an enemy of your choice within 18" takes a hit at S 4, AP -1. An unsaved wound lowers its WS and I by D3 for the rest of the battle.
+#banner-of-the-king The battle standard works differently: units within Command range re-roll every failed Leadership test and lose D3 fewer wounds from Unstable.
+#banner-of-the-count The battle standard works differently: units within Command range re-roll every failed Leadership test and lose D3 fewer wounds from Unstable.
+#wight-banner The battle standard works differently: units within Command range re-roll every failed Leadership test and lose D3 fewer wounds from Unstable.
+#eternal-taskmaster In the Command sub-phase pass a test on the character's own Leadership. Then until your next turn the character and their unit have +1 attack and Hatred (all enemies).
+#commander-of-legions Settra has the Arise! rule and can also use it in combat.
+#settra-does-not-kneel Settra always accepts a challenge, unless Nekaph is in the same combat. Then Nekaph accepts it.
+#settra-the-great Settra must be the army's general and Hierophant. He has a Command range of 18".
+#herald-of-despair Enemies touching Nekaph or his unit roll an extra D6 for Fear and Terror tests and discard the lowest dice.
+#settras-champion Nekaph always issues and accepts challenges, and his challenge cannot be refused. In a challenge his Killing Blow works on a 5 and 6.
+#dragon-armour 6+ Ward save against all wounds. A wizard can wear this armour without penalty.
+#chracian-warriors Only the general or a character with the Chracian Hunter honour can join the unit.
+#kings-guard When the general is with the White Lions, each of their models can issue and accept challenges.
+#warriors-of-nagarythe Only a character with the Shadow Stalker honour can join the unit.
+#abyssal-cloak Enemies shooting at this model from long range have -2 to hit instead of -1.
+#enfeebling-cold Enemies touching the model have -1 S (minimum 1).
+#wailing-dirge In its Shooting phase, if it has not marched, the model attacks a visible enemy unit within 8", even one in combat. The target takes a Leadership test at -2 and suffers as many wounds as it failed by, with no armour or Regeneration (Ward works). A character can be chosen.
+#martial-pride Every Blood Knight can issue and accept challenges, but the unit cannot refuse a challenge.
+#attention-seeker Every Beast of Nurgle in the unit can issue and accept challenges.
+#slime-trail The enemy gets no combat result points for attacking the flank or rear.
+#slashing-attack When flying over an enemy that is not in combat in Remaining Moves, the unit deals it D3 hits at S 4 with no AP for each model that flew over it.
+#thunderous-charge Impact Hits have AP -2.
+#skirmish-screen The unit can see and move through friendly Skink Skirmishers in Skirmish formation. Within 1" it counts for their coherency.
+#clouds-of-soot-and-smoke A model on foot within 3" of a friendly war machine is in full cover.
+#master-of-ballistics Once per turn an Empire war machine within Command range uses this character's BS or re-rolls one Artillery dice. The character cannot be fleeing or in combat.
+#mercenary-commander When Hans is the general, mercenaries can use his Leadership, he can join them, and the Misbehaving Mercenaries rules do not apply to them.
+#strategic-mastery You may change the roll for the first turn by +1 or -1.
+#blessings-of-ulric 6+ Ward save against wounds from Flaming Attacks.
+#steam-power A Steam Tank does not march. Instead you may roll 2D6, discard the lower dice and add the result to its Movement.
+#temperamental A natural 1 on one dice of the Steam Power or charge roll: choose between losing 1 W and stopping at once until the end of the turn. Two 1s mean both.
+#crushing-weight Stomp Attacks have AP -1. Low linear obstacles are dangerous terrain for the wagon, not impassable.
+#stable-firing-platform The crew of a War Wagon can shoot even if the wagon marched this turn.
+#nuln-state-troops The regiment is State Troops (or Veteran State Troops) with halberds plus 1–2 detachments: State Missile Troops with handguns or Swordsmen with hand weapon and shield. A detachment can have a sergeant for free.
+#da-troll-calla Troll Mobs within Command range can use Ogdruz's Leadership while he is not fleeing.
+#protect-da-boss Within 3" of a friendly Troll Mob he cannot be shot at or targeted by spells, unless he is the closest target.
+#syphoned-strength Within 3" of a friendly Troll Mob that is not fleeing and has Unit Strength 6 or more, Ogdruz has +1 to casting rolls.
+#indiscriminate-hunger In the Command sub-phase, a Troll Hag in combat picks an enemy unit, which takes an Initiative test. If it fails, it loses 1 W and she recovers 1 W.
+#motherly-love Instead of its attacks roll a D6. 1–2: a 5" template on the centre of an enemy unit, hits at the model's S, AP -2. 3–4: one model in the fighting rank takes D3+1 wounds with no armour or Regeneration. 5–6: D6+1 hits at the model's S with no armour, and -1 Ld until the end of the turn.
+#slimy-shanks Enemies attacking the model in combat have -1 to hit.
+#ancestral-shield 5+ Ward save against all wounds.
+#artillery-master Once per turn in the Shooting phase, Quarrellers, Thunderers or a dwarf war machine within Command range re-roll natural 1s to hit or one Artillery dice.
+#entrenchment During deployment each such character entrenches one war machine. It counts as being in partial cover and defending a low obstacle until it moves.
+#prepared-positions During deployment you entrench one war machine and one unit of Quarrellers or Thunderers. They are in partial cover and defend a low obstacle until they move.
+#range-finding-optics Once per turn, Quarrellers, Thunderers or a war machine within Command range re-roll natural 1s to hit or one Artillery dice. Burlok and his unit have no penalty for long range.
+#dive-bomb Once per battle, when flying over an enemy that is not in combat in Remaining Moves, the unit deals D6 hits at S 3, AP -1 for each model. Each 1 when rolling for the number of hits costs this unit 1 W instead.
+#bombing-run After flying over an enemy that is not in combat in Remaining Moves, roll a D6. 1: the model loses 1 W. 2: the enemy loses 1 W. 3–4: a 5" template, scatters D6", hits at S 4, AP -1. 5–6: two 3" templates, scatter D6", hits at S 4, AP -1.
+#doomseeker A slain Doomseeker gives no VP. If he survives the battle, the opponent gets VP equal to his cost.
+#doomseeker-dwarfs A slain Doomseeker gives no VP. If he survives the battle, the opponent gets VP equal to his cost.
+#whirlwind-of-death Impact Hits use the profile of the whirling blades, and they always wound on a 4+, whatever the target's T.
+#hit-and-run After winning a combat the unit can Fall Back in Good Order instead of a follow up or pursuit.
+#explosive-demise When the Warpfire Dragon loses its last wound, every unit within 6", friend or foe, takes D6 hits at S 5, AP -2.
+#fire-and-chaos 5+ Ward save against wounds from Magical Attacks and Flaming Attacks.
+#warpfire-aura Other models within 3", friend or foe, have no Ward save.
+#relentless-warriors 6+ Ward save against non-magical attacks.
+#future-sight 4+ Ward save against all wounds.
+#leering-spirit When Kralmaw is deployed, you place a marker more than 8" from enemies. In his Shooting phase the marker casts Devolve as a Bound spell with Power Level 3. It cannot be attacked and disappears together with Kralmaw.
+#hawk-eyed-archer The model can shoot at any visible character and can pick out a specific model in a unit, such as a champion.
+#covenant-of-power Liche Priests within 12" of the Casket of Souls have +1 to casting rolls. Anyone casting a Bound spell in that range also has +1 (except the Casket itself).
+#unbound-spirits When the crew of the Casket of Souls is slain, roll a D6 for each unit within 12", friend or foe. On a 4+ it takes D6 hits at S 3 with no armour or Regeneration.
+#steadfast-discipline The unit can use Volley Fire even after moving and with Stand & Shoot.
+#honour-thy-king In Battle March, when a Royal Herald is the general: in the Command sub-phase pass a test on his own Leadership. Then until your next turn he and his unit get one of these: +1 Movement, re-roll natural 1s to hit in combat, or +D3 Initiative.
+#mighty-constitution Korhil has +1 S on a turn he charged at least 3". Poisoned Attacks do not work on him.
+#commanding-voice Ishaya's Command range is 12", or 15" when she is the general.
+#precision-strikes A Lothern Sea Guard unit with Ishaya has its weapons' AP improved by 1.
+#from-the-ashes When the Flamespyre Phoenix loses its last wound, roll a D6. 1–2: it dies. 3–5: enemies touching it take D6 hits at S 3, AP -1, Flaming, and the model dies. 6: it is reborn and recovers D3 W.
+#wake-of-fire After flying over an enemy that is not in combat in Remaining Moves, it deals it D6 hits at S 4, AP -1, Flaming.
+#blizzard-aura Enemies touching the model have Strike Last.
+#hekartis-blessing Once per battle the model re-rolls a failed casting roll.
+#goad-beast In the Command sub-phase the character goads one friendly monster within Command range (it can be their mount). Until the end of the turn it has +D3 A (maximum 10).
+#abyssal-howl Enemy units within 6" have -1 Ld (minimum 2). Not cumulative.
+#hidden-skaven The Master Assassin starts the battle hidden in a Skaven infantry unit with Unit Strength 10 or more. You reveal him at the start of any turn or Combat phase. He dies if his unit is destroyed before then. He cannot be the general.
+#cloud-of-flies Enemies attacking this character in combat have -1 to hit.
+#fight-in-extra-rank The model can make supporting attacks, that is, fight from the second rank.
+#too-horrible-to-die When the model loses its last wound for the first time, roll a D6. 1–3: it dies. 4–5: it dies, but you place one Rat Swarm within 3". 6: it gets up and recovers D3 W.
+#invocation-of-nehek In the Command sub-phase, out of combat, pass a test on the character's own Leadership. Then one Necromantic Undead unit within 12" recovers wounds: infantry the wizard's level + D3, swarms, light cavalry and war beasts the level + 1, monstrous infantry, other cavalry and light chariots the level, others 1.
+#slavering-charge +1 S on a turn it charged.
+#bound-spirits Unlike others, this swarm benefits from the general's Leadership and the battle standard's re-rolls.
+#infested When the model loses its last wound, every unit touching it, friend or foe, takes D6 hits at S 2, AP -1.
+#spectral-coach In the Command sub-phase the coach can become ethereal until your next turn: it loses Impact Hits and gains Ethereal and Fly (10).
+#bestial-fury The enemy gets no combat result points for attacking this model's flank or rear.
+#impervious-defence The enemy gets no combat result points for attacking this model's flank or rear.
+#spectral-reapers After flying over an enemy that is not in combat in Remaining Moves, each model deals it a hit at S 4 with no armour allowed, Flaming and Magical (Ward and Regeneration work).
+#chaos-armour-daemons-of-chaos 4+ Ward save against all wounds. A wizard can wear this armour without penalty.
+#scintillating-sorcery Pink Horrors know one spell of your choice from their deity and cast it as a Bound spell with a Power Level equal to the unit's Rank Bonus.
+#brazen-wheels Stomp Attacks have AP -3. They do not work on behemoths.
+#bull-charge Impact Hits have AP -1. Does not apply to the mount.
+#largely-insignificant The unit never causes Panic tests in friends. Only characters with the same rule can join it.
+#numbing-chill Enemies touching the model have -1 WS and -1 I (minimum 1).
+#stone-skeleton An attack with Multiple Wounds costs the model 1 W less (minimum 1).
+#arcane-shield 5+ Ward save against all wounds.
+#arcane-vassal Once per turn a Slann within 12" can cast a spell through this model: measure range, line of sight and effects from it. Does not work with spells with range Self or when the model is in combat or fleeing.
+#beast-handlers For each hit from shooting roll a D6: on a 1–4 the beast is hit, on a 5+ a Skink Handler. In combat the enemy chooses a target among the models it touches.
+#infernal-engineer Once per turn a war machine within Command range re-rolls one Scatter dice or Artillery dice. The character cannot be in combat or fleeing.
+#lumbering-destruction An Iron Daemon does not march. Instead you may add the result of a D6 to its Movement, but a natural 1 stops it until the end of the turn.
+#disdain-of-the-dragons An enemy within Miao Ying's Command range who wants to issue a challenge first takes a Leadership test (at -1 in her combat, and at -2 against the dragon form). Her challenges cannot be refused.
+#supreme-matriarch-of-nan-gau Miao Ying must be the general. One unit of Jade Warriors or Jade Lancers can be upgraded to Celestial Dragon Guard for +2 pts per model: +1 WS, +1 Ld and Celestial Armour (6+).
+#transformation-of-the-dragon During deployment you choose whether the dragon starts in human or dragon form. Each form has its own profile.
+#wrath-of-the-storm In Miao Ying's army all Jade Warriors and Jade Lancers have Hatred (Warriors of Chaos and Daemonic).
+#squigs-go-wild When a Squig Herd with at least 5 squigs flees from combat, every unit within 2D6", friend or foe, takes D3 hits at S 5, AP -1 (+1 for each further 5 squigs). Then the unit is removed.
+#ker-splat Difficult terrain is dangerous for Mangler Squigs.
+#spiked-ball-and-chains Impact Hits have AP -3.
+#dig-in In the Command sub-phase, out of combat, pass a test on the character's own Leadership. Then the character and their unit are entrenched: partial cover and defending a low obstacle until they move.
+#hostile-terrain An enemy model that ends its move within this character's Command range takes a Dangerous Terrain test.
+#blessings-of-grimnir A Shrine Keeper dispels spells like a wizard: range 21", +1 to the roll.
+#rampant-mutation At the start of combat roll a D6; the effect lasts until the end of the phase. 1–2: Poisoned Attacks. 3–4: attacks have AP -2. 5–6: Killing Blow.
+#warped-form At the start of combat choose one until your next turn: AP improved by 1 and Armour Bane (2), or +1 attack, or +1 T and armour improved by 2.
+#sacrifice Before casting a spell a Cult Magister can kill a model from their unit and add its W to the casting roll.
+#thralls-of-chaos A Cult Magister cannot be the general and can only join units with Dark Pawns.
+#dark-pawns Friendly units take no Panic tests because of this unit.
+#unseen-threat You may change the roll to arrive from reserve by +1 or -1, and the unit arrives more than 4" from enemies instead of 8".
+#mixed-unit Hits from shooting are split evenly between Gors and Ungors. In combat the enemy chooses who to attack.
+#courage-beyond-compare Guardians of Talsyn with this character have Immune to Psychology.
+#immortal-overseer In the Command sub-phase pass a test on the character's own Leadership. Then one unit within Command range has +D3 I (maximum 10) until your next turn.
+#stone-shaper In the Command sub-phase, out of combat, one Necrolith Colossus, Necrosphinx or Ushabti unit within Command range has its Regeneration improved by 1 until the end of the turn.
+#sons-of-caledor Only the general or a character with the Blood of Caledor honour can join the unit.
+#deflect-shots 6+ Ward save against non-magical shooting.
+#warriors-of-the-white-tower Only a High Elf Mage or a character with the Warden of Saphery or Loremaster honour can join the unit.
+#witness-to-destiny 6+ Ward save against non-magical attacks.
+#quick-shot No -1 penalty for shooting after moving. Stand & Shoot is possible however close the enemy is.
+#champions-of-chrace Every Lion Guard can accept challenges. Once per turn a character in the unit re-rolls a "Look Out, Sir!" roll.
+#accomplished-archers A Garrison Commander on foot and their Lothern Sea Guard unit have Evasive and Fire & Flee.
+#hidden-dark-elves The Assassin starts the battle hidden in a Dark Elf infantry unit with Unit Strength 10 or more (not in Harpies). You reveal them at the start of any turn or Combat phase. They die if their unit is destroyed before then. They cannot be the general.
+#dance-of-death After a successful charge the target's maximum Rank Bonus is 1 lower until the end of the Combat phase.
+#dragged-along A model that starts its move within 1" of friendly infantry (at least 10 models, not fleeing) can use their Movement.
+#cursed-coven Doomfire Warlocks know one spell of your choice from Dark Magic or Daemonology and cast it as a Bound spell. Power Level 0, 1 with a Master, or 2 with a Master and Unit Strength 10 or more.
+#dark-runes 5+ Ward save against non-magical attacks.
+#eshin-infiltration Gutter Runners with Ambushers can arrive within 12" of a revealed Master Assassin, more than 6" from enemies. They do not charge this turn.

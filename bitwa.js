@@ -90,7 +90,7 @@ export function akcjeBitwy({P,E,idz,rys,tost,SC,zakl,M,listy}){
  bKon(){const b=wcz(),k=k6(),w=k+b.r;if(w>=10)tost(`Kość ${k} + runda ${b.r} = ${w}. Bitwa się kończy.`);else{b.r++;zap(b);tost(`Kość ${k} + runda ${b.r-1} = ${w}. Gracie dalej, runda ${b.r}.`)}},
  bZak(){const b=wcz();P.set('pow.bitwa','null');zakl('bitwy');tost('Zakończono bitwę',()=>zap(b))}}}
 export const wwr=(a,b)=>a>2*b?2:a>b?3:b<=2*a?4:5,wzr=(s,t)=>t>s+5?0:Math.max(2,Math.min(6,4+t-s));
-const sub=SG=>SG.tura.flatMap((f,i)=>f.sub.map(x=>({...x,f:i})));
+const sub=SG=>SG.tura.flatMap((f,i)=>f.sub.map(x=>Object.assign(Object.create(x),{f:i})));
 export function sciaga({moje:swoje,C,CE,at,esc,gora,dol,ik,SG,P,E,M,OP,listy,szuk}){
  const dz=['',1,2,3,4,5,6,7,8,9,10],tabela=(r,f)=>`<p class="zr" style="margin:0 0 4px">${r}</p><div class="st"><table class="tz"><thead><tr>${dz.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${dz.slice(1).map(a=>`<tr>${dz.map(b=>`<td>${b===''?a:f(a,b)?f(a,b)+'+':'–'}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
  const T={ws:()=>tabela('Wiersz: WS atakującego. Kolumna: WS celu.',wwr),st:()=>tabela('Wiersz: S ataku. Kolumna: T celu.',wzr)},K=sub(SG);

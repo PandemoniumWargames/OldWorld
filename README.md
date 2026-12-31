@@ -30,3 +30,7 @@ Nieoficjalna, niekomercyjna aplikacja fanowska. Nie jest powiązana z Games Work
 - Wymiana list (od 0.6.0): `wymiana.js` pakuje listę do kodu w linku (`#w…`, do 128 znaków, tyle przepuszcza strona artefaktu), `qr.js` rysuje i czyta kody QR (budowany z `zrodla/qr-wejscie.js`). Kod zapisuje pozycje w `dane/`, więc po zmianie danych stare linki przestają działać; chroni przed tym suma kontrolna. Zmieniając format, podnieś `WER`. Lista przeciwnika ma `wrog:1`. Testy w `testy/wymiana.test.mjs`.
 - Strona (od 0.7.0): GitHub Pages z gałęzi `main`, katalog główny. `.nojekyll` wyłącza przetwarzanie plików. Przed wgraniem uruchom `npm run buduj`, bo `sw.js` dostaje wtedy nową wersję pamięci i telefony pobiorą zmiany.
 - Lista zmian (od 0.8.0): `teksty/zmiany.json`, najnowsza wersja na górze. Stąd bierze się numer w tytule, więc ma się zgadzać z `package.json`.
+
+## Wersja angielska
+
+Ekrany powstają po polsku. Po przełączeniu na EN moduł `jezyk.js` podmienia napisy ze słownika `zrodla/en/*.txt` (polski ⇒ angielski), a opisy zasad biorą się z `zrodla/opisy-en/*.txt` (te same klucze co w `zrodla/opisy`). Nowy polski napis trzeba dopisać do słownika. Testy sprawdzają komplet opisów i zgodność liczb, a `JEZ=en node testy/zrzuty.cjs <katalog>` wypisuje polskie napisy, które zostały na ekranach.
