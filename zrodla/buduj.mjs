@@ -49,7 +49,7 @@ const TT='troop-types-in-detail/',TYP={RI:'press-of-battle massed-infantry parry
 for(const[t,r]of Object.entries(TYP))OP['typ/'+t].r=r.split(' ').map(x=>{const k=x=='ridden-monster'?'characters/characters-and-ridden-monsters':TT+x;if(!OP[k])console.warn('Zasada typu bez opisu:',k);return[x.startsWith('split')?'Split Profile':x=='were-not-paid-to-fight'?"We're Not Paid to Fight":WL(x).replace(/ In The /,' in the '),k]});
 wr(join(A,'teksty/opisy.json'),JSON.stringify(OP));
 // 5. pliki do pracy bez internetu; skrót treści daje nową wersję pamięci
-const PLIKI=['index.html','styl.css','czcionki.css','app.js','model.js','herby.js','bitwa.js','czary.js','wymiana.js','qr.js','teksty/szkoly.json','teksty/opisy.json','teksty/scenariusze.json','teksty/sciaga.json','silnik.js','manifest.webmanifest','ikony/ikona.svg','ikony/ikona-192.png','ikony/ikona-512.png','ikony/apple-180.png',...readdirSync(join(A,'dane')).map(f=>'dane/'+f)];
+const PLIKI=['index.html','styl.css','czcionki.css','app.js','model.js','herby.js','bitwa.js','czary.js','wymiana.js','qr.js','teksty/szkoly.json','teksty/opisy.json','teksty/scenariusze.json','teksty/sciaga.json','teksty/zmiany.json','silnik.js','manifest.webmanifest','ikony/ikona.svg','ikony/ikona-192.png','ikony/ikona-512.png','ikony/apple-180.png',...readdirSync(join(A,'dane')).map(f=>'dane/'+f)];
 const h=createHash('sha256');for(const f of PLIKI)h.update(rd(join(A,f)));
 wr(join(A,'sw.js'),`// Plik tworzy zrodla/buduj.mjs
 const W='pow-${h.digest('hex').slice(0,12)}',P=${JSON.stringify(PLIKI)};
