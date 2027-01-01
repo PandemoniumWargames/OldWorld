@@ -141,6 +141,7 @@ dialog .st{border:1px solid var(--linia)}dialog .tg{padding:0 0 14px}dialog h2:n
 .str{margin:8px 0}.str>span{display:block;font-weight:700;margin-bottom:4px}.str .sg{gap:5px}.str .sg button{flex:1 1 68px;min-height:46px;background:var(--pole);border:1px solid var(--linia);font-size:15px;line-height:1.1;padding:4px}.str .sg [aria-pressed=true]{background:var(--akc);border-color:var(--akc)}.pad0>:not(.str){opacity:.5}
 .bil{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px;text-align:center}.bil .k{padding:10px 6px;margin:0}.bil strong{display:block;font-size:30px;line-height:1.1}
 .k .wh{flex:none;text-align:right}.wh b{display:block;font-size:20px;white-space:nowrap}.wh em{display:inline-block;margin-top:4px;font-style:normal;font-weight:700;font-size:14px;border-radius:4px;padding:1px 8px;border:1.5px solid var(--linia)}.wh .wy0{background:var(--akc);color:var(--akct);border-color:var(--akc)}.wh .wy1{border-color:var(--zle);color:var(--zle)}
+.nowa{display:flex;align-items:center;gap:10px;padding:8px 6px 8px 16px;background:var(--karta);color:var(--ink);border-bottom:2px solid var(--akc);z-index:3}.nowa span{flex:1;line-height:1.2}.nowa small{display:block;font-size:15px;color:var(--blady)}.nowa .go{width:auto;min-height:46px;padding:6px 18px;font-size:18px}
 .szer{display:none}.k2>div>h2:first-child{margin-top:24px}
 /* ---------- TABLET I KOMPUTER ----------
    Tylko duże ekrany. Telefon, także obrócony poziomo, ma układ powyżej bez zmian. #app[data-e] to nazwa ekranu. */
@@ -161,8 +162,8 @@ dialog .st{border:1px solid var(--linia)}dialog .tg{padding:0 0 14px}dialog h2:n
 dialog{max-width:640px;margin:auto;border-radius:14px;max-height:86%}
 }
 @media(min-width:960px) and (min-height:500px){
-#app{display:grid;grid-template:auto minmax(0,1fr) auto/auto minmax(0,1fr)}#app>*{grid-column:2}
-nav,.szer{display:grid;grid-area:1/1/4/2!important;width:108px;grid-template-columns:1fr;align-content:start;padding-top:14px;border-top:0;border-right:1px solid var(--linia)}nav button{padding:14px 4px}
+#app{display:grid;grid-template:auto minmax(0,1fr) auto/auto minmax(0,1fr)}#app>*{grid-column:2}#app:has(>.nowa){grid-template-rows:auto auto minmax(0,1fr) auto}
+nav,.szer{display:grid;grid-area:1/1/6/2!important;width:108px;grid-template-columns:1fr;align-content:start;padding-top:14px;border-top:0;border-right:1px solid var(--linia)}nav button{padding:14px 4px}
 [data-e=sciaga] .pad{grid-template-columns:repeat(4,minmax(0,1fr))}[data-e=sciaga] .pad>.acc{grid-column:span 2!important}
 #app[data-e=oddz]{--bok:max(24px,calc((100% - 1320px)/2))}.k2{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:0 28px;align-items:start}.k2>div>:first-child,.k2>div>h2:first-child{margin-top:12px}
 }

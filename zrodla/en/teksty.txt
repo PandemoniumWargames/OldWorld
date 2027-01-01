@@ -437,3 +437,5 @@ Komunikat, gdy jest nowa wersja aplikacji ⇒ A message when a new version of th
 Link do wsparcia Klubu Gier Bitewnych Pandemonium w „O aplikacji” ⇒ A link to support the Pandemonium wargaming club in “About”
 Przycisk „Wesprzyj klub” w „O aplikacji” ⇒ A “Support the club” button in “About”
 Poprawka: nazwy odnośników w „O aplikacji” są widoczne w palecie Kronika ⇒ Fix: link names in “About” are visible in the Chronicle palette
+Gdy jest nowa wersja, na górze każdego ekranu stoi pasek z przyciskiem „Odśwież” ⇒ When there is a new version, a bar with a “Refresh” button stays at the top of every screen
+„Sprawdź aktualizacje” w zakładce Więcej ⇒ “Check for updates” in the More tab

@@ -584,3 +584,13 @@ Listy, bitwa i miejsce, w którym jesteś, zostaną. ⇒ Your lists, battle and 
 Odśwież ⇒ Refresh
 Wesprzyj klub ⇒ Support the club
 Wszystkie datki idą na funkcjonowanie Klubu Gier Bitewnych Pandemonium. Przycisk otwiera stronę Suppi. ⇒ All donations go towards running the Pandemonium wargaming club (Klub Gier Bitewnych Pandemonium). The button opens the Suppi page.
+Jest nowa wersja ⇒ New version available
+Listy i bitwa zostaną. ⇒ Your lists and battle will stay.
+Później ⇒ Later
+Wersja ⇒ Version
+Odśwież do nowej wersji ⇒ Refresh to the new version
+Sprawdź aktualizacje ⇒ Check for updates
+~^Masz wersję beta (.+)$ ⇒ You have version beta $1
+Pobieram nową wersję. Za chwilę pojawi się przycisk „Odśwież”. ⇒ Downloading the new version. A “Refresh” button will appear in a moment.
+Masz najnowszą wersję. ⇒ You have the latest version.
+Nie udało się sprawdzić. Sprawdź połączenie. ⇒ Could not check. Check your connection.
