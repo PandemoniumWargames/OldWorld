@@ -435,3 +435,5 @@ Kopia list zawiera też zapisane bitwy ⇒ The copy of your lists also includes 
 Wyszukiwarka zasad, czarów, przedmiotów i jednostek: ikona lupy na górze ekranu ⇒ Search for rules, spells, items and units: the magnifier icon at the top of the screen
 Komunikat, gdy jest nowa wersja aplikacji ⇒ A message when a new version of the app is available
 Link do wsparcia Klubu Gier Bitewnych Pandemonium w „O aplikacji” ⇒ A link to support the Pandemonium wargaming club in “About”
+Przycisk „Wesprzyj klub” w „O aplikacji” ⇒ A “Support the club” button in “About”
+Poprawka: nazwy odnośników w „O aplikacji” są widoczne w palecie Kronika ⇒ Fix: link names in “About” are visible in the Chronicle palette
