@@ -434,3 +434,4 @@ Kopia list zawiera też zapisane bitwy ⇒ The copy of your lists also includes 
 1 stycznia 2027 ⇒ 1 January 2027
 Wyszukiwarka zasad, czarów, przedmiotów i jednostek: ikona lupy na górze ekranu ⇒ Search for rules, spells, items and units: the magnifier icon at the top of the screen
 Komunikat, gdy jest nowa wersja aplikacji ⇒ A message when a new version of the app is available
+Link do wsparcia Klubu Gier Bitewnych Pandemonium w „O aplikacji” ⇒ A link to support the Pandemonium wargaming club in “About”

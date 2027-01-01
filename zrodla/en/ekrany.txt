@@ -582,3 +582,5 @@ Czar ⇒ Spell
 Jest nowa wersja aplikacji ⇒ A new version of the app is available
 Listy, bitwa i miejsce, w którym jesteś, zostaną. ⇒ Your lists, battle and current place will stay.
 Odśwież ⇒ Refresh
+Wesprzyj nas na Suppi ⇒ Support us on Suppi
+Wszystkie datki idą na funkcjonowanie Klubu Gier Bitewnych Pandemonium ⇒ All donations go towards running the Pandemonium wargaming club (Klub Gier Bitewnych Pandemonium)
